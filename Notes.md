@@ -44,10 +44,15 @@
 
 enctype="multipart/form-data" if binary data, eg image
 
-### For widgets
+### Form widgets
 
 - \<input>
   - type: text (textbox), password, submit, button
+    - button: allows text and images (img src=)
+    - password: size, maxlength
+    - checkbox
+      - \<input type="checkbox" checked>
+      - checked is a boolean attribute. Box is checked
   - name
   - id
   - placeholder
@@ -55,6 +60,24 @@ enctype="multipart/form-data" if binary data, eg image
 - \<textarea>
   - rows
   - cols
+- 
+- Radio button
+  - \<input type="radio" name="restaurants" value="Subway" id="sub">
+  - groups same name attribute together.
+- Drop-down menu
+  - \<select name="sport">\</select>
+  - \<option value="football">Football\</option>
+  - List box: add attribute size= to select
+  - mutilpule attribute allows selecting more than one option
+ 
+``` html
+Fieldset: groups related widgets with a box.
+<fieldset>
+  <legend>Favorite Sitcom\</legend>
+  widgets
+</fieldset>
+```
+
 
 ### example form:
 
