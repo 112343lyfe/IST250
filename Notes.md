@@ -53,6 +53,21 @@ enctype="multipart/form-data" if binary data, eg image
     - checkbox
       - \<input type="checkbox" checked>
       - checked is a boolean attribute. Box is checked
+    - Date picker "date"
+      - common attributes, min and max
+    - Color picker: "color"
+    - Number input: "number" (common min and max)
+    - Range input: "range" (min, max, value)
+    - Specific data types
+      - "url"
+      - "tel"
+      - "email"
+      - "search"
+    - datetime-local
+    - week
+    - month
+    - time
+    
   - name
   - id
   - placeholder
@@ -69,6 +84,9 @@ enctype="multipart/form-data" if binary data, eg image
   - \<option value="football">Football\</option>
   - List box: add attribute size= to select
   - mutilpule attribute allows selecting more than one option
+
+fallback
+  - polyfill
  
 ``` html
 Fieldset: groups related widgets with a box.
@@ -76,7 +94,55 @@ Fieldset: groups related widgets with a box.
   <legend>Favorite Sitcom\</legend>
   widgets
 </fieldset>
+
+Combo box: <datalist>
+<datalist id="sport">
+   <option value="Baseball">
+   <option value="Basketball">
+   <option value="Football">
+   <option value="Hockey">
+   <option value="Soccer">
+</datalist>
 ```
+
+```
+Attribute 	Description 	Example
+maxlength 	Sets the maximum number of input characters. 	
+
+<!-- Only 4 chars max can be entered -->
+<input type="password" maxlength="4">
+
+minlength 	Sets the minimum number of input characters. 	
+
+<!-- At least 5 chars must be entered -->
+<input type="password" minlength="5">
+
+max 	Sets the maximum value that the input can have. 	
+
+<!-- Number may not exceed 212 -->
+<input type="number" max="212">
+
+min 	Sets the minimum value that the input can have. 	
+
+<!-- May not be earlier than July 4, 1976 -->
+<input type="date" min="1976-07-04">
+
+pattern 	Provides a pattern (called a regular expression) that the input must match. 	
+
+<!-- Value must be A, B, or C followed by single digit -->
+<input type="text" pattern="[ABC][0-9]">
+
+required 	States that the input is required and must not be left empty. 	
+
+<!-- At least one character must be entered -->
+<input type="password" required>
+
+step 	Sets the amount by which the value can change (default is 1). 	
+
+<!-- Number is changed by multiples of 5 -->
+<input type="range" step="5">
+```
+
 
 
 ### example form:
@@ -94,3 +160,62 @@ Fieldset: groups related widgets with a box.
    <input type="submit">
 </form>
 ```
+### Audio and Video
+
+\<audio> \<source src=
+- autoplay
+- controls
+- loop
+- muted
+
+Format 	File extension 	Description
+AAC (Advanced Audio Coding) 	.aac 	Designed to be the successor of the MP3 format with better sound quality.
+MP3 	.mp3 	The sound portion of an MPEG file. Most popular format for music players.
+Ogg Vorbis 	.ogg 	Open-source audio coding format developed by Xiph.Org Foundation.
+Wave (Waveform Audio File Format) 	.wav 	Developed by Microsoft and IBM, mainly for storing uncompressed audio on Windows.
+
+### Video
+
+\<audio> \<source src=
+- autoplay
+- controls
+- loop
+- muted
+- width
+
+Format 	File extension 	Description
+MPEG-4 or MP4 	.m4a
+.mp4 	Developed by the Moving Pictures Expert Group. m4a is audio only, but mp4 may contain video.
+Ogg Theora 	.ogg
+.ogv
+.ogm 	Open video compression format developed by Xiph.Org Foundation.
+WebM 	.webm 	Open media format developed by Mozilla, Opera, Adobe, and Google for the web.
+
+\<iframe>
+```
+<p>Watch this funny video!</p>
+
+<iframe width="460" height="250" src="https://www.youtube.com/embed/g4hvUvBmoaA?rel=0&autoplay=1">
+</iframe>
+allow="autoplay" is needed sometimes depending on browsers
+```
+### \<script> and \<style>
+\<script>
+- type: if other than Javascript
+- src: unless containted directly in element
+\<style>
+
+### HTML guidelines
+
+use closing tags
+avoid self-closing tags
+use quotes for attribute values
+use double quotes
+use lowercase for all tags and attributes
+Start block elements on new lines
+Indent nested elements consistently
+separat content from presentation and functionality
+use CSS for layout
+Validate HTML
+
+
