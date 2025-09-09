@@ -85,8 +85,9 @@
 ***
 
 fallback
-  - polyfill
- 
+
+- polyfill
+
 ``` html
 Fieldset: groups related widgets with a box.
 <fieldset>
@@ -130,18 +131,18 @@ Combo box: <datalist>
   - width
   - `<source src=>`
 - `<iframe>`
-  - `width=` 
+  - `width=`
   - `height=`
   - `src=`
 
 | Format                            | File extension | Description                                                                                  |
 | --------------------------------- | -------------- | -------------------------------------------------------------------------------------------- |
-| **Audio**                         |
+| **Audio**                         |                |                                                                                              |
 | AAC (Advanced Audio Coding)       | .aac           | Designed to be the successor of the MP3 format with better sound quality.                    |
 | MP3                               | .mp3           | The sound portion of an MPEG file. Most popular format for music players.                    |
 | Ogg Vorbis                        | .ogg           | Open-source audio coding format developed by Xiph.Org Foundation.                            |
 | Wave (Waveform Audio File Format) | .wav           | Developed by Microsoft and IBM, mainly for storing uncompressed audio on Windows.            |
-| **Video**                         |
+| **Video**                         |                |                                                                                              |
 | MPEG-4 or MP4                     | .m4a .mp4      | Developed by the Moving Pictures Expert Group. m4a is audio only, but mp4 may contain video. |
 | Ogg Theora                        | .ogg .ogv .ogm | Open video compression format developed by Xiph.Org Foundation.                              |
 | WebM                              | .webm          | Open media format developed by Mozilla, Opera, Adobe, and Google for the web.                |
@@ -169,6 +170,7 @@ Combo box: <datalist>
 ### Example Form
 
 #### TODO Create example with all elements
+
 ```html
 <form action="https://example.com/apply" method="POST">
    <p>
