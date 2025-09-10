@@ -49,7 +49,7 @@
 ### Form widgets
 
 - `<input>`
-  - `type=`
+  - type=
     - text textbox
     - submit
     - button (allows text and images)
@@ -68,19 +68,46 @@
     - month
     - time
     - radio (name= value= id= ) - same names get grouped together
-  - `name=`
-  - `id=`
-  - `placeholder`
-  - `value=`
+  - name=
+  - id=
+  - placeholder
+  - value=
 - `<textarea>`
   - rows
   - cols
 - `<select>` dropdown menu
-  - `name=`  
-  - `size=` (creates a listbox)
+  - name=  
+  - size= (creates a listbox)
   - multipule (select 1+, must use size)
   - `<option>`
-    - `value=`
+    - value=
+
+***
+test test
+- `<input>`
+
+| attribute | value |
+|---|---|
+|type=||
+    ||text textbox|
+    - submit
+    - button (allows text and images)
+    - password (size, maxlength)
+    - checkbox (boolean can be checked)
+    - date (common attributes, min and max)
+    - color
+    - number (common attributes, min and max)
+    - range (min, max, value)
+    - url
+    - tel
+    - email
+    - search
+    - datetime-local
+    - week
+    - month
+    - time
+    - radio (name= value= id= ) - same names get grouped together
+  - name=
 
 ***
 
@@ -128,12 +155,12 @@ Combo box: <datalist>
   - controls
   - loop
   - muted
-  - width
+  - width=
   - `<source src=>`
 - `<iframe>`
-  - `width=`
-  - `height=`
-  - `src=`
+  - width=
+  - height=
+  - src=
 
 | Format                            | File extension | Description                                                                                  |
 | --------------------------------- | -------------- | -------------------------------------------------------------------------------------------- |
@@ -150,8 +177,8 @@ Combo box: <datalist>
 ### `<script>` and `<style>`
 
 - `<script>`
-  - `type=` if other than Javascript
-  - `src:` unless containted directly in element
+  - type= (if other than Javascript)
+  - src: (unless containted directly in element)
 - `<style>`
 
 ### HTML guidelines
@@ -183,4 +210,32 @@ Combo box: <datalist>
    </p>
    <input type="submit">
 </form>
+```
+## Lesson 3: Using CSS in HTML
+
+```
+selector {
+  property: value;
+}
+
+inline style
+embedded stylesheet
+external stylesheet: <link href="styles.css" rel="stylesheet">
+
+selectors
+- element
+- class: .example
+- ID selector: #example
+- pseudo-class a:hover, span.highlight
+    - :disabled - Element is disabled.
+    - :hover - Mouse is hovering over the element.
+    - :empty - Element has no child elements.
+    - :lang(language) - Element contains text in a specified language.
+    - :nth-child(n) - Element is the parent element's nth child.
+- universal *
+- multiple ,
+- child >
+
+
+
 ```
