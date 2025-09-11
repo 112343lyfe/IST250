@@ -211,7 +211,7 @@ Combo box: <datalist>
    <input type="submit">
 </form>
 ```
-## Lesson 3: Using CSS in HTML
+## Lesson 4: Using CSS in HTML
 
 ```
 selector {
@@ -225,7 +225,7 @@ external stylesheet: <link href="styles.css" rel="stylesheet">
 selectors
 - element
 - class: .example
-- ID selector: #example
+- ID: #example
 - pseudo-class a:hover, span.highlight
     - :disabled - Element is disabled.
     - :hover - Mouse is hovering over the element.
@@ -235,6 +235,25 @@ selectors
 - universal *
 - multiple ,
 - child >
+- sibling
+  - general ~
+  - adjacent +
+- attribute
+  - exact value [=]
+  - whole word [~=]
+  - bigins with [^=]
+- pseudo-element
+  |Pseudo-element| 	Explanation |	CSS example|
+|----|----|----|
+|::after |	Add content after the matched element. |	li::after { content: "<" }|
+::before 	Add content before the matched element. 	li::before { content: "***" }
+::first-line 	Match the first line of text in a block element. 	p::first-line { color: red }
+::first-letter 	Match the first letter of text in a block element. 	p::first-letter { font-size:200% }
+::selection 	Matches the text selected by user. 	::selection { background: yellow }
+
+###Color property
+
+
 
 
 
