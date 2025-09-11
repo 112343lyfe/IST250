@@ -1,16 +1,18 @@
-# IST250 Notes  omit in toc -->
+# IST250 Notes <!-- omit in toc -->
 
-- [IST250 Notes  omit in toc --\>](#ist250-notes--omit-in-toc---)
-  - [Lesson 1](#lesson-1)
-  - [Lesson 2](#lesson-2)
-  - [Lesson 3](#lesson-3)
-    - [`<form>`](#form)
-    - [Form widgets](#form-widgets)
-    - [Audio and Video](#audio-and-video)
-    - [`<script>` and `<style>`](#script-and-style)
-    - [HTML guidelines](#html-guidelines)
-    - [Example Form](#example-form)
-      - [TODO Create example with all elements](#todo-create-example-with-all-elements)
+- [Lesson 1](#lesson-1)
+- [Lesson 2](#lesson-2)
+- [Lesson 3](#lesson-3)
+  - [Forms](#forms)
+  - [Form widgets](#form-widgets)
+  - [Audio and Video](#audio-and-video)
+  - [`<script>` and `<style>`](#script-and-style)
+  - [HTML guidelines](#html-guidelines)
+  - [Example Form](#example-form)
+    - [TODO Create example with all elements](#todo-create-example-with-all-elements)
+- [Lesson 4: Using CSS in HTML](#lesson-4-using-css-in-html)
+  - [Selectors](#selectors)
+  - [Color property](#color-property)
 
 ## Lesson 1
 
@@ -37,86 +39,64 @@
 
 ***
 
-### `<form>`
+### Forms
 
 - action: where to send data
 - method: default GET or POST
 - For binary date add: add enctype="multipart/form-data" for binary data
-- `<form action="https://example.com/apply" method="POST" add enctype="multipart/form-data" for binary data>`
+- `<form action="https://example.com/apply" method="POST" add enctype="multipart/form-data" for binary data></form>`
 
 ***
 
 ### Form widgets
 
-- `<input>`
-  - type=
-    - text textbox
-    - submit
-    - button (allows text and images)
-    - password (size, maxlength)
-    - checkbox (boolean can be checked)
-    - date (common attributes, min and max)
-    - color
-    - number (common attributes, min and max)
-    - range (min, max, value)
-    - url
-    - tel
-    - email
-    - search
-    - datetime-local
-    - week
-    - month
-    - time
-    - radio (name= value= id= ) - same names get grouped together
-  - name=
-  - id=
-  - placeholder
-  - value=
-- `<textarea>`
-  - rows
-  - cols
-- `<select>` dropdown menu
-  - name=  
-  - size= (creates a listbox)
-  - multipule (select 1+, must use size)
-  - `<option>`
-    - value=
+|      Element | attribute      | values         | discription                                                                                                             |
+| -----------: | :------------- | :------------- | :---------------------------------------------------------------------------------------------------------------------- |
+|    `<input>` |                |                |                                                                                                                         |
+|              | type=          |                |                                                                                                                         |
+|              |                | text           |                                                                                                                         |
+|              |                | submit         |                                                                                                                         |
+|              |                | button         | allows text and images                                                                                                  |
+|              |                | password       | size, maxlength                                                                                                         |
+|              |                | checkbox       | boolean can be checked                                                                                                  |
+|              |                | date           | common attributes, min and max                                                                                          |
+|              |                | color          |                                                                                                                         |
+|              |                | number         | common attributes, min and max                                                                                          |
+|              |                | range          | min, max, value                                                                                                         |
+|              |                | url            |                                                                                                                         |
+|              |                | tel            |                                                                                                                         |
+|              |                | email          |                                                                                                                         |
+|              |                | search         |                                                                                                                         |
+|              |                | datetime-local |                                                                                                                         |
+|              |                | week           |                                                                                                                         |
+|              |                | month          |                                                                                                                         |
+|              |                | time           |                                                                                                                         |
+|              |                | radio          | (name= value= id= ) - same names get grouped together                                                                   |
+|              | name=          |                |                                                                                                                         |
+|              | id=            |                |                                                                                                                         |
+|              | placeholder=   |                |                                                                                                                         |
+|              | value=         |                |                                                                                                                         |
+| `<textarea>` |                |                |                                                                                                                         |
+|              | rows=          |                |                                                                                                                         |
+|              | cols=          |                |                                                                                                                         |
+|   `<select>` |                |                |                                                                                                                         |
+|              | name=          |                |                                                                                                                         |
+|              | size=          |                | creates a listbox                                                                                                       |
+|              | multipule      |                | select multpules. must be combined with size attribute                                                                  |
+|   `<option>` |                |                |                                                                                                                         |
+|              | value=         |                |                                                                                                                         |
+|    **Other** | **Attributes** |                |                                                                                                                         |
+|              | maxlength=     |                | Sets the maximum number of input characters.                                 `<input type="password" maxlength="4">`    |
+|              | minlength=     |                | Sets the minimum number of input characters.                                 `<input type="password" minlength="5">`    |
+|              | max=           |                | Sets the maximum value that the input can have.                              `<input type="number" max="212">`          |
+|              | min=           |                | Sets the minimum value that the input can have.                              `<input type="date" min="1976-07-04">`     |
+|              | pattern=       |                | Provides a pattern (called a regular expression) that the input must match.  `<input type="text" pattern="[ABC][0-9]">` |
+|              | required=      |                | States that the input is required and must not be left empty.                `<input type="password" required>`         |
+|              | step=          |                | Sets the amount by which the value can change (default is 1).                `<input type="range" step="5">`            |
 
-***
-test test
-- `<input>`
+- `<fieldset>` groups related widgets with a box
 
-| attribute | value |
-|---|---|
-|type=||
-    ||text textbox|
-    - submit
-    - button (allows text and images)
-    - password (size, maxlength)
-    - checkbox (boolean can be checked)
-    - date (common attributes, min and max)
-    - color
-    - number (common attributes, min and max)
-    - range (min, max, value)
-    - url
-    - tel
-    - email
-    - search
-    - datetime-local
-    - week
-    - month
-    - time
-    - radio (name= value= id= ) - same names get grouped together
-  - name=
-
-***
-
-fallback
-
-- polyfill
-
-``` html
-Fieldset: groups related widgets with a box.
+```html
 <fieldset>
   <legend>Favorite Sitcom\</legend>
   widgets
@@ -132,15 +112,9 @@ Combo box: <datalist>
 </datalist>
 ```
 
-| Attribute | Description                                                                 | Example                                    |
-| --------- | --------------------------------------------------------------------------- | ------------------------------------------ |
-| maxlength | Sets the maximum number of input characters.                                | `<input type="password" maxlength="4">`    |
-| minlength | Sets the minimum number of input characters.                                | `<input type="password" minlength="5">`    |
-| max       | Sets the maximum value that the input can have.                             | `<input type="number" max="212">`          |
-| min       | Sets the minimum value that the input can have.                             | `<input type="date" min="1976-07-04">`     |
-| pattern   | Provides a pattern (called a regular expression) that the input must match. | `<input type="text" pattern="[ABC][0-9]">` |
-| required  | States that the input is required and must not be left empty.               | `<input type="password" required>`         |
-| step      | Sets the amount by which the value can change (default is 1).               | `<input type="range" step="5">`            |
+- fallback: solution if advanced widget are unsupport on client. Common is "polyfill"
+
+***
 
 ### Audio and Video
 
@@ -173,6 +147,8 @@ Combo box: <datalist>
 | MPEG-4 or MP4                     | .m4a .mp4      | Developed by the Moving Pictures Expert Group. m4a is audio only, but mp4 may contain video. |
 | Ogg Theora                        | .ogg .ogv .ogm | Open video compression format developed by Xiph.Org Foundation.                              |
 | WebM                              | .webm          | Open media format developed by Mozilla, Opera, Adobe, and Google for the web.                |
+
+***
 
 ### `<script>` and `<style>`
 
@@ -211,27 +187,34 @@ Combo box: <datalist>
    <input type="submit">
 </form>
 ```
+
+***
+
 ## Lesson 4: Using CSS in HTML
 
-```
+```css
 selector {
   property: value;
 }
+```
 
-inline style
-embedded stylesheet
-external stylesheet: <link href="styles.css" rel="stylesheet">
+- inline style
+- embedded stylesheet
+- external stylesheet: `<link href="styles.css" rel="stylesheet">`
 
-selectors
+***
+
+### Selectors
+
 - element
 - class: .example
 - ID: #example
 - pseudo-class a:hover, span.highlight
-    - :disabled - Element is disabled.
-    - :hover - Mouse is hovering over the element.
-    - :empty - Element has no child elements.
-    - :lang(language) - Element contains text in a specified language.
-    - :nth-child(n) - Element is the parent element's nth child.
+  - :disabled - Element is disabled.
+  - :hover - Mouse is hovering over the element.
+  - :empty - Element has no child elements.
+  - :lang(language) - Element contains text in a specified language.
+  - :nth-child(n) - Element is the parent element's nth child.
 - universal *
 - multiple ,
 - child >
@@ -242,19 +225,13 @@ selectors
   - exact value [=]
   - whole word [~=]
   - bigins with [^=]
-- pseudo-element
-  |Pseudo-element| 	Explanation |	CSS example|
-|----|----|----|
-|::after |	Add content after the matched element. |	li::after { content: "<" }|
-::before 	Add content before the matched element. 	li::before { content: "***" }
-::first-line 	Match the first line of text in a block element. 	p::first-line { color: red }
-::first-letter 	Match the first letter of text in a block element. 	p::first-letter { font-size:200% }
-::selection 	Matches the text selected by user. 	::selection { background: yellow }
 
-###Color property
+| Pseudo-element | Explanation                                        | CSS example                        |
+| -------------- | -------------------------------------------------- | ---------------------------------- |
+| ::after        | Add content after the matched element.             | li::after { content: "<" }         |
+| ::before       | Add content before the matched element.            | li::before { content: "***" }      |
+| ::first-line   | Match the first line of text in a block element.   | p::first-line { color: red }       |
+| ::first-letter | Match the first letter of text in a block element. | p::first-letter { font-size:200% } |
+| ::selection    | Matches the text selected by user.                 | ::selection { background: yellow } |
 
-
-
-
-
-```
+### Color property
