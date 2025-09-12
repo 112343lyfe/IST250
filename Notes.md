@@ -6,13 +6,13 @@
   - [Forms](#forms)
   - [Form widgets](#form-widgets)
   - [Audio and Video](#audio-and-video)
-  - [`<script>` and `<style>`](#script-and-style)
+  - [Script and Style](#script-and-style)
   - [HTML guidelines](#html-guidelines)
   - [Example Form](#example-form)
     - [TODO Create example with all elements](#todo-create-example-with-all-elements)
 - [Lesson 4: Using CSS in HTML](#lesson-4-using-css-in-html)
   - [Selectors](#selectors)
-  - [Color property](#color-property)
+  - [Common Properties](#common-properties)
 
 ## Lesson 1
 
@@ -265,6 +265,75 @@ block - Displays the element as a block element, like p, h1, or div elements.
 none - Hides the element from being displayed, like style elements.
 inline-block - Displays the contents of the element as a block element, but formats the element as an inline element.
 list-item - Displays the contents of the element as a list item element.
+
+font
+
+    The font-family property specifies the font family, such as "Times New Roman" or serif.
+    The font-size property changes the font size, such as 120%, small, or 12px.
+    The font-weight property specifies the font weight, such as normal or bold.
+    The font-style property changes the text style, such as normal, italic, or oblique.
+    The font-variant property specifies the variant of the text, such as normal or small-caps.
+    The font property is shorthand for setting several font properties at the same time. Ex: font: italic 12pt Georgia, serif;
+
+  Good practice is to start the list with the intended font and end with a generic family. Ex: font-family: Arial, Helvetica, sans-serif;
+
+  Generic family 	Distinguishing features 	Example fonts
+Serif 	"Embellishments" like finishing strokes or flare ends 	Garamond
+Georgia
+Times New Roman
+Sans-Serif 	Plain stroke ends 	Arial
+Helvetica
+Verdana
+Cursive 	Cursive or calligraphy characteristics like joined strokes 	Brush Script MT
+Comic Sans MS
+Lucida Handwriting
+Fantasy 	Decorative 	Impact
+Luminari
+Monospace 	Constant width for letters, punctuation, and space 	Consolas
+Courier New
+
+An absolute size is a size that is fixed and independent of other CSS sizes. Absolute size units include:
+
+    cm - centimeters
+    mm - millimeters
+    in - inches
+    px - pixels (1px = 1/96in)
+    pt - points (1pt = 1/72in)
+    pc - pica (1pc = 12pt)
+
+A relative size is a size that is relative to another size. Some common relative size units include:
+
+    em - Relative to the element's font size. Ex: 2em = 2 × current font size.
+    rem - Relative to the root element's font size. Ex: 1.5rem = 1.5 × <html> element's font size.
+    vw - 1% of the viewport's width. Ex: 10vw = 10% of browser's width.
+    vh - 1% of the viewport's height. Ex: 5vh = 5% of browser's height.
+    % - Percentage of the element's font size. Ex: 120% = 20% larger than the current font size.
+
+
+Text properties
+
+Many CSS properties control how text is displayed. Some common CSS text properties include:
+
+    The text-align property changes the horizontal alignment of text for an element. Possible values are: left, right, center, and justify.
+
+    The text-decoration property can add or remove text decorations like underlining or a line-through. Possible values are: overline, line-through, underline, and none.
+
+    The text-transform property converts letters to UPPERCASE, lowercase, or Capitalizes Initial Letters. Possible values are: uppercase, lowercase, and capitalize.
+
+    The text-indent property specifies the first line's indentation amount.
+
+Alignment 	CSS example 	Displayed
+left 	text-align: left 	
+Example of wrapped text using the horizontal alignment CSS property.
+right 	text-align: right 	
+Example of wrapped text using the horizontal alignment CSS property.
+center 	text-align: center 	
+Example of wrapped text using the horizontal alignment CSS property.
+justify 	text-align: justify 	
+Example of wrapped text using the horizontal alignment CSS property.
+
+
+
 
 CSS variables
 :root { selector has a globle scope
