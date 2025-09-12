@@ -150,7 +150,7 @@ Combo box: <datalist>
 
 ***
 
-### `<script>` and `<style>`
+### Script and Style
 
 - `<script>`
   - type= (if other than Javascript)
@@ -234,4 +234,63 @@ selector {
 | ::first-letter | Match the first letter of text in a block element. | p::first-letter { font-size:200% } |
 | ::selection    | Matches the text selected by user.                 | ::selection { background: yellow } |
 
-### Color property
+### Common Properties
+
+Color
+RGB: rgb(red, green, blue) 0-255
+hexadecimal #000000
+HSL: hsl(hue, saturation, lightness)
+RGBA: rgba(red, green, blue, alpha)
+HSLA: hsla(hue, saturation, lightness, alpha)
+
+Background
+background-color: RGB, RGBA, HSL, HSLA
+background-image: url('example.png')
+background
+
+float
+none - Element does not float (default value)
+left - Element floats to parent container's left side
+right - Element floats to parent container's right side
+
+clear: moves below previous float
+none - Element allowed to float (default value)
+left - Stop floating on parent container's left side
+right - Stop floating on parent container's right side
+both - Stop floating on both sides
+
+display
+inline - Displays the element as an inline element, like span or a elements.
+block - Displays the element as a block element, like p, h1, or div elements.
+none - Hides the element from being displayed, like style elements.
+inline-block - Displays the contents of the element as a block element, but formats the element as an inline element.
+list-item - Displays the contents of the element as a list item element.
+
+CSS variables
+:root { selector has a globle scope
+--my-example: red; }
+accessed with var(--my-example);
+
+Box model components
+Content: The innermost box contains the content of the element, such as text and images.
+Padding: The padding box contains the content box and adds a transparent area around the content.
+Border: The border box contains the padded content and adds an optionally colored area around the padding.
+Margin: The margin box contains all three boxes and adds a transparent area around the border.
+
+box sizing
+One value - Specifies uniform thickness around the box's four sides. Ex: margin: 20px; specifies 20px margin thickness around the box.
+Two values - Specifies top and bottom, right and left thickness. Ex: margin: 10px 20px; specifies 10px top and bottom margins and 20px right and left margins.
+Three values - Specifies top, right and left, and bottom thickness. Ex: margin: 10px 30px 20px; specifies 10px top margin, 30px right and left margins, and 20px bottom margin.
+Four values - Specifies top, right, bottom, and left thickness. Ex: margin: 10px 30px 20px 40px; specifies 10px top margin, 30px right margin, 20px bottom margin, and 40px left margin.
+
+Contect width and height
+
+Border styles
+
+The border-width property specifies the border's width. Ex: border-width: 5px; specifies a border that is 5px thick.
+The border-style property specifies the border's style. Ex: border-style: dashed; specifies a border that is dashed.
+The border-color property specifies the border's color. Ex: border-color: green; specifies a border that is green.
+solid, dashed, dotted, none, double, grove, ridge, inset, outset
+
+Margin collapsing? and horizontal centering
+
