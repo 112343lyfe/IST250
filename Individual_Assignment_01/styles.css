@@ -1,0 +1,41 @@
+/* trying colors */
+:root {
+    --headerbg: black;  /*accessed with var()*/
+    --header-text: white;
+}
+
+
+h1 {}
+
+.sticky-header {
+    position: sticky;
+    padding:10px 20px;
+    top: 0;
+    background-color: var(--headerbg);
+    color: var(--header-text);
+}
+.sticky-header > a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.fixed-footer {
+  position: fixed;
+  padding: 20px 10px;
+  bottom: 0;
+}
+body {
+    padding: 60px;
+    /* background-color: rgb(30, 30, 30);
+    filter: invert(1); */
+}
+
+#images img {
+    max-width: 100%;
+    height: auto;
+}
+
+#images {
+    background-color: gray;
+    filter: invert(1);
+}
