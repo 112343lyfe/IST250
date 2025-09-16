@@ -364,8 +364,65 @@ solid, dashed, dotted, none, double, grove, ridge, inset, outset
 Margin collapsing? and horizontal centering
 
 ///////  
+
 dl / dt / dd
 section, article, nav, aside, header, footer, main { display: block;}
 global attributes
 ARIA, roles
+ ///////
+ 
+ 5.1 Syntax and variables
+ ECMAScript, JavaScript
+ interpreter (JavaScript engines), JIT compliations.
+
+ variable: named container
+ variable declaration: declares new variable with keyword "let"
+ assignment: give variable  a value
+ initializing: assigning value with variable declaration
+ identifier: name created for an item liek a variabled
+ constant: initialized avariable that cannot change (const)
+
+ Data types
+ dynamic typing: determines variable's type at run-time
+
+ 
+Table 5.1.1: Common JavaScript data types.
+Data type 	Description 	Example
+string 	Group of characters delimited with 'single' or "double" quotes 	
+
+let name = "Naya";
+let quote = 'He asked, "Shall we play a game?"';
+
+number 	Numbers with or without decimal places 	
+
+let highScore = 950;
+let pi = 3.14;
+
+boolean 	true or false 	
+
+let hungry = true;
+let thirsty = false;
+
+array 	List of items 	
+
+let teams = ["Broncos", "Cowboys", "49ers"];
+
+object 	Collection of property and value pairs 	
+
+let movie = { title:"Sing", rating:"PG" };
+
+undefined 	Variable that has not been assigned a value 	
+
+let message;
+
+null 	Intentionally absent of any object value 	
+
+let book = null;
+
+// single line
+/* multi-line */
+
+Input and output
+
+
 
