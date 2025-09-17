@@ -423,6 +423,126 @@ let book = null;
 /* multi-line */
 
 Input and output
+prompt()
+console.log()
+
+Arithmetic
+Arithmetic operator 	Description 	Example
++ 	Add 	
+
+// x = 3
+x = 1 + 2;
+
+- 	Subtract 	
+
+// x = 1
+x = 2 - 1;
+
+* 	Multiply 	
+
+// x = 6
+x = 2 * 3;
+
+/ 	Divide 	
+
+// x = 0.5
+x = 1 / 2;
+
+% 	Modulus (remainder) 	
+
+// x = 0
+x = 4 % 2;
+
+** 	Exponentiation 	
+
+// x = 2 * 2 * 2 = 8
+x = 2 ** 3;
+
+++ 	Increment 	
+
+// Same as x = x + 1
+x++;
+
+-- 	Decrement 	
+
+// Same as x = x - 1
+x--;
+
+
+Assignment operator 	Description 	Example
++= 	Add to 	
+
+// Same as x = x + 2
+x += 2;
+
+-= 	Subtract from 	
+
+// Same as x = x - 2
+x -= 2;
+
+*= 	Multiply by 	
+
+// Same as x = x * 3
+x *= 3;
+
+/= 	Divide by 	
+
+// Same as x = x / 3
+x /= 3;
+
+%= 	Mod by 	
+
+// Same as x = x % 4
+x %= 4;
+
+parselnt()
+paseFloat()
+
+if (condition) {}
+
+Comparison operator 	Name 	Example
+== 	Equality 	
+
+2 == 2          // true
+"bat" == "bat"  // true
+
+!= 	Inequality 	
+
+2 != 3          // true
+"bat" != "zoo"  // true
+
+=== 	Identity 	
+
+2 === 2     // true
+"2" === 2   // false
+
+!== 	Non-identity 	
+
+2 !== 2     // false
+"2" !== 2   // true
+
+< 	Less than 	
+
+2 < 3          // true
+"bat" < "zoo"  // true
+
+<= 	Less than or equal 	
+
+2 <= 3          // true
+"bat" <= "bat"  // true
+
+> 	Greater than 	
+
+3 > 2          // true
+"zoo" > "bat"  // true
+
+>= 	Greater than or equal 	
+
+3 >= 2          // true
+"zoo" >= "zoo"  // true
+
+=== strict equality
+
 
 
 
