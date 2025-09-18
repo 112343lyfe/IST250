@@ -543,6 +543,84 @@ Comparison operator 	Name 	Example
 
 === strict equality
 
+Logical operator 	Name 	Description 	Example
+&& 	And 	True if both sides are true 	
+
+(1 < 2 && 2 < 3)  // true
+
+|| 	Or 	True if either side is true 	
+
+(1 < 2 || 2 < 0)  // true
+
+! 	Not 	True if expression is not true 	
+
+!(2 == 2)  // false
+
+Truthy values
+Example 	Description
+if (32) 	Non-zero number
+if ("cat") 	Non-empty string
+if (myObject) 	Object variable
+if (myArray) 	Array variable
+
+Fasly values
+Example 	Description
+if (0) 	Zero
+if ("") 	Empty string
+if (NaN) 	Not a number
+if (undefined) 	Variable that has not been assigned a value
+if (null) 	No object value
+
+Conditional (ternary) operator.
+condition ? expression1 : expression2
+
+switch statement.
+
+switch (expression) {
+   case value1:
+      // Statements executed when expression's value matches value1
+      break;   // optional
+   case value2:
+      // Statements executed when expression's value matches value2
+      break;   // optional
+   
+   // ...
+   
+   default:
+      // Statements executed when no cases match
+}
+
+while loop.
+
+while (condition) {
+   body
+}
+
+do-while loop.
+
+do {
+   body
+} while (condition);
+
+for loop.
+
+for (initialization; condition; finalExpression) {
+   body
+}
+
+## Functions
+Function declaration.
+
+function functionName(parameter1, parameter2, ...) {
+   // Statements to execute when function is called
+
+}
+
+<img width="788" height="674" alt="image" src="https://github.com/user-attachments/assets/473833b2-5c96-4f03-afcf-7a5ba97590ae" />
+
+
+
+
 
 
 
