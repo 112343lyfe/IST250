@@ -618,9 +618,22 @@ function functionName(parameter1, parameter2, ...) {
 
 <img width="788" height="674" alt="image" src="https://github.com/user-attachments/assets/473833b2-5c96-4f03-afcf-7a5ba97590ae" />
 
+Assigning a function expression to a variable.
+
+// Function name is omitted
+let displaySum = function(x, y, z) {
+   console.log(x + y + z);
+}
+
+// Function call
+displaySum(2, 5, 3);
 
 
+Construct 5.7.2: Arrow function declaration that returns a single expression.
 
+(parameter1, parameter2, ...) => expression
 
+Construct 5.7.3: Arrow function with multiple statements.
 
+(parameter1, parameter2, ...) => { statements; }
 
