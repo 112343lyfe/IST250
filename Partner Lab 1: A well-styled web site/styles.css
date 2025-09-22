@@ -4,6 +4,18 @@
     --header-text: white;
     --pagebg: tan;
 }
+
+/* text selection colors */
+::-moz-selection { /* Code for Firefox */
+  color: red;
+  background: yellow;
+}
+
+::selection {
+  color: red;
+  background: yellow;
+}
+
 body {
     padding: 60px;
     background-color: var(--pagebg);
