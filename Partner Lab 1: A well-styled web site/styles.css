@@ -1,0 +1,30 @@
+/* trying colors */
+:root {
+    --headerbg: black;
+    --header-text: white;
+    --pagebg: tan;
+}
+body {
+    padding: 60px;
+    background-color: var(--pagebg);
+    /*filter: invert(1); */
+}
+#header {
+    position: fixed;
+    width: 100%;
+    padding:10px 20px;
+    margin: 0;
+    top: 0;
+    background-color: var(--headerbg);
+    color: var(--header-text);
+    font-weight: bolder;
+}
+#footer {
+    position: fixed;
+    width: 100%;
+    padding: 0px 20px;
+    bottom: 0;
+    background-color: var(--headerbg);
+    color: var(--header-text);
+    /* text-align: right; */
+}
