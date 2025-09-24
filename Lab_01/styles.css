@@ -3,14 +3,63 @@
     --headerbg: black;
     --header-text: white;
     --pagebg: tan;
+    background-color: sandybrown;
 }
 
+/* for testing 
 * { 
   outline: 1px solid red;
   outline-offset: -1px;
 }
+  */
+
+header {
+  display: flex;
+  padding: 20px;
+  text-align: center;
+  font-size: x-large;
+  color: rgba(24, 52, 12, 0.988);
+  
+    & img {
+      max-width: 30%;
+      border-radius: 50%;
+      padding: 20px;
+    }
+    & p {
+      
+      margin: auto;
+      max-width: 70%;
+    }
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  flex-wrap: nowrap;
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  background-color: #333;
+    & a {
+      display: inline-block;
+      color: #f2f2f2;
+      text-align: center;
+      padding: 14px;
+      text-decoration: none;
+    }
+  }
+
+@media (max-width: 500px) {
+  nav {
+    flex-direction: column;
+  }
+}
+
 
 body {
   max-width: 960px;
-  margin: 200;
+  min-height: 1500px;
+  margin: auto;
+  padding: 20px;
 }
