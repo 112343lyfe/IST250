@@ -363,3 +363,277 @@ solid, dashed, dotted, none, double, grove, ridge, inset, outset
 
 Margin collapsing? and horizontal centering
 
+///////  
+
+dl / dt / dd
+section, article, nav, aside, header, footer, main { display: block;}
+global attributes
+ARIA, roles
+ ///////
+ 
+ 5.1 Syntax and variables
+ ECMAScript, JavaScript
+ interpreter (JavaScript engines), JIT compliations.
+
+ variable: named container
+ variable declaration: declares new variable with keyword "let"
+ assignment: give variable  a value
+ initializing: assigning value with variable declaration
+ identifier: name created for an item liek a variabled
+ constant: initialized avariable that cannot change (const)
+
+ Data types
+ dynamic typing: determines variable's type at run-time
+
+ 
+Table 5.1.1: Common JavaScript data types.
+Data type 	Description 	Example
+string 	Group of characters delimited with 'single' or "double" quotes 	
+
+let name = "Naya";
+let quote = 'He asked, "Shall we play a game?"';
+
+number 	Numbers with or without decimal places 	
+
+let highScore = 950;
+let pi = 3.14;
+
+boolean 	true or false 	
+
+let hungry = true;
+let thirsty = false;
+
+array 	List of items 	
+
+let teams = ["Broncos", "Cowboys", "49ers"];
+
+object 	Collection of property and value pairs 	
+
+let movie = { title:"Sing", rating:"PG" };
+
+undefined 	Variable that has not been assigned a value 	
+
+let message;
+
+null 	Intentionally absent of any object value 	
+
+let book = null;
+
+// single line
+/* multi-line */
+
+Input and output
+prompt()
+console.log()
+
+Arithmetic
+Arithmetic operator 	Description 	Example
++ 	Add 	
+
+// x = 3
+x = 1 + 2;
+
+- 	Subtract 	
+
+// x = 1
+x = 2 - 1;
+
+* 	Multiply 	
+
+// x = 6
+x = 2 * 3;
+
+/ 	Divide 	
+
+// x = 0.5
+x = 1 / 2;
+
+% 	Modulus (remainder) 	
+
+// x = 0
+x = 4 % 2;
+
+** 	Exponentiation 	
+
+// x = 2 * 2 * 2 = 8
+x = 2 ** 3;
+
+++ 	Increment 	
+
+// Same as x = x + 1
+x++;
+
+-- 	Decrement 	
+
+// Same as x = x - 1
+x--;
+
+
+Assignment operator 	Description 	Example
++= 	Add to 	
+
+// Same as x = x + 2
+x += 2;
+
+-= 	Subtract from 	
+
+// Same as x = x - 2
+x -= 2;
+
+*= 	Multiply by 	
+
+// Same as x = x * 3
+x *= 3;
+
+/= 	Divide by 	
+
+// Same as x = x / 3
+x /= 3;
+
+%= 	Mod by 	
+
+// Same as x = x % 4
+x %= 4;
+
+parselnt()
+paseFloat()
+
+if (condition) {}
+
+Comparison operator 	Name 	Example
+== 	Equality 	
+
+2 == 2          // true
+"bat" == "bat"  // true
+
+!= 	Inequality 	
+
+2 != 3          // true
+"bat" != "zoo"  // true
+
+=== 	Identity 	
+
+2 === 2     // true
+"2" === 2   // false
+
+!== 	Non-identity 	
+
+2 !== 2     // false
+"2" !== 2   // true
+
+< 	Less than 	
+
+2 < 3          // true
+"bat" < "zoo"  // true
+
+<= 	Less than or equal 	
+
+2 <= 3          // true
+"bat" <= "bat"  // true
+
+> 	Greater than 	
+
+3 > 2          // true
+"zoo" > "bat"  // true
+
+>= 	Greater than or equal 	
+
+3 >= 2          // true
+"zoo" >= "zoo"  // true
+
+=== strict equality
+
+Logical operator 	Name 	Description 	Example
+&& 	And 	True if both sides are true 	
+
+(1 < 2 && 2 < 3)  // true
+
+|| 	Or 	True if either side is true 	
+
+(1 < 2 || 2 < 0)  // true
+
+! 	Not 	True if expression is not true 	
+
+!(2 == 2)  // false
+
+Truthy values
+Example 	Description
+if (32) 	Non-zero number
+if ("cat") 	Non-empty string
+if (myObject) 	Object variable
+if (myArray) 	Array variable
+
+Fasly values
+Example 	Description
+if (0) 	Zero
+if ("") 	Empty string
+if (NaN) 	Not a number
+if (undefined) 	Variable that has not been assigned a value
+if (null) 	No object value
+
+Conditional (ternary) operator.
+condition ? expression1 : expression2
+
+switch statement.
+
+switch (expression) {
+   case value1:
+      // Statements executed when expression's value matches value1
+      break;   // optional
+   case value2:
+      // Statements executed when expression's value matches value2
+      break;   // optional
+   
+   // ...
+   
+   default:
+      // Statements executed when no cases match
+}
+
+while loop.
+
+while (condition) {
+   body
+}
+
+do-while loop.
+
+do {
+   body
+} while (condition);
+
+for loop.
+
+for (initialization; condition; finalExpression) {
+   body
+}
+
+## Functions
+Function declaration.
+
+function functionName(parameter1, parameter2, ...) {
+   // Statements to execute when function is called
+
+}
+
+<img width="788" height="674" alt="image" src="https://github.com/user-attachments/assets/473833b2-5c96-4f03-afcf-7a5ba97590ae" />
+
+Assigning a function expression to a variable.
+
+// Function name is omitted
+let displaySum = function(x, y, z) {
+   console.log(x + y + z);
+}
+
+// Function call
+displaySum(2, 5, 3);
+
+
+Construct 5.7.2: Arrow function declaration that returns a single expression.
+
+(parameter1, parameter2, ...) => expression
+
+Construct 5.7.3: Arrow function with multiple statements.
+
+(parameter1, parameter2, ...) => { statements; }
+

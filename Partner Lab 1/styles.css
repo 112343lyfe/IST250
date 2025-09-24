@@ -1,0 +1,16 @@
+/* trying colors */
+:root {
+    --headerbg: black;
+    --header-text: white;
+    --pagebg: tan;
+}
+
+* { 
+  outline: 1px solid red;
+  outline-offset: -1px;
+}
+
+body {
+  max-width: 960px;
+  margin: 200;
+}
