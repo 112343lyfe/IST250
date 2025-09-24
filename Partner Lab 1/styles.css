@@ -5,6 +5,11 @@
     --pagebg: tan;
 }
 
+/* { 
+  outline: 1px solid red;
+  outline-offset: -1px;
+}*/
+
 /* text selection colors */
 ::-moz-selection { /* Code for Firefox */
   color: red;
