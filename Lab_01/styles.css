@@ -1,50 +1,80 @@
+/*
+____TODO____ 
+- [ ] .topbar mobile issue
+- [ ] change px to % for responsiveness?
+- [ ] reorder properties for uniformity
+- [ ] space at top of page??? need for top 0 on .topbar?
+
+____PROPERTY ORDER____
+- Positioning:  position, top, right, bottom, left
+- Float:  float, clear
+- Display:  display, visibility
+- Box Model:  margin, padding, border, width, height
+- Typography: font-size, line-height, color, text-align
+- Background: background, background-color, background-image
+- Others: opacity, z-index, transition, transform
+
+___________ 
+*/
+
+  /* COLOR TESTING */
 :root {
-    /* Colors */
-    color:;
-    background-color:wheat;
-    --2ndary-bg: rgb(196, 131, 75);
-    --2ndary-text: darkgreen;
+  color:;
+  background-color:wheat;
+  --2ndary-bg: rgb(196, 131, 75);
+  --2ndary-text: darkgreen;
 }
 
-/* for testing
+  /* SHOW BLOCKS */
 * { 
   outline: 1px solid red;
   outline-offset: -1px;
-} */
+} 
 
-h1 {
-  
-}
+h1 {}
 
 h2 {
+  font-size:;
   margin:0px;
   padding: 5px;
+  /* white-space: nowrap; */
+}
+
+h3 {
+  text-align: center;
+}
+
+p {
+
 }
 
 body {
   min-height: 1500px;
-  margin: auto;
+  margin: 0;
 }
 
 .topbar {
-  display: block;
   width: 100%;
-  height: 46px;;
+  height: 46px;
+  padding: ;
+  border-top: solid;
+  border-bottom: solid;
+  margin: 0px;
+  background-color: var(--2ndary-bg);
+  text-align: center;
+  display: block;
   position: fixed;
   top: 0;
-  text-align: center;
-  background-color: var(--2ndary-bg);
+
+
 }
 
 header {
   display: flex;
   flex-direction: row-reverse;
   margin: 46px auto 0 auto;
-  position:;
-  top: 48px;
   align-items: center;
   max-width: 920px;
-  padding: 0px;
   font-size: x-large;
   & img {
     max-width: 30%;
@@ -63,6 +93,8 @@ nav {
   top: 46px;
   font-weight: bold;
   background-color: var(--2ndary-bg);
+  border-bottom: solid;
+  border-top: solid;
     & a {
       display: inline-block;
       color: var(--2ndary-text);
@@ -87,8 +119,23 @@ main {
   max-width: 920px;
   margin: auto;
 }
+
 .summaryCard {
-  
+  max-width: 500px;
+  margin: auto;
+  & img {
+    max-width: 25%;
+    height:auto;
+    float: left;
+  }
+  & h4 {
+    text-align: center;
+    
+    margin: 3px;
+
+  }
+  & .summary {
+    margin 30px;
+    color:;
+  }
 }
-
-
