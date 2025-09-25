@@ -1,3 +1,7 @@
+/* TODO
+- [ ] 
+
+*/
 /* trying colors */
 :root {
     /* Colors */
@@ -19,21 +23,14 @@ body {
 }
 
 header {
-  max-width:;
-  margin: auto;
-  padding: 20px;
-  font-size: x-large;
-}
-header > img {
-    width:;
-    border: 3px solid var(--2ndary-bg);
+  & img {
     border-radius: 50%;
+    float:right;
+  }
+  & H1 {
     float:;
   }
-
-header > p {
-    float:;
-  }
+}
 
 
 nav {
@@ -47,11 +44,12 @@ nav {
   background-color: var(--2ndary-bg);
   clear: both;
     & a {
-      display: inline-block;
+      display: block;
       color: var(--2ndary-text);
       text-align: center;
       padding: 14px 50px;
       text-decoration: none;
+      max-height: fit-content;
     }
     & a:hover {
         color:;
@@ -60,18 +58,10 @@ nav {
       }
   }
 /* to change nav on small screens */
-@media (max-width: 500px) {
+@media (max-width: 650px) {
   nav {
     flex-direction: column;
   }
-}
-
-main {
-  max-width: 920px;
-  margin: auto;
-}
-.summaryCard {
-  
 }
 
 
