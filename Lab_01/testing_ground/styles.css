@@ -1,0 +1,77 @@
+/* trying colors */
+:root {
+    /* Colors */
+    color:;
+    background-color:wheat;
+    --2ndary-bg: rgb(196, 131, 75);
+    --2ndary-text: darkgreen;
+}
+
+/* for testing */
+* { 
+  outline: 1px solid red;
+  outline-offset: -1px;
+} 
+
+body {
+  min-height: 1500px;
+  margin: auto;
+}
+
+header {
+  max-width:;
+  margin: auto;
+  padding: 20px;
+  font-size: x-large;
+}
+header > img {
+    width:;
+    border: 3px solid var(--2ndary-bg);
+    border-radius: 50%;
+    float:;
+  }
+
+header > p {
+    float:;
+  }
+
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content:center;
+  flex-wrap: nowrap;
+  position: sticky;
+  top: 10px;
+  font-weight: bold;
+  background-color: var(--2ndary-bg);
+  clear: both;
+    & a {
+      display: inline-block;
+      color: var(--2ndary-text);
+      text-align: center;
+      padding: 14px 50px;
+      text-decoration: none;
+    }
+    & a:hover {
+        color:;
+        text-transform:uppercase;
+        background-color:;
+      }
+  }
+/* to change nav on small screens */
+@media (max-width: 500px) {
+  nav {
+    flex-direction: column;
+  }
+}
+
+main {
+  max-width: 920px;
+  margin: auto;
+}
+.summaryCard {
+  
+}
+
+

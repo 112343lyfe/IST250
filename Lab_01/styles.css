@@ -1,65 +1,82 @@
 /* trying colors */
 :root {
-    --headerbg: black;
-    --header-text: white;
-    --pagebg: tan;
-    background-color: sandybrown;
+    /* Colors */
+    color:;
+    background-color:wheat;
+    --2ndary-bg: rgb(196, 131, 75);
+    --2ndary-text: darkgreen;
 }
 
-/* for testing 
+/* for testing */
 * { 
   outline: 1px solid red;
   outline-offset: -1px;
+} 
+
+body {
+  min-height: 1500px;
+  margin: auto;
 }
-  */
+
+.topbar {
+  width: 100%;
+  height: 10px;
+  position: fixed;
+  top: 0;
+  background-color: var(--2ndary-bg);
+}
 
 header {
-  display: flex;
+  max-width: 920px;
+  margin: auto;
   padding: 20px;
-  text-align: center;
   font-size: x-large;
-  color: rgba(24, 52, 12, 0.988);
-  
-    & img {
-      max-width: 30%;
-      border-radius: 50%;
-      padding: 20px;
-    }
-    & p {
-      
-      margin: auto;
-      max-width: 70%;
-    }
+  & img {
+    width:230px;
+    border: 3px solid var(--2ndary-bg);
+    border-radius: 50%;
+    float: right;
+  }
+  & p {
+    float: left;
+  }
 }
-
 nav {
   display: flex;
   flex-direction: row;
-  justify-content: space-around;
+  justify-content:center;
   flex-wrap: nowrap;
   position: sticky;
-  top: 0;
-  overflow: hidden;
-  background-color: #333;
+  top: 10px;
+  font-weight: bold;
+  background-color: var(--2ndary-bg);
+  clear: both;
     & a {
       display: inline-block;
-      color: #f2f2f2;
+      color: var(--2ndary-text);
       text-align: center;
-      padding: 14px;
+      padding: 14px 50px;
       text-decoration: none;
     }
+    & a:hover {
+        color:;
+        text-transform:uppercase;
+        background-color:;
+      }
   }
-
+/* to change nav on small screens */
 @media (max-width: 500px) {
   nav {
     flex-direction: column;
   }
 }
 
-
-body {
-  max-width: 960px;
-  min-height: 1500px;
+main {
+  max-width: 920px;
   margin: auto;
-  padding: 20px;
 }
+.summaryCard {
+  
+}
+
+
