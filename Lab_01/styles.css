@@ -1,6 +1,6 @@
 /*
 ____TODO____ 
-- [ ] .topbar mobile issue
+- [ ] mobile issue
 - [ ] change px to % for responsiveness?
 - [ ] reorder properties for uniformity
 - [ ] space at top of page??? need for top 0 on .topbar?
@@ -18,25 +18,23 @@ ____PROPERTY ORDER____
 ___________ 
 */
 
-  /* COLOR TESTING */
+  
 :root {
-  color:;
-  background-color:wheat;
-  --2ndary-bg: rgb(196, 131, 75);
-  --2ndary-text: darkgreen;
+  /* COLOR TESTING */
+  --base: #f5deb3;
+  --2ndary: #c4834b;
+  --text01: #029502;
+  background-color: var(--base)
 }
 
-  /* SHOW BLOCKS */
+  /* SHOW BLOCKS
 * { 
   outline: 1px solid red;
   outline-offset: -1px;
-} 
-
-h1 {}
+}  */
 
 h2 {
-  font-size:;
-  margin:0px;
+  margin: 2px;
   padding: 5px;
   /* white-space: nowrap; */
 }
@@ -52,67 +50,68 @@ p {
 
 body {
   min-height: 1500px;
-  margin: 0;
+  margin:auto;
 }
 
 .topbar {
+  display: flex;
+  justify-content: center;
   width: 100%;
-  height: 46px;
-  padding: ;
   border-top: solid;
   border-bottom: solid;
   margin: 0px;
-  background-color: var(--2ndary-bg);
+  background-color: var(--2ndary);
   text-align: center;
-  display: block;
   position: fixed;
   top: 0;
-
-
 }
 
-header {
+.intro {
   display: flex;
-  flex-direction: row-reverse;
-  margin: 46px auto 0 auto;
+  flex-flow: row-reverse nowrap;
+  justify-content: space-evenly;
+  margin: 32px auto 0 auto;
+  padding: 46px;
   align-items: center;
   max-width: 920px;
-  font-size: x-large;
-  & img {
+  & > img {
     max-width: 30%;
-    margin: 46px;
-    border: 3px solid var(--2ndary-bg);
+    min-width: 10em;
+    border: 2px solid;
     border-radius: 50%;
+  }
+  & h1 {
+    font-size: 2.5em;
+    
   }
 }
 
-nav {
+.navigation {
   display: flex;
   flex-direction: row;
   justify-content: center;
   flex-wrap: nowrap;
   position: sticky;
-  top: 46px;
+  top: 2.7em;
   font-weight: bold;
-  background-color: var(--2ndary-bg);
+  background-color: #000000;
   border-bottom: solid;
   border-top: solid;
     & a {
       display: inline-block;
-      color: var(--2ndary-text);
+      color: #f5f5f5;
       text-align: center;
       padding: 14px 50px;
       text-decoration: none;
     }
     & a:hover {
-        color:;
-        text-transform:uppercase;
-        background-color:;
+        text-transform: uppercase;
+        font-size: large;
       }
   }
 /* to change nav on small screens */
-@media (max-width: 500px) {
-  nav {
+@media (max-width: 630px) {
+  .intro, .navigation {
     flex-direction: column;
   }
 }
@@ -122,25 +121,48 @@ main {
   margin: auto;
 }
 
+p {
+  padding: 1em;
+}
+
 .summaryCard {
   max-width: 500px;
+  height: 90px;
   margin: 10px auto;
-  padding: 6px;
-  border: 3px solid black;
+  padding: .4em;
+  border: 2px solid #000000;
+  &:hover {
+    background-color: var(--2ndary);
+    transition: .5s ease;
+  }
+}
+
+.summary {
+  /*max-width: 500px;*/
+  /*margin-bottom: 12px;*/
+  padding:;
+  & a {
+    color: inherit;
+    text-decoration: none;
+  }
+  & a:visited {
+    color: inherit;
+  }
   & img {
-    width: 25%;
-    height:auto;
-    margin-bottom: 4px;
-    float: left;
+    max-width:;
+    max-height:5.4em;
+    border-style: double;
+    float: right;
   }
   & h4 {
     font-size: 1.5em;
-    text-align: center;
-    margin: 6px;
+    text-align: left;
+    margin: 0;
   }
   & div {
     font-size: 1em;
-    padding-left: 130px;
+    padding-left:;
     color:;
   }
+
 }
