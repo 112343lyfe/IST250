@@ -43,6 +43,7 @@ h2 {
 
 h3 {
   text-align: center;
+  scroll-margin-top: 7rem;
 }
 
 p {
@@ -123,7 +124,7 @@ main {
 
 .summaryCard {
   max-width: 500px;
-  margin: auto;
+  margin: 10px auto;
   padding: 6px;
   border: 3px solid black;
   & img {
