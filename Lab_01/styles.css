@@ -4,6 +4,7 @@ ____TODO____
 - [ ] change px to % for responsiveness?
 - [ ] reorder properties for uniformity
 - [ ] space at top of page??? need for top 0 on .topbar?
+- [ ] text size best practice?
 
 ____PROPERTY ORDER____
 - Positioning:  position, top, right, bottom, left
@@ -123,19 +124,22 @@ main {
 .summaryCard {
   max-width: 500px;
   margin: auto;
+  padding: 6px;
+  border: 3px solid black;
   & img {
-    max-width: 25%;
+    width: 25%;
     height:auto;
+    margin-bottom: 4px;
     float: left;
   }
   & h4 {
+    font-size: 1.5em;
     text-align: center;
-    
-    margin: 3px;
-
+    margin: 6px;
   }
-  & .summary {
-    margin 30px;
+  & div {
+    font-size: 1em;
+    padding-left: 130px;
     color:;
   }
 }
