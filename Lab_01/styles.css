@@ -1,56 +1,72 @@
 /*
 ____TODO____ 
-- [ ] mobile issue
-- [ ] change px to % for responsiveness?
-- [ ] reorder properties for uniformity
 - [ ] space at top of page??? need for top 0 on .topbar?
-- [ ] text size best practice?
+- [ ] reorder properties for uniformity
+- [ ] replace ride photo table with?
+- [ ] redesign using flexbox containers
 
-____PROPERTY ORDER____
-- Positioning:  position, top, right, bottom, left
-- Float:  float, clear
-- Display:  display, visibility
-- Box Model:  margin, padding, border, width, height
-- Typography: font-size, line-height, color, text-align
-- Background: background, background-color, background-image
-- Others: opacity, z-index, transition, transform
-
-___________ 
+____SHOW BLOCKS___
+* {
+  outline: 1px solid red;
+  outline-offset: -1px;
+}
 */
 
-  
 :root {
   /* COLOR TESTING */
+  --myblack: #000000;
+  --mywhite: #ffffff;
   --base: #f5deb3;
   --2ndary: #c4834b;
-  --text01: #029502;
+  --text01: #000000;
   background-color: var(--base)
 }
 
-  /* SHOW BLOCKS
-* { 
-  outline: 1px solid red;
-  outline-offset: -1px;
-}  */
-
-h2 {
-  margin: 2px;
-  padding: 5px;
-  /* white-space: nowrap; */
+.luckiest-guy-regular {
+  font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: normal;
 }
 
-h3 {
-  text-align: center;
-  scroll-margin-top: 7rem;
-}
-
-p {
-
+.alan-sans-rob {
+  font-family: "Alan Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
 }
 
 body {
-  min-height: 1480px;
-  margin:auto;
+  font-family: "Alan Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  margin: auto;
+}
+
+h1 {
+  font-size: 2.25em;
+}
+
+h2,
+h3,
+h4 {
+  font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  font-size: 1.75em;
+}
+
+h3 {
+  margin: 10px 0px 10px 0px;
+  font-size: 1.5em;
+  text-align: center;
+}
+
+span.fortherequirement {
+  color: #E81828;
 }
 
 .topbar {
@@ -64,6 +80,11 @@ body {
   text-align: center;
   position: fixed;
   top: 0;
+
+  & h2 {
+    margin: 2px;
+    padding: 5px;
+  }
 }
 
 .intro {
@@ -74,15 +95,12 @@ body {
   padding: 46px;
   align-items: center;
   max-width: 920px;
-  & > img {
+
+  & img {
     max-width: 30%;
     min-width: 10em;
     border: 2px solid;
     border-radius: 50%;
-  }
-  & h1 {
-    font-size: 2.5em;
-    
   }
 }
 
@@ -92,26 +110,31 @@ body {
   justify-content: center;
   flex-wrap: nowrap;
   position: sticky;
-  top: 2.7em;
+  top: 3.2em;
   font-weight: bold;
-  background-color: #000000;
+  background-color: var(--myblack);
   border-bottom: solid;
   border-top: solid;
-    & a {
-      display: inline-block;
-      color: #f5f5f5;
-      text-align: center;
-      padding: 14px 50px;
-      text-decoration: none;
-    }
-    & a:hover {
-        text-transform: uppercase;
-        font-size: large;
-      }
+
+  & a {
+    display: inline-block;
+    color: var(--mywhite);
+    text-align: center;
+    padding: 14px 50px;
+    text-decoration: none;
   }
-/* to change nav on small screens */
+
+  & a:hover {
+    text-transform: uppercase;
+    font-size: large;
+  }
+}
+
+
 @media (max-width: 630px) {
-  .intro, .navigation {
+
+  .intro,
+  .navigation {
     flex-direction: column;
   }
 }
@@ -119,10 +142,14 @@ body {
 main {
   max-width: 920px;
   margin: auto;
+  padding: 4px;
+  & h1 {
+    text-align: center;
+  }
 }
 
-p {
-  padding: 1em;
+#myrides {
+  scroll-margin-top: 7rem;
 }
 
 .summaryCard {
@@ -130,7 +157,10 @@ p {
   height: 90px;
   margin: 10px auto;
   padding: .4em;
-  border: 2px solid #000000;
+  border: 2px solid var(--myblack);
+  overflow: hidden;
+  text-overflow: ellipsis;
+
   &:hover {
     background-color: var(--2ndary);
     transition: .5s ease;
@@ -138,31 +168,75 @@ p {
 }
 
 .summary {
+  clear: both;
   /*max-width: 500px;*/
   /*margin-bottom: 12px;*/
-  padding:;
+  /*padding:;*/
+
   & a {
     color: inherit;
     text-decoration: none;
   }
+
   & a:visited {
     color: inherit;
   }
+
   & img {
-    max-width:;
-    max-height:5.4em;
+    max-width: ;
+    max-height: 86px;
     border-style: double;
     float: right;
+    margin-left: ;
   }
+
   & h4 {
-    font-size: 1.5em;
     text-align: left;
     margin: 0;
   }
-  & div {
-    font-size: 1em;
-    padding-left:;
-    color:;
-  }
 
+  & .text {
+    height: 67px;
+    font-size: 1em;
+    overflow: hidden;
+    /* need to figure out
+    max-width:364px;
+    text-overflow: ellipsis;
+    white-space:; */
+  }
+}
+
+footer {
+  display: inline-block;
+  position: static;
+  width: 100%;
+  padding: 20;
+  color: var(--mywhite);
+  background-color: var(--myblack);
+  text-align: right;
+  position: ;
+  bottom: 0;
+
+  & .text {
+    font-size: .8em;
+    margin: 2px 20px;
+  }
+}
+
+table {
+  width: 100%;
+  border: 10px solid var(--2ndary);
+  border-collapse: collapse;
+}
+
+td {
+  width: 33%;
+  padding-bottom: 4px;
+}
+
+td>a>img {
+  display: block;
+  margin: auto;
+  width: 96%;
+  padding: 1px
 }
