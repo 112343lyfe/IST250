@@ -56,7 +56,6 @@ h1 {
 }
 
 h2,
-h3,
 h4 {
   font-family: "Luckiest Guy", cursive;
   font-weight: 400;
@@ -67,7 +66,11 @@ h2 {
   font-size: 1.75em;
 }
 
-h3 {
+h3,
+.tabletitle {
+  font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: normal;
   margin: 10px 0px 10px 0px;
   font-size: 1.5em;
   text-align: center;
@@ -168,7 +171,6 @@ main {
 .container {
   display: flex;
   justify-content: space-evenly;
-
   max-width: 920px;
   padding: 4%;
   margin: 0% 2%;
@@ -186,8 +188,6 @@ main {
 }
 
 .container_small {
-  display: flex;
-
   padding: 12px;
   background-color: var(--base);
   border-radius: 15px;
