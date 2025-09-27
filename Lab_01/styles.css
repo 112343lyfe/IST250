@@ -2,7 +2,8 @@
 ____TODO____ 
 - [ ] space at top of page??? need for top 0 on .topbar?
 - [ ] reorder properties for uniformity
-- [ ] replace ride photo table with?
+- [ ] replace ride photo table with something more advanced
+- [ ] look for ways to clean up and consolidate CSS
 - [ ] redesign using flexbox containers
 
 ____SHOW BLOCKS___
@@ -14,12 +15,17 @@ ____SHOW BLOCKS___
 
 :root {
   /* COLOR TESTING */
-  --myblack: #000000;
+  --myblack: #262626;
   --mywhite: #ffffff;
   --base: #f5deb3;
   --2ndary: #c4834b;
   --text01: #000000;
+  --phillyred: #E81828;
   background-color: var(--base)
+}
+
+* {
+  color: var(--myblack);
 }
 
 .luckiest-guy-regular {
@@ -36,11 +42,13 @@ ____SHOW BLOCKS___
 }
 
 body {
+  position: relative;
   font-family: "Alan Sans", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
   margin: auto;
+  min-height: 1400px;
 }
 
 h1 {
@@ -63,19 +71,26 @@ h3 {
   margin: 10px 0px 10px 0px;
   font-size: 1.5em;
   text-align: center;
+  text-shadow: 2px 2px var(--2ndary);
+}
+
+p {
+  max-width: 920px;
+  padding: 0% 4%;
 }
 
 span.fortherequirement {
-  color: #E81828;
+  color: var(--phillyred);
+  text-shadow: 2px 2px 2px var(--myblack);
 }
 
 .topbar {
-  display: flex;
-  justify-content: center;
+  display: block;
   width: 100%;
-  border-top: solid;
-  border-bottom: solid;
-  margin: 0px;
+  min-width: 500px;
+  border-top: 3px solid var(--myblack);
+  border-bottom: 3px solid var(--myblack);
+  margin: auto;
   background-color: var(--2ndary);
   text-align: center;
   position: fixed;
@@ -91,8 +106,8 @@ span.fortherequirement {
   display: flex;
   flex-flow: row-reverse nowrap;
   justify-content: space-evenly;
-  margin: 32px auto 0 auto;
-  padding: 46px;
+  margin: 60px auto 0 auto;
+  padding: 0px 4%;
   align-items: center;
   max-width: 920px;
 
@@ -113,8 +128,9 @@ span.fortherequirement {
   top: 3.2em;
   font-weight: bold;
   background-color: var(--myblack);
-  border-bottom: solid;
-  border-top: solid;
+  border-bottom: 4px solid var(--phillyred);
+  border-top: solid var(--myblack);
+  outline: 1px solid var(--myblack);
 
   & a {
     display: inline-block;
@@ -130,9 +146,9 @@ span.fortherequirement {
   }
 }
 
-
 @media (max-width: 630px) {
 
+  .container,
   .intro,
   .navigation {
     flex-direction: column;
@@ -143,9 +159,40 @@ main {
   max-width: 920px;
   margin: auto;
   padding: 4px;
+
   & h1 {
     text-align: center;
   }
+}
+
+.container {
+  display: flex;
+  justify-content: space-evenly;
+
+  max-width: 920px;
+  padding: 4%;
+  margin: 0% 2%;
+  background-color: var(--2ndary);
+  border-radius: 15px;
+  border: 1px solid var(--myblack);
+
+  & a {
+    font-size: large;
+    font-weight: bold;
+    text-decoration: underline var(--phillyred);
+    text-decoration-thickness: 2px;
+    color: inherit;
+  }
+}
+
+.container_small {
+  display: flex;
+
+  padding: 12px;
+  background-color: var(--base);
+  border-radius: 15px;
+  border: 3px solid var(--myblack);
+  outline: 3px solid var(--phillyred);
 }
 
 #myrides {
@@ -155,14 +202,17 @@ main {
 .summaryCard {
   max-width: 500px;
   height: 90px;
-  margin: 10px auto;
+  margin: 10px auto 20px;
   padding: .4em;
-  border: 2px solid var(--myblack);
+  border: 2px solid var(--phillyred);
+  outline: 5px solid var(--myblack);
   overflow: hidden;
   text-overflow: ellipsis;
+  border-radius: 15px;
 
   &:hover {
     background-color: var(--2ndary);
+    border: 2px solid var(--myblack);
     transition: .5s ease;
   }
 }
@@ -185,19 +235,20 @@ main {
   & img {
     max-width: ;
     max-height: 86px;
-    border-style: double;
+    border: 2px solid;
     float: right;
-    margin-left: ;
+    margin-left: 1px;
+    border-radius: 5px 12px 15px 5px;
   }
 
   & h4 {
     text-align: left;
-    margin: 0;
+    margin: 0px 1px 4px 0px;
   }
 
   & .text {
     height: 67px;
-    font-size: 1em;
+    font-size: .75em;
     overflow: hidden;
     /* need to figure out
     max-width:364px;
@@ -208,18 +259,17 @@ main {
 
 footer {
   display: inline-block;
-  position: static;
+  position: absolute;
   width: 100%;
   padding: 20;
-  color: var(--mywhite);
   background-color: var(--myblack);
   text-align: right;
-  position: ;
   bottom: 0;
 
   & .text {
     font-size: .8em;
     margin: 2px 20px;
+    color: var(--mywhite);
   }
 }
 
@@ -227,6 +277,7 @@ table {
   width: 100%;
   border: 10px solid var(--2ndary);
   border-collapse: collapse;
+  outline: 2px solid var(--phillyred);
 }
 
 td {
@@ -238,5 +289,10 @@ td>a>img {
   display: block;
   margin: auto;
   width: 96%;
-  padding: 1px
+  padding: 1px;
+  border: 1px solid var(--myblack)
+}
+
+textarea {
+  max-width: 100%;
 }
