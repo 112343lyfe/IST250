@@ -13,6 +13,8 @@
 - [Lesson 4: Using CSS in HTML](#lesson-4-using-css-in-html)
   - [Selectors](#selectors)
   - [Common Properties](#common-properties)
+- [Lesson 5: JavaScript](#lesson-5-javascript)
+  - [Function declaration](#function-declaration)
 
 ## Lesson 1
 
@@ -371,6 +373,8 @@ global attributes
 ARIA, roles
  ///////
  
+## Lesson 5: JavaScript
+
  5.1 Syntax and variables
  ECMAScript, JavaScript
  interpreter (JavaScript engines), JIT compliations.
@@ -608,8 +612,7 @@ for (initialization; condition; finalExpression) {
    body
 }
 
-## Functions
-Function declaration.
+### Function declaration
 
 function functionName(parameter1, parameter2, ...) {
    // Statements to execute when function is called
