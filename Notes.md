@@ -265,15 +265,14 @@ selector {
 ||none | Hides the element from being displayed, like style elements.|
 ||inline-block | Displays the contents of the element as a block element, but formats the element as an inline element.|
 ||list-item | Displays the contents of the element as a list item element.|
-
-- font
- - The font-family property specifies the font family, such as "Times New Roman" or serif.
- - The font-size property changes the font size, such as 120%, small, or 12px.
- - The font-weight property specifies the font weight, such as normal or bold.
- - The font-style property changes the text style, such as normal, italic, or oblique.
- - The font-variant property specifies the variant of the text, such as normal or small-caps.
- - The font property is shorthand for setting several font properties at the same time. Ex: font: italic 12pt Georgia, serif;
-   ( Good practice is to start the list with the intended font and end with a generic family. Ex: font-family: Arial, Helvetica, sans-serif; )
+|font|||
+||font-family | specifies the font family, such as "Times New Roman" or serif.|
+|| font-size | changes the font size, such as 120%, small, or 12px.|
+|| font-weight | specifies the font weight, such as normal or bold.|
+|| font-style | changes the text style, such as normal, italic, or oblique.|
+|| font-variant | specifies the variant of the text, such as normal or small-caps.|
+||font | is shorthand for setting several font properties at the same time. Ex: font: italic 12pt Georgia, serif;|
+|(Good practice is to start the list with the intended font and end with a generic family. Ex: font-family: Arial, Helvetica, sans-serif;)|||||||
 
 | Generic family | 	Distinguishing features |	Example fonts|
 | -----|-----|-----|
@@ -363,102 +362,50 @@ ARIA, roles
  
 ## Lesson 5: JavaScript
 
- 5.1 Syntax and variables
- ECMAScript, JavaScript
- interpreter (JavaScript engines), JIT compliations.
+### Syntax and variables
 
- variable: named container
- variable declaration: declares new variable with keyword "let"
- assignment: give variable  a value
- initializing: assigning value with variable declaration
- identifier: name created for an item liek a variabled
- constant: initialized avariable that cannot change (const)
+ECMAScript led to JavaScript  
+interpreter (JavaScript engines), JIT compliations.
 
- Data types
- dynamic typing: determines variable's type at run-time
+- variable: named container
+- variable declaration: declares new variable with keyword "let"
+- assignment: give variable a value
+- initializing: assigning value with variable declaration
+- identifier: name created for an item liek a variabled
+- constant: initialized avariable that cannot change (const)
 
- 
-Table 5.1.1: Common JavaScript data types.
-Data type 	Description 	Example
-string 	Group of characters delimited with 'single' or "double" quotes 	
+### Common JavaScript data types
 
-let name = "Naya";
-let quote = 'He asked, "Shall we play a game?"';
+|Data type |	Description |	Example
+|---|----|---|
+|string|Group of characters delimited with 'single' or "double" quotes|let name = "Naya"; let quote = 'He asked, "Shall we play a game?"';|
+|number|Numbers with or without decimal places |let highScore = 950; let pi = 3.14;|
+|boolean|true or false |let hungry = true; let thirsty = false;|
+|array |List of items |let teams = ["Broncos", "Cowboys", "49ers"];|
+|object |	Collection of property and value pairs|let movie = { title:"Sing", rating:"PG" };|
+|undefined 	|Variable that has not been assigned a value |let message;|
+|null|Intentionally absent of any object value|let book = null;|
 
-number 	Numbers with or without decimal places 	
-
-let highScore = 950;
-let pi = 3.14;
-
-boolean 	true or false 	
-
-let hungry = true;
-let thirsty = false;
-
-array 	List of items 	
-
-let teams = ["Broncos", "Cowboys", "49ers"];
-
-object 	Collection of property and value pairs 	
-
-let movie = { title:"Sing", rating:"PG" };
-
-undefined 	Variable that has not been assigned a value 	
-
-let message;
-
-null 	Intentionally absent of any object value 	
-
-let book = null;
-
-// single line
-/* multi-line */
+Comment
+- \// single line
+- \/* multi-line */
 
 Input and output
-prompt()
-console.log()
+- prompt()
+- console.log()
 
-Arithmetic
-Arithmetic operator 	Description 	Example
-+ 	Add 	
+### Arithmetic
 
-// x = 3
-x = 1 + 2;
-
-- 	Subtract 	
-
-// x = 1
-x = 2 - 1;
-
-* 	Multiply 	
-
-// x = 6
-x = 2 * 3;
-
-/ 	Divide 	
-
-// x = 0.5
-x = 1 / 2;
-
-% 	Modulus (remainder) 	
-
-// x = 0
-x = 4 % 2;
-
-** 	Exponentiation 	
-
-// x = 2 * 2 * 2 = 8
-x = 2 ** 3;
-
-++ 	Increment 	
-
-// Same as x = x + 1
-x++;
-
--- 	Decrement 	
-
-// Same as x = x - 1
-x--;
+|Arithmetic operator |	Description | Example|
+|:---:|---|---|
+|+ |Add| x = 3 \| x = 1 + 2;|
+|- |Subtract| x = 1 \|  x = 2 - 1;|
+|* |Multiply | x = 6 \|  x = 2 * 3;|
+|/ | Divide| x = 0.5 \|   x = 1 / 2;|
+|% |Modulus (remainder)|x = 0 \|   x = 4 % 2;
+|** |Exponentiation|x = 2 * 2 * 2 = 8 \|   x = 2 ** 3;|
+|++ |Increment| Same as x = x + 1 \|   x++;|
+|-- |	Decrement| Same as x = x - 1 \|   x--;|
 
 
 Assignment operator 	Description 	Example
