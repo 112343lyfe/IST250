@@ -406,36 +406,14 @@ Input and output
 |** |Exponentiation|x = 2 * 2 * 2 = 8 \|   x = 2 ** 3;|
 |++ |Increment| Same as x = x + 1 \|   x++;|
 |-- |	Decrement| Same as x = x - 1 \|   x--;|
+|**Assignment operator**|**Description**| 	**Example**|
+|+=|Add to | Same as x = x + 2 \|  x += 2;|
+|-= |Subtract from|Same as x = x - 2 \|  x -= 2;|
+|*= |Multiply by|Same as x = x * 3 \|  x *= 3;|
+|/= |Divide by | Same as x = x / 3 \|  x /= 3;|
+|%= |Mod by|Same as x = x % 4 \|  x %= 4;|
 
-
-Assignment operator 	Description 	Example
-+= 	Add to 	
-
-// Same as x = x + 2
-x += 2;
-
--= 	Subtract from 	
-
-// Same as x = x - 2
-x -= 2;
-
-*= 	Multiply by 	
-
-// Same as x = x * 3
-x *= 3;
-
-/= 	Divide by 	
-
-// Same as x = x / 3
-x /= 3;
-
-%= 	Mod by 	
-
-// Same as x = x % 4
-x %= 4;
-
-parselnt()
-paseFloat()
+- parselnt() & paseFloat(): Converts strings into numbers;
 
 if (condition) {}
 
