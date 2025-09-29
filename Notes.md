@@ -238,70 +238,58 @@ selector {
 
 ### Common Properties
 
-Color
-RGB: rgb(red, green, blue) 0-255
-hexadecimal #000000
-HSL: hsl(hue, saturation, lightness)
-RGBA: rgba(red, green, blue, alpha)
-HSLA: hsla(hue, saturation, lightness, alpha)
+| Property | Value | Explanation |
+|----|---|---|
+|Color|||
+||RGB: rgb(red, green, blue) 0-255||
+||hexadecimal #000000||
+||HSL: hsl(hue, saturation, lightness)||
+||RGBA: rgba(red, green, blue, alpha)||
+||HSLA: hsla(hue, saturation, lightness, alpha)||
+|Background|||
+||background-color: RGB, RGBA, HSL, HSLA||
+||background-image: url('example.png')||
+||background||
+|float|||
+||none |Element does not float (default value)|
+||left | Element floats to parent container's left side|
+||right |Element floats to parent container's right side|
+|clear | |moves below previous float|
+||none | Element allowed to float (default value)|
+||left | Stop floating on parent container's left side|
+   ||right |Stop floating on parent container's right side|
+||both | Stop floating on both sides|
+|display|||
+||inline | Displays the element as an inline element, like span or a elements.|
+||block | Displays the element as a block element, like p, h1, or div elements.|
+||none | Hides the element from being displayed, like style elements.|
+||inline-block | Displays the contents of the element as a block element, but formats the element as an inline element.|
+||list-item | Displays the contents of the element as a list item element.|
 
-Background
-background-color: RGB, RGBA, HSL, HSLA
-background-image: url('example.png')
-background
+- font
+ - The font-family property specifies the font family, such as "Times New Roman" or serif.
+ - The font-size property changes the font size, such as 120%, small, or 12px.
+ - The font-weight property specifies the font weight, such as normal or bold.
+ - The font-style property changes the text style, such as normal, italic, or oblique.
+ - The font-variant property specifies the variant of the text, such as normal or small-caps.
+ - The font property is shorthand for setting several font properties at the same time. Ex: font: italic 12pt Georgia, serif;
+   ( Good practice is to start the list with the intended font and end with a generic family. Ex: font-family: Arial, Helvetica, sans-serif; )
 
-float
-none - Element does not float (default value)
-left - Element floats to parent container's left side
-right - Element floats to parent container's right side
-
-clear: moves below previous float
-none - Element allowed to float (default value)
-left - Stop floating on parent container's left side
-right - Stop floating on parent container's right side
-both - Stop floating on both sides
-
-display
-inline - Displays the element as an inline element, like span or a elements.
-block - Displays the element as a block element, like p, h1, or div elements.
-none - Hides the element from being displayed, like style elements.
-inline-block - Displays the contents of the element as a block element, but formats the element as an inline element.
-list-item - Displays the contents of the element as a list item element.
-
-font
-
-    The font-family property specifies the font family, such as "Times New Roman" or serif.
-    The font-size property changes the font size, such as 120%, small, or 12px.
-    The font-weight property specifies the font weight, such as normal or bold.
-    The font-style property changes the text style, such as normal, italic, or oblique.
-    The font-variant property specifies the variant of the text, such as normal or small-caps.
-    The font property is shorthand for setting several font properties at the same time. Ex: font: italic 12pt Georgia, serif;
-
-  Good practice is to start the list with the intended font and end with a generic family. Ex: font-family: Arial, Helvetica, sans-serif;
-
-  Generic family 	Distinguishing features 	Example fonts
-Serif 	"Embellishments" like finishing strokes or flare ends 	Garamond
-Georgia
-Times New Roman
-Sans-Serif 	Plain stroke ends 	Arial
-Helvetica
-Verdana
-Cursive 	Cursive or calligraphy characteristics like joined strokes 	Brush Script MT
-Comic Sans MS
-Lucida Handwriting
-Fantasy 	Decorative 	Impact
-Luminari
-Monospace 	Constant width for letters, punctuation, and space 	Consolas
-Courier New
+| Generic family | 	Distinguishing features |	Example fonts|
+| -----|-----|-----|
+|Serif 	|"Embellishments" like finishing strokes or flare ends| 	Garamond Georgia Times New Roman |
+|Sans-Serif |	Plain stroke ends |	Arial Helvetica Verdana |
+|Cursive 	| Cursive or calligraphy characteristics like joined strokes |	Brush Script MT Comic Sans MS Lucida Handwriting|
+|Fantasy | Decorative |	Impact Luminari|
+|Monospace |	Constant width for letters, punctuation, and space |	Consolas Courier New |
 
 An absolute size is a size that is fixed and independent of other CSS sizes. Absolute size units include:
-
-    cm - centimeters
-    mm - millimeters
-    in - inches
-    px - pixels (1px = 1/96in)
-    pt - points (1pt = 1/72in)
-    pc - pica (1pc = 12pt)
+  cm - centimeters
+  mm - millimeters
+  in - inches
+  px - pixels (1px = 1/96in)
+  pt - points (1pt = 1/72in)
+  pc - pica (1pc = 12pt)
 
 A relative size is a size that is relative to another size. Some common relative size units include:
 
