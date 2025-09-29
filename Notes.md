@@ -14,7 +14,19 @@
   - [Selectors](#selectors)
   - [Common Properties](#common-properties)
 - [Lesson 5: JavaScript](#lesson-5-javascript)
-  - [Function declaration](#function-declaration)
+  - [Syntax and variables](#syntax-and-variables)
+  - [Common JavaScript data types](#common-javascript-data-types)
+  - [If Statement](#if-statement)
+  - [Operators](#operators)
+  - [Conditional (ternary) operator](#conditional-ternary-operator)
+  - [switch statement](#switch-statement)
+  - [while loop.](#while-loop)
+  - [do-while loop.](#do-while-loop)
+  - [for loop](#for-loop)
+    - [break and continue](#break-and-continue)
+  - [function declaration](#function-declaration)
+    - [Function expressions and anonymous functions](#function-expressions-and-anonymous-functions)
+    - [Arrow functions](#arrow-functions)
 
 ## Lesson 1
 
@@ -238,49 +250,49 @@ selector {
 
 ### Common Properties
 
-| Property | Value | Explanation |
-|----|---|---|
-|Color|||
-||RGB: rgb(red, green, blue) 0-255||
-||hexadecimal #000000||
-||HSL: hsl(hue, saturation, lightness)||
-||RGBA: rgba(red, green, blue, alpha)||
-||HSLA: hsla(hue, saturation, lightness, alpha)||
-|Background|||
-||background-color: RGB, RGBA, HSL, HSLA||
-||background-image: url('example.png')||
-||background||
-|float|||
-||none |Element does not float (default value)|
-||left | Element floats to parent container's left side|
-||right |Element floats to parent container's right side|
-|clear | |moves below previous float|
-||none | Element allowed to float (default value)|
-||left | Stop floating on parent container's left side|
-   ||right |Stop floating on parent container's right side|
-||both | Stop floating on both sides|
-|display|||
-||inline | Displays the element as an inline element, like span or a elements.|
-||block | Displays the element as a block element, like p, h1, or div elements.|
-||none | Hides the element from being displayed, like style elements.|
-||inline-block | Displays the contents of the element as a block element, but formats the element as an inline element.|
-||list-item | Displays the contents of the element as a list item element.|
-|font|||
-||font-family | specifies the font family, such as "Times New Roman" or serif.|
-|| font-size | changes the font size, such as 120%, small, or 12px.|
-|| font-weight | specifies the font weight, such as normal or bold.|
-|| font-style | changes the text style, such as normal, italic, or oblique.|
-|| font-variant | specifies the variant of the text, such as normal or small-caps.|
-||font | is shorthand for setting several font properties at the same time. Ex: font: italic 12pt Georgia, serif;|
-|(Good practice is to start the list with the intended font and end with a generic family. Ex: font-family: Arial, Helvetica, sans-serif;)|||||||
+| Property   | Value             | Explanation                                                                                                                               |
+| ---------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Color      |                   |                                                                                                                                           |
+|            | RGB:  0-255       | rgb(red, green, blue)                                                                                                                     |
+|            | hexadecimal       | #000000                                                                                                                                   |
+|            | HSL:              | hsl(hue, saturation, lightness)                                                                                                           |
+|            | RGBA:             | rgba(red, green, blue, alpha)                                                                                                             |
+|            | HSLA:             | hsla(hue, saturation, lightness, alpha)                                                                                                   |
+| Background |                   |                                                                                                                                           |
+|            | background-color: | RGB, RGBA, HSL, HSLA                                                                                                                      |
+|            | background-image: | url('example.png')                                                                                                                        |
+|            | background        |                                                                                                                                           |
+| float      |                   |                                                                                                                                           |
+|            | none              | Element does not float (default value)                                                                                                    |
+|            | left              | Element floats to parent container's left side                                                                                            |
+|            | right             | Element floats to parent container's right side                                                                                           |
+| clear      |                   | moves below previous float                                                                                                                |
+|            | none              | Element allowed to float (default value)                                                                                                  |
+|            | left              | Stop floating on parent container's left side                                                                                             |
+|            | right             | Stop floating on parent container's right side                                                                                            |
+|            | both              | Stop floating on both sides                                                                                                               |
+| display    |                   |                                                                                                                                           |
+|            | inline            | Displays the element as an inline element, like span or a elements.                                                                       |
+|            | block             | Displays the element as a block element, like p, h1, or div elements.                                                                     |
+|            | none              | Hides the element from being displayed, like style elements.                                                                              |
+|            | inline-block      | Displays the contents of the element as a block element, but formats the element as an inline element.                                    |
+|            | list-item         | Displays the contents of the element as a list item element.                                                                              |
+| font       |                   |                                                                                                                                           |
+|            | font-family       | specifies the font family, such as "Times New Roman" or serif.                                                                            |
+|            | font-size         | changes the font size, such as 120%, small, or 12px.                                                                                      |
+|            | font-weight       | specifies the font weight, such as normal or bold.                                                                                        |
+|            | font-style        | changes the text style, such as normal, italic, or oblique.                                                                               |
+|            | font-variant      | specifies the variant of the text, such as normal or small-caps.                                                                          |
+|            | font              | is shorthand for setting several font properties at the same time. Ex: font: italic 12pt Georgia, serif;                                  |
+|            |                   | (Good practice is to start the list with the intended font and end with a generic family. Ex: font-family: Arial, Helvetica, sans-serif;) |
 
-| Generic family | 	Distinguishing features |	Example fonts|
-| -----|-----|-----|
-|Serif 	|"Embellishments" like finishing strokes or flare ends| 	Garamond Georgia Times New Roman |
-|Sans-Serif |	Plain stroke ends |	Arial Helvetica Verdana |
-|Cursive 	| Cursive or calligraphy characteristics like joined strokes |	Brush Script MT Comic Sans MS Lucida Handwriting|
-|Fantasy | Decorative |	Impact Luminari|
-|Monospace |	Constant width for letters, punctuation, and space |	Consolas Courier New |
+| Generic family | Distinguishing features                                    | Example fonts                                    |
+| -------------- | ---------------------------------------------------------- | ------------------------------------------------ |
+| Serif          | "Embellishments" like finishing strokes or flare ends      | Garamond Georgia Times New Roman                 |
+| Sans-Serif     | Plain stroke ends                                          | Arial Helvetica Verdana                          |
+| Cursive        | Cursive or calligraphy characteristics like joined strokes | Brush Script MT Comic Sans MS Lucida Handwriting |
+| Fantasy        | Decorative                                                 | Impact Luminari                                  |
+| Monospace      | Constant width for letters, punctuation, and space         | Consolas Courier New                             |
 
 An absolute size is a size that is fixed and independent of other CSS sizes. Absolute size units include:
   cm - centimeters
@@ -298,7 +310,6 @@ A relative size is a size that is relative to another size. Some common relative
     vh - 1% of the viewport's height. Ex: 5vh = 5% of browser's height.
     % - Percentage of the element's font size. Ex: 120% = 20% larger than the current font size.
 
-
 Text properties
 
 Many CSS properties control how text is displayed. Some common CSS text properties include:
@@ -311,18 +322,15 @@ Many CSS properties control how text is displayed. Some common CSS text properti
 
     The text-indent property specifies the first line's indentation amount.
 
-Alignment 	CSS example 	Displayed
-left 	text-align: left 	
+Alignment  CSS example  Displayed
+left  text-align: left
 Example of wrapped text using the horizontal alignment CSS property.
-right 	text-align: right 	
+right  text-align: right
 Example of wrapped text using the horizontal alignment CSS property.
-center 	text-align: center 	
+center  text-align: center
 Example of wrapped text using the horizontal alignment CSS property.
-justify 	text-align: justify 	
+justify  text-align: justify
 Example of wrapped text using the horizontal alignment CSS property.
-
-
-
 
 CSS variables
 :root { selector has a globle scope
@@ -352,19 +360,19 @@ solid, dashed, dotted, none, double, grove, ridge, inset, outset
 
 Margin collapsing? and horizontal centering
 
-///////  
+///////
 
 dl / dt / dd
 section, article, nav, aside, header, footer, main { display: block;}
 global attributes
 ARIA, roles
  ///////
- 
+
 ## Lesson 5: JavaScript
 
 ### Syntax and variables
 
-ECMAScript led to JavaScript  
+ECMAScript led to JavaScript
 interpreter (JavaScript engines), JIT compliations.
 
 - variable: named container
@@ -376,123 +384,89 @@ interpreter (JavaScript engines), JIT compliations.
 
 ### Common JavaScript data types
 
-|Data type |	Description |	Example
-|---|----|---|
-|string|Group of characters delimited with 'single' or "double" quotes|let name = "Naya"; let quote = 'He asked, "Shall we play a game?"';|
-|number|Numbers with or without decimal places |let highScore = 950; let pi = 3.14;|
-|boolean|true or false |let hungry = true; let thirsty = false;|
-|array |List of items |let teams = ["Broncos", "Cowboys", "49ers"];|
-|object |	Collection of property and value pairs|let movie = { title:"Sing", rating:"PG" };|
-|undefined 	|Variable that has not been assigned a value |let message;|
-|null|Intentionally absent of any object value|let book = null;|
+| Data type | Description                                                    | Example                                                             |
+| --------- | -------------------------------------------------------------- | ------------------------------------------------------------------- |
+| string    | Group of characters delimited with 'single' or "double" quotes | let name = "Naya"; let quote = 'He asked, "Shall we play a game?"'; |
+| number    | Numbers with or without decimal places                         | let highScore = 950; let pi = 3.14;                                 |
+| boolean   | true or false                                                  | let hungry = true; let thirsty = false;                             |
+| array     | List of items                                                  | let teams = ["Broncos", "Cowboys", "49ers"];                        |
+| object    | Collection of property and value pairs                         | let movie = { title:"Sing", rating:"PG" };                          |
+| undefined | Variable that has not been assigned a value                    | let message;                                                        |
+| null      | Intentionally absent of any object value                       | let book = null;                                                    |
 
 Comment
+
 - \// single line
-- \/* multi-line */
+- \/*multi-line*/
 
 Input and output
+
 - prompt()
 - console.log()
 
-### Arithmetic
+- **parselnt() & paseFloat():** Converts strings into numbers
 
-|Arithmetic operator |	Description | Example|
-|:---:|---|---|
-|+ |Add| x = 3 \| x = 1 + 2;|
-|- |Subtract| x = 1 \|  x = 2 - 1;|
-|* |Multiply | x = 6 \|  x = 2 * 3;|
-|/ | Divide| x = 0.5 \|   x = 1 / 2;|
-|% |Modulus (remainder)|x = 0 \|   x = 4 % 2;
-|** |Exponentiation|x = 2 * 2 * 2 = 8 \|   x = 2 ** 3;|
-|++ |Increment| Same as x = x + 1 \|   x++;|
-|-- |	Decrement| Same as x = x - 1 \|   x--;|
-|**Assignment operator**|**Description**| 	**Example**|
-|+=|Add to | Same as x = x + 2 \|  x += 2;|
-|-= |Subtract from|Same as x = x - 2 \|  x -= 2;|
-|*= |Multiply by|Same as x = x * 3 \|  x *= 3;|
-|/= |Divide by | Same as x = x / 3 \|  x /= 3;|
-|%= |Mod by|Same as x = x % 4 \|  x %= 4;|
+### If Statement
 
-- parselnt() & paseFloat(): Converts strings into numbers;
+if (condition) {the execute group of statements;}\
+if (condition) {} else{}\
+if (condition) {} else if (condition) {} else {}
 
-if (condition) {}
+### Operators
 
-Comparison operator 	Name 	Example
-== 	Equality 	
+|   Arithmetic   | Name / Description                    | Example                                |
+| :------------: | ------------------------------------- | -------------------------------------- |
+|       +        | Add                                   | x = 3 // x = 1 + 2;                    |
+|       -        | Subtract                              | x = 1 // x = 2 - 1;                    |
+|       *        | Multiply                              | x = 6 // x = 2 * 3;                    |
+|       /        | Divide                                | x = 0.5 // x = 1 / 2;                  |
+|       %        | Modulus (remainder)                   | x = 0 // x = 4 % 2;                    |
+|       **       | Exponentiation                        | x = 2 *2* 2 = 8 // x = 2 ** 3;         |
+|       ++       | Increment                             | Same as x = x + 1 // x++;              |
+|       --       | Decrement                             | Same as x = x - 1 // x--;              |
+| **Assignment** |                                       |                                        |
+|       +=       | Add to                                | Same as x = x + 2 // x += 2;           |
+|       -=       | Subtract from                         | Same as x = x - 2 // x -= 2;           |
+|       *=       | Multiply by                           | Same as x = x *3 // x*= 3;             |
+|       /=       | Divide by                             | Same as x = x / 3 // x /= 3;           |
+|       %=       | Mod by                                | Same as x = x % 4 // x %= 4;           |
+| **Comparison** |                                       |                                        |
+|       ==       | Equality                              | 2 == 2 // true "bat" == "bat" (true)   |
+|       !=       | Inequality                            | 2 != 3 (true) // "bat" != "zoo" (true) |
+|      ===       | Identity                              | 2 === 2 // true"2" === 2  // false     |
+|      !==       | Non-identity                          | 2 !== 2 // false"2" !== 2  // true     |
+|       <        | Less than                             | 2 < 3 // true"bat" < "zoo" // true     |
+|       <=       | Less than or equal                    | 2 <= 3 // true "bat" <= "bat" // true  |
+|       >        | Greater than                          | 3 > 2  // true "zoo" > "bat" // true   |
+|       >=       | Greater than or equal                 | 3 >= 2 // true "zoo" >= "zoo" // true  |
+|      ===       | strict equality                       |                                        |
+|  **Logical**   |                                       |                                        |
+|       &&       | And // True if both sides are true    | (1 < 2 && 2 < 3)  // true              |
+|      \|\|      | Or // True if either side is true     | (1 < 2 \|\| 2 < 0) // true             |
+|       !        | Not // True if expression is not true | !(2 == 2)  // false                    |
 
-2 == 2          // true
-"bat" == "bat"  // true
+***
 
-!= 	Inequality 	
+| Truthy values    | Description                                 |
+| ---------------- | ------------------------------------------- |
+| if (32)          | Non-zero number                             |
+| if ("cat")       | Non-empty string                            |
+| if (myObject)    | Object variable                             |
+| if (myArray)     | Array variable                              |
+| **Fasly values** |                                             |
+| if (0)           | Zero                                        |
+| if ("")          | Empty string                                |
+| if (NaN)         | Not a number                                |
+| if (undefined)   | Variable that has not been assigned a value |
+| if (null)        | No object value                             |
 
-2 != 3          // true
-"bat" != "zoo"  // true
+### Conditional (ternary) operator
 
-=== 	Identity 	
+condition ? expression1 : expression2 // if condition true:false
 
-2 === 2     // true
-"2" === 2   // false
+### switch statement
 
-!== 	Non-identity 	
-
-2 !== 2     // false
-"2" !== 2   // true
-
-< 	Less than 	
-
-2 < 3          // true
-"bat" < "zoo"  // true
-
-<= 	Less than or equal 	
-
-2 <= 3          // true
-"bat" <= "bat"  // true
-
-> 	Greater than 	
-
-3 > 2          // true
-"zoo" > "bat"  // true
-
->= 	Greater than or equal 	
-
-3 >= 2          // true
-"zoo" >= "zoo"  // true
-
-=== strict equality
-
-Logical operator 	Name 	Description 	Example
-&& 	And 	True if both sides are true 	
-
-(1 < 2 && 2 < 3)  // true
-
-|| 	Or 	True if either side is true 	
-
-(1 < 2 || 2 < 0)  // true
-
-! 	Not 	True if expression is not true 	
-
-!(2 == 2)  // false
-
-Truthy values
-Example 	Description
-if (32) 	Non-zero number
-if ("cat") 	Non-empty string
-if (myObject) 	Object variable
-if (myArray) 	Array variable
-
-Fasly values
-Example 	Description
-if (0) 	Zero
-if ("") 	Empty string
-if (NaN) 	Not a number
-if (undefined) 	Variable that has not been assigned a value
-if (null) 	No object value
-
-Conditional (ternary) operator.
-condition ? expression1 : expression2
-
-switch statement.
-
+```js
 switch (expression) {
    case value1:
       // Statements executed when expression's value matches value1
@@ -500,42 +474,79 @@ switch (expression) {
    case value2:
       // Statements executed when expression's value matches value2
       break;   // optional
-   
+
    // ...
-   
+
    default:
       // Statements executed when no cases match
 }
+```
 
-while loop.
+### while loop.
 
-while (condition) {
+```js
+while (condition) { // continues until condition is false
    body
 }
+```
 
-do-while loop.
+### do-while loop.
 
+```js
 do {
-   body
+   body // executes body before checking condition (runs at least once)
 } while (condition);
+```
 
-for loop.
+### for loop
 
+```js
 for (initialization; condition; finalExpression) {
    body
 }
+```
 
-### Function declaration
+#### break and continue
 
+```js
+for (let c = 1; c <= 5; c++) {
+   if (c == 4) {
+      break;   // Leave the loop
+   }
+   console.log(c);   // 1 2 3 (missing 4 and 5)
+}
+
+for (let c = 1; c <= 5; c++) {
+   if (c == 4) {
+      continue;   // Iterate again immediately
+   }
+   console.log(c);   // 1 2 3 (missing 4) 5
+}
+```
+
+### function declaration
+
+```js
 function functionName(parameter1, parameter2, ...) {
    // Statements to execute when function is called
 
 }
 
-<img width="788" height="674" alt="image" src="https://github.com/user-attachments/assets/473833b2-5c96-4f03-afcf-7a5ba97590ae" />
+// example:
+function displaySum(x, y, z) {
+   let sum = x + y + z;
+   console.log(sum);
+}
 
-Assigning a function expression to a variable.
+console.log("About to call function");
+displaySum(2, 5, 3);
+console.log("Returned from function");
 
+```
+
+#### Function expressions and anonymous functions
+
+```js
 // Function name is omitted
 let displaySum = function(x, y, z) {
    console.log(x + y + z);
@@ -544,12 +555,13 @@ let displaySum = function(x, y, z) {
 // Function call
 displaySum(2, 5, 3);
 
-
-Construct 5.7.2: Arrow function declaration that returns a single expression.
-
+// cannot be called until the variable is assigned
+```
+#### Arrow functions
+```js
+// Arrow function declaration that returns a single expression.
 (parameter1, parameter2, ...) => expression
 
-Construct 5.7.3: Arrow function with multiple statements.
-
+//Arrow function with multiple statements.
 (parameter1, parameter2, ...) => { statements; }
-
+```
