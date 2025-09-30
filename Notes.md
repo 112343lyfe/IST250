@@ -295,21 +295,23 @@ selector {
 | Monospace      | Constant width for letters, punctuation, and space         | Consolas Courier New                             |
 
 An absolute size is a size that is fixed and independent of other CSS sizes. Absolute size units include:
-  cm - centimeters
-  mm - millimeters
-  in - inches
-  px - pixels (1px = 1/96in)
-  pt - points (1pt = 1/72in)
-  pc - pica (1pc = 12pt)
+
+- cm - centimeters
+- mm - millimeters
+- in - inches
+- px - pixels (1px = 1/96in)
+- pt - points (1pt = 1/72in)
+- pc - pica (1pc = 12pt)
 
 A relative size is a size that is relative to another size. Some common relative size units include:
 
-    em - Relative to the element's font size. Ex: 2em = 2 × current font size.
-    rem - Relative to the root element's font size. Ex: 1.5rem = 1.5 × <html> element's font size.
-    vw - 1% of the viewport's width. Ex: 10vw = 10% of browser's width.
-    vh - 1% of the viewport's height. Ex: 5vh = 5% of browser's height.
-    % - Percentage of the element's font size. Ex: 120% = 20% larger than the current font size.
+- em - Relative to the element's font size. Ex: 2em = 2 × current font size.
+- rem - Relative to the root element's font size. Ex: 1.5rem = 1.5 × <html> element's font size.
+- vw - 1% of the viewport's width. Ex: 10vw = 10% of browser's width.
+- vh - 1% of the viewport's height. Ex: 5vh = 5% of browser's height.
+- % - Percentage of the element's font size. Ex: 120% = 20% larger than the current font size.
 
+```
 Text properties
 
 Many CSS properties control how text is displayed. Some common CSS text properties include:
@@ -367,6 +369,7 @@ section, article, nav, aside, header, footer, main { display: block;}
 global attributes
 ARIA, roles
  ///////
+ ```
 
 ## Lesson 5: JavaScript
 
