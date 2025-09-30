@@ -13,6 +13,14 @@
 - [Lesson 4: Using CSS in HTML](#lesson-4-using-css-in-html)
   - [Selectors](#selectors)
   - [Common Properties](#common-properties)
+  - [Absolute size](#absolute-size)
+  - [Relative size](#relative-size)
+  - [Text properties](#text-properties)
+  - [CSS variables](#css-variables)
+  - [Box model components](#box-model-components)
+    - [box sizing](#box-sizing)
+  - [Contect width and height](#contect-width-and-height)
+    - [Border styles](#border-styles)
 - [Lesson 5: JavaScript](#lesson-5-javascript)
   - [Syntax and variables](#syntax-and-variables)
   - [Common JavaScript data types](#common-javascript-data-types)
@@ -294,7 +302,9 @@ selector {
 | Fantasy        | Decorative                                                 | Impact Luminari                                  |
 | Monospace      | Constant width for letters, punctuation, and space         | Consolas Courier New                             |
 
-An absolute size is a size that is fixed and independent of other CSS sizes. Absolute size units include:
+### Absolute size
+
+A size that is fixed and independent of other CSS sizes
 
 - cm - centimeters
 - mm - millimeters
@@ -303,73 +313,67 @@ An absolute size is a size that is fixed and independent of other CSS sizes. Abs
 - pt - points (1pt = 1/72in)
 - pc - pica (1pc = 12pt)
 
-A relative size is a size that is relative to another size. Some common relative size units include:
+### Relative size
+
+A size that is relative to another size
 
 - em - Relative to the element's font size. Ex: 2em = 2 × current font size.
-- rem - Relative to the root element's font size. Ex: 1.5rem = 1.5 × <html> element's font size.
+- rem - Relative to the root element's font size. Ex: 1.5rem = 1.5 × \<html> element's font size.
 - vw - 1% of the viewport's width. Ex: 10vw = 10% of browser's width.
 - vh - 1% of the viewport's height. Ex: 5vh = 5% of browser's height.
 - % - Percentage of the element's font size. Ex: 120% = 20% larger than the current font size.
 
-```
-Text properties
+### Text properties
 
 Many CSS properties control how text is displayed. Some common CSS text properties include:
 
-    The text-align property changes the horizontal alignment of text for an element. Possible values are: left, right, center, and justify.
+- The text-align property changes the horizontal alignment of text for an element. Possible values are: left, right, center, and justify.
+- The text-decoration property can add or remove text decorations like underlining or a line-through. Possible values are: overline, line-through, underline, and none.
+- The text-transform property converts letters to UPPERCASE, lowercase, or Capitalizes Initial Letters. Possible values are: uppercase, lowercase, and capitalize.
+- The text-indent property specifies the first line's indentation amount.
 
-    The text-decoration property can add or remove text decorations like underlining or a line-through. Possible values are: overline, line-through, underline, and none.
+Alignment
 
-    The text-transform property converts letters to UPPERCASE, lowercase, or Capitalizes Initial Letters. Possible values are: uppercase, lowercase, and capitalize.
+- text-align: left
+- text-align: right
+- text-align: center
+- text-align: justify
 
-    The text-indent property specifies the first line's indentation amount.
+### CSS variables
 
-Alignment  CSS example  Displayed
-left  text-align: left
-Example of wrapped text using the horizontal alignment CSS property.
-right  text-align: right
-Example of wrapped text using the horizontal alignment CSS property.
-center  text-align: center
-Example of wrapped text using the horizontal alignment CSS property.
-justify  text-align: justify
-Example of wrapped text using the horizontal alignment CSS property.
-
-CSS variables
+```css
 :root { selector has a globle scope
 --my-example: red; }
-accessed with var(--my-example);
+// accessed with var(--my-example);
+```
 
-Box model components
-Content: The innermost box contains the content of the element, such as text and images.
-Padding: The padding box contains the content box and adds a transparent area around the content.
-Border: The border box contains the padded content and adds an optionally colored area around the padding.
-Margin: The margin box contains all three boxes and adds a transparent area around the border.
+### Box model components
 
-box sizing
-One value - Specifies uniform thickness around the box's four sides. Ex: margin: 20px; specifies 20px margin thickness around the box.
-Two values - Specifies top and bottom, right and left thickness. Ex: margin: 10px 20px; specifies 10px top and bottom margins and 20px right and left margins.
-Three values - Specifies top, right and left, and bottom thickness. Ex: margin: 10px 30px 20px; specifies 10px top margin, 30px right and left margins, and 20px bottom margin.
-Four values - Specifies top, right, bottom, and left thickness. Ex: margin: 10px 30px 20px 40px; specifies 10px top margin, 30px right margin, 20px bottom margin, and 40px left margin.
+- Content: The innermost box contains the content of the element, such as text and images.
+- Padding: The padding box contains the content box and adds a transparent area around the content.
+- Border: The border box contains the padded content and adds an optionally colored area around the padding.
+- Margin: The margin box contains all three boxes and adds a transparent area around the border.
 
-Contect width and height
+#### box sizing
 
-Border styles
+- One value - Specifies uniform thickness around the box's four sides. Ex: margin: 20px; specifies 20px margin thickness around the box.
+- Two values - Specifies top and bottom, right and left thickness. Ex: margin: 10px 20px; specifies 10px top and bottom margins and 20px right and left margins.
+- Three values - Specifies top, right and left, and bottom thickness. Ex: margin: 10px 30px 20px; specifies 10px top margin, 30px right and left margins, and 20px bottom margin.
+- Four values - Specifies top, right, bottom, and left thickness. Ex: margin: 10px 30px 20px 40px; specifies 10px top margin, 30px right margin, 20px bottom margin, and 40px left margin.
 
-The border-width property specifies the border's width. Ex: border-width: 5px; specifies a border that is 5px thick.
-The border-style property specifies the border's style. Ex: border-style: dashed; specifies a border that is dashed.
-The border-color property specifies the border's color. Ex: border-color: green; specifies a border that is green.
-solid, dashed, dotted, none, double, grove, ridge, inset, outset
+### Contect width and height
 
-Margin collapsing? and horizontal centering
+#### Border styles
 
-///////
+- The border-width property specifies the border's width. Ex: border-width: 5px; specifies a border that is 5px thick.
+- The border-style property specifies the border's style. Ex: border-style: dashed; specifies a border that is dashed.
+- The border-color property specifies the border's color. Ex: border-color: green; specifies a border that is green.
+- solid, dashed, dotted, none, double, grove, ridge, inset, outset
 
-dl / dt / dd
-section, article, nav, aside, header, footer, main { display: block;}
-global attributes
+dl / dt / dd\
+section, article, nav, aside, header, footer, main { display: block;}\
+global attributes\
 ARIA, roles
- ///////
- ```
 
 ## Lesson 5: JavaScript
 
