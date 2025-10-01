@@ -35,6 +35,9 @@
   - [function declaration](#function-declaration)
     - [Function expressions and anonymous functions](#function-expressions-and-anonymous-functions)
     - [Arrow functions](#arrow-functions)
+  - [var and scope](#var-and-scope)
+  - [Array](#array)
+    - [Adding and removing elements](#adding-and-removing-elements)
 
 ## Lesson 1
 
@@ -564,7 +567,9 @@ displaySum(2, 5, 3);
 
 // cannot be called until the variable is assigned
 ```
+
 #### Arrow functions
+
 ```js
 // Arrow function declaration that returns a single expression.
 (parameter1, parameter2, ...) => expression
@@ -572,3 +577,55 @@ displaySum(2, 5, 3);
 //Arrow function with multiple statements.
 (parameter1, parameter2, ...) => { statements; }
 ```
+
+### var and scope
+
+var is another way to declare a variable (var x = 6;)\
+scope is the context a variable can be accessed.
+
+- **local varialble**: declared inside a function, only that function has access.
+- **global variable**: declared outside a function, all functions have access.
+
+- **var** declared inside a fuction has **function scope**: accessable within function.
+- **let** declared inside a fuction has **block scope**: accessable only within braces.
+
+global object: store global variables, functions and properties.\
+JS in web browser typically assigns to a gloabal window object\
+
+### Array
+
+- ordered collection of values (**elements**), stored in a numeric location (**index**)
+
+```js
+let arrayName = [];
+element01 = 1;
+element02 = 2;
+element03 = 3;
+//or 
+let arrayName = ["element01", "element03", "element03"];
+```
+
+#### Adding and removing elements
+
+| Method      | Description                          | Example                                                     |
+| ----------- | ------------------------------------ | ----------------------------------------------------------- |
+| push(value) | Adds a value to the end of the array | let nums = [2, 4, 6]; nums.push(8);  // nums = [2, 4, 6, 8] |
+pop() 	Removes the last array element and returns the element 	
+let nums = [2, 4, 6];
+let x = nums.pop();  // returns 6, nums = [2, 4]
+unshift(value) 	Adds a value to the beginning of the array 	
+let nums = [2, 4, 6];
+nums.unshift(0);  // nums = [0, 2, 4, 6]
+shift() 	Removes the first array element and returns the element 	
+let nums = [2, 4, 6];
+let x = nums.shift();  // returns 2, nums = [4, 6]
+splice(startingIndex, numElemToDelete, valuesToAdd) 	Adds or removes elements from anywhere in the array and returns the deleted elements (if any) 	
+let nums = [2, 4, 6, 8, 10];
+// Deletes all elements from index 3 to the end
+nums.splice(3);   // nums = [2, 4, 6]
+// Deletes 2 elements starting at index 0 
+nums.splice(0, 2);   // nums = [6]
+// Adds 3, 5 starting at index 0 
+nums.splice(0, 0, 3, 5);   // nums = [3, 5, 6]
+// Adds 7, 9, 11 starting at index 2 
+nums.splice(2, 0, 7, 9, 11);   // nums = [3, 5, 7, 9, 11, 6]
