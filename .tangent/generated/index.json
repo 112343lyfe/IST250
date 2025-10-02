@@ -1,0 +1,479 @@
+{
+	"version": 1,
+	"date": "2025-10-02T20:37:00.657Z",
+	"items": {
+		"FILES/.tangent/tags": {
+			"uuid": "1f09fcf3-ed02-6380-b8c8-0655eec81bd6"
+		},
+		"FILES/.tangent/tangents": {
+			"uuid": "1f09fcf3-ed02-6381-a222-035bdda57842"
+		},
+		"FILES/.tangent/tangents/DENTED-LAPTOP_0": {
+			"uuid": "1f09fcf3-ed1a-6a20-90c9-944523d542d4"
+		},
+		"FILES/.tangent/tangents/DENTED-LAPTOP_0/sessions": {
+			"uuid": "1f09fcf3-f016-6cb0-a54a-9ea0fdcd55e3"
+		},
+		"FILES/.tangent/tangents/DENTED-LAPTOP_0/sessions/2025-10-2_16-34-51.tangentsession": {
+			"uuid": "1f09fcf3-f016-6cb1-9c76-1eccfd692728"
+		},
+		"FILES/.tangent/tangents/DENTED-LAPTOP_0/tangent.json": {
+			"uuid": "1f09fcf3-ed1a-6a21-9049-02a87d7b5976"
+		},
+		"FILES/.tangent/tangents/DENTED-LAPTOP_0/state": {
+			"uuid": "1f09fcf4-0525-66b0-9dd4-5ba3368929fa"
+		},
+		"FILES/.tangent/tangents/DENTED-LAPTOP_0/state/1f09fcf3-ecb4-6180-ada6-e5d78db5c400.noteview": {
+			"uuid": "1f09fcf4-0525-66b1-9f8b-1a656183d4b7"
+		},
+		"FILES/Lab_01/requirements.md": {
+			"uuid": "1f09fcf3-ec8a-6970-9de9-284a9c38aba5",
+			"modified": "2025-09-29T18:54:49.846Z",
+			"structure": [
+				{
+					"type": 2,
+					"level": 1,
+					"text": "Partner Lab 1",
+					"start": 0,
+					"end": 15
+				},
+				{
+					"type": 2,
+					"level": 2,
+					"text": "Goal",
+					"start": 355,
+					"end": 362
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Description",
+					"start": 618,
+					"end": 633
+				},
+				{
+					"type": 4,
+					"start": 761,
+					"end": 865,
+					"state": "checked",
+					"text": "Create three HTML pages.  Each page should have a purpose within the context of your overall site."
+				},
+				{
+					"type": 4,
+					"start": 866,
+					"end": 956,
+					"state": "checked",
+					"text": "Create at least one CSS file that provides styling for all three of your HTML pages."
+				},
+				{
+					"type": 4,
+					"start": 957,
+					"end": 1135,
+					"state": "checked",
+					"text": "One of your pages should have a floating element that includes both text and an image.  It should have proper margins.  Other text should wrap around that floating element."
+				},
+				{
+					"type": 4,
+					"start": 1136,
+					"end": 1159,
+					"state": "checked",
+					"text": "Use Google Fonts."
+				},
+				{
+					"type": 4,
+					"start": 1160,
+					"end": 1201,
+					"state": "checked",
+					"text": "Use span and div as shown in class."
+				},
+				{
+					"type": 4,
+					"start": 1202,
+					"end": 1306,
+					"state": "checked",
+					"text": "Modify background and foreground colors of at least one element using hexadecimal values from CSS."
+				},
+				{
+					"type": 4,
+					"start": 1307,
+					"end": 1381,
+					"state": "checked",
+					"text": "Apply a CSS style to an entire web page using a single CSS selector."
+				},
+				{
+					"type": 4,
+					"start": 1382,
+					"end": 1456,
+					"state": "checked",
+					"text": "Use a CSS class selector to apply a style to multiple page elements."
+				},
+				{
+					"type": 4,
+					"start": 1457,
+					"end": 1570,
+					"state": "checked",
+					"text": "Use a CSS hover selector to make something happen when the user places their mouse pointer over an element."
+				}
+			]
+		},
+		"FILES/Lab_02/requirements.md": {
+			"uuid": "1f09fcf3-ec7e-6620-9110-89faef99e236",
+			"modified": "2025-09-29T18:54:49.846Z",
+			"structure": [
+				{
+					"type": 2,
+					"level": 1,
+					"text": "Partner Lab 2 An interactive website",
+					"start": 0,
+					"end": 39
+				},
+				{
+					"type": 2,
+					"level": 2,
+					"text": "Goal",
+					"start": 41,
+					"end": 48
+				},
+				{
+					"type": 2,
+					"level": 2,
+					"text": "Extra Credit up to 3 points",
+					"start": 1125,
+					"end": 1157
+				}
+			]
+		},
+		"FILES/Notes.md": {
+			"uuid": "1f09fcf3-ecb4-6180-ada6-e5d78db5c400",
+			"modified": "2025-10-02T20:35:34.370Z",
+			"structure": [
+				{
+					"type": 2,
+					"level": 1,
+					"text": "IST250 Notes !-- omit in toc --",
+					"start": 0,
+					"end": 35
+				},
+				{
+					"type": 2,
+					"level": 2,
+					"text": "Lesson 1",
+					"start": 1875,
+					"end": 1886
+				},
+				{
+					"type": 2,
+					"level": 2,
+					"text": "Lesson 2",
+					"start": 1888,
+					"end": 1899
+				},
+				{
+					"type": 2,
+					"level": 2,
+					"text": "Lesson 3",
+					"start": 1901,
+					"end": 1912
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Forms",
+					"start": 3636,
+					"end": 3645
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Form widgets",
+					"start": 3902,
+					"end": 3918
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Audio and Video",
+					"start": 11786,
+					"end": 11805
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Script and Style",
+					"start": 13674,
+					"end": 13694
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "HTML guidelines",
+					"start": 13808,
+					"end": 13827
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Example Form",
+					"start": 14138,
+					"end": 14154
+				},
+				{
+					"type": 2,
+					"level": 4,
+					"text": "TODO Create example with all elements",
+					"start": 14156,
+					"end": 14198
+				},
+				{
+					"type": 2,
+					"level": 2,
+					"text": "Lesson 4 Using CSS in HTML",
+					"start": 14523,
+					"end": 14553
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Selectors",
+					"start": 14709,
+					"end": 14722
+				},
+				{
+					"type": 5,
+					"form": "tag",
+					"start": 14758,
+					"end": 14766,
+					"href": "example",
+					"context": "- ID: #example",
+					"to": "#/EXAMPLE"
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Common Properties",
+					"start": 15982,
+					"end": 16003
+				},
+				{
+					"type": 5,
+					"form": "tag",
+					"start": 16740,
+					"end": 16747,
+					"href": "000000",
+					"context": "|            | hexadecimal       | #000000                                                                                                                                   |",
+					"to": "#/000000"
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Absolute size",
+					"start": 23049,
+					"end": 23066
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Relative size",
+					"start": 23261,
+					"end": 23278
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Text properties",
+					"start": 23732,
+					"end": 23751
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "CSS variables",
+					"start": 24484,
+					"end": 24501
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Box model components",
+					"start": 24608,
+					"end": 24632
+				},
+				{
+					"type": 2,
+					"level": 4,
+					"text": "box sizing",
+					"start": 25032,
+					"end": 25047
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Contect width and height",
+					"start": 25713,
+					"end": 25741
+				},
+				{
+					"type": 2,
+					"level": 4,
+					"text": "Border styles",
+					"start": 25743,
+					"end": 25761
+				},
+				{
+					"type": 2,
+					"level": 2,
+					"text": "Lesson 5 JavaScript",
+					"start": 26303,
+					"end": 26326
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Syntax and variables",
+					"start": 26328,
+					"end": 26352
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Common JavaScript data types",
+					"start": 26741,
+					"end": 26773
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "If Statement",
+					"start": 28273,
+					"end": 28289
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Operators",
+					"start": 28418,
+					"end": 28431
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Conditional ternary operator",
+					"start": 32244,
+					"end": 32278
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "switch statement",
+					"start": 32346,
+					"end": 32366
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "while loop",
+					"start": 32698,
+					"end": 32712
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "do-while loop",
+					"start": 32793,
+					"end": 32810
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "for loop",
+					"start": 32921,
+					"end": 32933
+				},
+				{
+					"type": 2,
+					"level": 4,
+					"text": "break and continue",
+					"start": 33007,
+					"end": 33030
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "function declaration",
+					"start": 33326,
+					"end": 33350
+				},
+				{
+					"type": 2,
+					"level": 4,
+					"text": "Function expressions and anonymous functions",
+					"start": 33663,
+					"end": 33712
+				},
+				{
+					"type": 2,
+					"level": 4,
+					"text": "Arrow functions",
+					"start": 33910,
+					"end": 33930
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "var and scope",
+					"start": 34144,
+					"end": 34161
+				},
+				{
+					"type": 2,
+					"level": 3,
+					"text": "Array",
+					"start": 34738,
+					"end": 34747
+				},
+				{
+					"type": 2,
+					"level": 4,
+					"text": "Adding and removing elements",
+					"start": 34977,
+					"end": 35010
+				},
+				{
+					"type": 2,
+					"level": 4,
+					"text": "looping through an array",
+					"start": 36078,
+					"end": 36107
+				},
+				{
+					"type": 2,
+					"level": 5,
+					"text": "arrayNamelength",
+					"start": 36109,
+					"end": 36131
+				},
+				{
+					"type": 2,
+					"level": 5,
+					"text": "for-of loop",
+					"start": 36325,
+					"end": 36342
+				},
+				{
+					"type": 2,
+					"level": 5,
+					"text": "forEach",
+					"start": 36563,
+					"end": 36578
+				},
+				{
+					"type": 2,
+					"level": 4,
+					"text": "Searching an Array",
+					"start": 36771,
+					"end": 36794
+				}
+			]
+		}
+	}
+}

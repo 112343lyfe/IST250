@@ -142,7 +142,7 @@ Combo box: <datalist>
 </datalist>
 ```
 
-- fallback: solution if advanced widget are unsupport on client. Common is "polyfill"
+- fallback: solution if advanced widget are unsupported on client. Common is "polyfill"
 
 ***
 
