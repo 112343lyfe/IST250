@@ -28,8 +28,8 @@
   - [Operators](#operators)
   - [Conditional (ternary) operator](#conditional-ternary-operator)
   - [switch statement](#switch-statement)
-  - [while loop.](#while-loop)
-  - [do-while loop.](#do-while-loop)
+  - [while loop](#while-loop)
+  - [do-while loop](#do-while-loop)
   - [for loop](#for-loop)
     - [break and continue](#break-and-continue)
   - [function declaration](#function-declaration)
@@ -38,6 +38,11 @@
   - [var and scope](#var-and-scope)
   - [Array](#array)
     - [Adding and removing elements](#adding-and-removing-elements)
+    - [looping through an array](#looping-through-an-array)
+      - [arrayName.length](#arraynamelength)
+      - [for-of loop](#for-of-loop)
+      - [forEach()](#foreach)
+    - [Searching an Array](#searching-an-array)
 
 ## Lesson 1
 
@@ -492,7 +497,7 @@ switch (expression) {
 }
 ```
 
-### while loop.
+### while loop
 
 ```js
 while (condition) { // continues until condition is false
@@ -500,7 +505,7 @@ while (condition) { // continues until condition is false
 }
 ```
 
-### do-while loop.
+### do-while loop
 
 ```js
 do {
@@ -607,13 +612,69 @@ let arrayName = ["element01", "element03", "element03"];
 
 #### Adding and removing elements
 
-| Method                                              | Description                                                                                        |
-| --------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| push(value)                                         | Adds a value to the end of the array                                                               |
-| pop()                                               | Removes the last array element and returns the element                                             |
-| unshift(value)                                      | Adds a value to the beginning of the array                                                         |
-| shift()                                             | Removes the first array element and returns the element                                            |
-| splice(startingIndex, numElemToDelete, valuesToAdd) | Adds or removes elements from anywhere in the array and <br> returns the deleted elements (if any) |
+| Method                                              | Description                                                                                   |
+| --------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| push(value)                                         | Adds a value to the end of the array                                                          |
+| pop()                                               | Removes the last array element and returns the element                                        |
+| unshift(value)                                      | Adds a value to the beginning of the array                                                    |
+| shift()                                             | Removes the first array element and returns the element                                       |
+| splice(startingIndex, numElemToDelete, valuesToAdd) | Adds or removes elements from anywhere in the array and returns the deleted elements (if any) |
 
-- array property **length** // arrayName.length
 
+#### looping through an array
+
+##### arrayName.length
+
+```js
+let groceries = ["bread", "milk", "peanut butter"];
+
+// Display all elements in groceries array
+for (i = 0; i < groceries.length; i++) {
+   console.log(i + " - " + groceries[i]);
+}
+```
+
+##### for-of loop
+
+- a simplified for loop that loops through an entire array
+
+```js
+let groceries = ["bread", "milk", "peanut butter"];
+
+// Display all elements in groceries array
+for (let item of groceries) {
+   console.log(item);
+```
+
+##### forEach()
+
+```js
+let groceries = ["bread", "milk", "peanut butter"];
+
+// Display all elements in groceries array
+groceries.forEach(function(item, index) {
+   console.log(index + " - " + item);
+});
+```
+
+#### Searching an Array
+
+```js
+/*
+indexOf() & lastIndexOf()
+
+return the index of the first found value or -1 if the value is not found
+
+1. searchValue - The value to search for 
+2. startingPosition - Optional argument that indicates the index at which the search should begin (default is 0 for indexOf() and array.length - 1 for lastIndexOf())
+*/
+
+let scores = [80, 92, 75, 64, 88, 92];
+
+s = scores.indexOf(92);         // 1
+s = scores.indexOf(92, 2);      // 5
+s = scores.indexOf(100);        // -1
+s = scores.lastIndexOf(92);     // 5
+s = scores.lastIndexOf(92, 4);  // 1
+s = scores.lastIndexOf(50);     // -1
+```

@@ -1,3 +1,4 @@
+
 // 1. Write javascript code that prints any 3 continents (there are 7).
 
 //let continents = ["Asia", "Africa", "North America", "South America", "Antarctica", "Europe", "Australia"]
