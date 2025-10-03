@@ -74,13 +74,11 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 213.5,
-    "collapsed": true
+    "width": 213.5
   },
   "right": {
     "id": "cd9d48870486ad7e",
@@ -171,6 +169,6 @@
       "bases:Create new base": false
     }
   },
-  "active": "610f6e51b632be90",
+  "active": "57dcfd9b3d329cb0",
   "lastOpenFiles": []
 }

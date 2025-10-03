@@ -43,6 +43,7 @@
       - [for-of loop](#for-of-loop)
       - [forEach()](#foreach)
     - [Searching an Array](#searching-an-array)
+    - [Sortying an array](#sortying-an-array)
 
 ## Lesson 1
 
@@ -67,7 +68,7 @@
 - Block elements fill the width (div, p, table)
 - Inline elements fills minimum space (span, a, em) and can only contain inline.
 
-***
+---
 
 ### Forms
 
@@ -76,53 +77,54 @@
 - For binary date add: add enctype="multipart/form-data" for binary data
 - `<form action="https://example.com/apply" method="POST" add enctype="multipart/form-data" for binary data></form>`
 
-***
+---
 
 ### Form widgets
 
-|      Element | attribute      | values         | discription                                                                                                             |
-| -----------: | :------------- | :------------- | :---------------------------------------------------------------------------------------------------------------------- |
-|    `<input>` |                |                |                                                                                                                         |
-|              | type=          |                |                                                                                                                         |
-|              |                | text           |                                                                                                                         |
-|              |                | submit         |                                                                                                                         |
-|              |                | button         | allows text and images                                                                                                  |
-|              |                | password       | size, maxlength                                                                                                         |
-|              |                | checkbox       | boolean can be checked                                                                                                  |
-|              |                | date           | common attributes, min and max                                                                                          |
-|              |                | color          |                                                                                                                         |
-|              |                | number         | common attributes, min and max                                                                                          |
-|              |                | range          | min, max, value                                                                                                         |
-|              |                | url            |                                                                                                                         |
-|              |                | tel            |                                                                                                                         |
-|              |                | email          |                                                                                                                         |
-|              |                | search         |                                                                                                                         |
-|              |                | datetime-local |                                                                                                                         |
-|              |                | week           |                                                                                                                         |
-|              |                | month          |                                                                                                                         |
-|              |                | time           |                                                                                                                         |
-|              |                | radio          | (name= value= id= ) - same names get grouped together                                                                   |
-|              | name=          |                |                                                                                                                         |
-|              | id=            |                |                                                                                                                         |
-|              | placeholder=   |                |                                                                                                                         |
-|              | value=         |                |                                                                                                                         |
-| `<textarea>` |                |                |                                                                                                                         |
-|              | rows=          |                |                                                                                                                         |
-|              | cols=          |                |                                                                                                                         |
-|   `<select>` |                |                |                                                                                                                         |
-|              | name=          |                |                                                                                                                         |
-|              | size=          |                | creates a listbox                                                                                                       |
-|              | multipule      |                | select multpules. must be combined with size attribute                                                                  |
-|   `<option>` |                |                |                                                                                                                         |
-|              | value=         |                |                                                                                                                         |
-|    **Other** | **Attributes** |                |                                                                                                                         |
-|              | maxlength=     |                | Sets the maximum number of input characters.                                 `<input type="password" maxlength="4">`    |
-|              | minlength=     |                | Sets the minimum number of input characters.                                 `<input type="password" minlength="5">`    |
-|              | max=           |                | Sets the maximum value that the input can have.                              `<input type="number" max="212">`          |
-|              | min=           |                | Sets the minimum value that the input can have.                              `<input type="date" min="1976-07-04">`     |
-|              | pattern=       |                | Provides a pattern (called a regular expression) that the input must match.  `<input type="text" pattern="[ABC][0-9]">` |
-|              | required=      |                | States that the input is required and must not be left empty.                `<input type="password" required>`         |
-|              | step=          |                | Sets the amount by which the value can change (default is 1).                `<input type="range" step="5">`            |
+
+|      Element | attribute      | values         | discription                                                                                                           |
+| -----------: | :------------- | :------------- | :-------------------------------------------------------------------------------------------------------------------- |
+|    `<input>` |                |                |                                                                                                                       |
+|              | type=          |                |                                                                                                                       |
+|              |                | text           |                                                                                                                       |
+|              |                | submit         |                                                                                                                       |
+|              |                | button         | allows text and images                                                                                                |
+|              |                | password       | size, maxlength                                                                                                       |
+|              |                | checkbox       | boolean can be checked                                                                                                |
+|              |                | date           | common attributes, min and max                                                                                        |
+|              |                | color          |                                                                                                                       |
+|              |                | number         | common attributes, min and max                                                                                        |
+|              |                | range          | min, max, value                                                                                                       |
+|              |                | url            |                                                                                                                       |
+|              |                | tel            |                                                                                                                       |
+|              |                | email          |                                                                                                                       |
+|              |                | search         |                                                                                                                       |
+|              |                | datetime-local |                                                                                                                       |
+|              |                | week           |                                                                                                                       |
+|              |                | month          |                                                                                                                       |
+|              |                | time           |                                                                                                                       |
+|              |                | radio          | (name= value= id= ) - same names get grouped together                                                                 |
+|              | name=          |                |                                                                                                                       |
+|              | id=            |                |                                                                                                                       |
+|              | placeholder=   |                |                                                                                                                       |
+|              | value=         |                |                                                                                                                       |
+| `<textarea>` |                |                |                                                                                                                       |
+|              | rows=          |                |                                                                                                                       |
+|              | cols=          |                |                                                                                                                       |
+|   `<select>` |                |                |                                                                                                                       |
+|              | name=          |                |                                                                                                                       |
+|              | size=          |                | creates a listbox                                                                                                     |
+|              | multipule      |                | select multpules. must be combined with size attribute                                                                |
+|   `<option>` |                |                |                                                                                                                       |
+|              | value=         |                |                                                                                                                       |
+|    **Other** | **Attributes** |                |                                                                                                                       |
+|              | maxlength=     |                | Sets the maximum number of input characters.`<input type="password" maxlength="4">`                                   |
+|              | minlength=     |                | Sets the minimum number of input characters.`<input type="password" minlength="5">`                                   |
+|              | max=           |                | Sets the maximum value that the input can have.`<input type="number" max="212">`                                      |
+|              | min=           |                | Sets the minimum value that the input can have.`<input type="date" min="1976-07-04">`                                 |
+|              | pattern=       |                | Provides a pattern (called a regular expression) that the input must match.`<input type="text" pattern="[ABC][0-9]">` |
+|              | required=      |                | States that the input is required and must not be left empty.`<input type="password" required>`                       |
+|              | step=          |                | Sets the amount by which the value can change (default is 1).`<input type="range" step="5">`                          |
 
 - `<fieldset>` groups related widgets with a box
 
@@ -144,7 +146,7 @@ Combo box: <datalist>
 
 - fallback: solution if advanced widget are unsupported on client. Common is "polyfill"
 
-***
+---
 
 ### Audio and Video
 
@@ -178,7 +180,7 @@ Combo box: <datalist>
 | Ogg Theora                        | .ogg .ogv .ogm | Open video compression format developed by Xiph.Org Foundation.                              |
 | WebM                              | .webm          | Open media format developed by Mozilla, Opera, Adobe, and Google for the web.                |
 
-***
+---
 
 ### Script and Style
 
@@ -218,7 +220,7 @@ Combo box: <datalist>
 </form>
 ```
 
-***
+---
 
 ## Lesson 4: Using CSS in HTML
 
@@ -232,7 +234,7 @@ selector {
 - embedded stylesheet
 - external stylesheet: `<link href="styles.css" rel="stylesheet">`
 
-***
+---
 
 ### Selectors
 
@@ -255,6 +257,7 @@ selector {
   - exact value [=]
   - whole word [~=]
   - bigins with [^=]
+
 
 | Pseudo-element | Explanation                                        | CSS example                        |
 | -------------- | -------------------------------------------------- | ---------------------------------- |
@@ -378,9 +381,9 @@ Alignment
 - The border-color property specifies the border's color. Ex: border-color: green; specifies a border that is green.
 - solid, dashed, dotted, none, double, grove, ridge, inset, outset
 
-dl / dt / dd\
-section, article, nav, aside, header, footer, main { display: block;}\
-global attributes\
+dl / dt / dd
+section, article, nav, aside, header, footer, main { display: block;}
+global attributes
 ARIA, roles
 
 ## Lesson 5: JavaScript
@@ -398,6 +401,7 @@ interpreter (JavaScript engines), JIT compliations.
 - constant: initialized avariable that cannot change (const)
 
 ### Common JavaScript data types
+
 
 | Data type | Description                                                    | Example                                                             |
 | --------- | -------------------------------------------------------------- | ------------------------------------------------------------------- |
@@ -418,16 +422,16 @@ Input and output
 
 - prompt()
 - console.log()
-
 - **parselnt() & parseFloat():** Converts strings into numbers
 
 ### If Statement
 
-if (condition) {the execute group of statements;}\
-if (condition) {} else{}\
+if (condition) {the execute group of statements;}
+if (condition) {} else{}
 if (condition) {} else if (condition) {} else {}
 
 ### Operators
+
 
 |   Arithmetic   | Name / Description                    | Example                                |
 | :------------: | ------------------------------------- | -------------------------------------- |
@@ -436,13 +440,13 @@ if (condition) {} else if (condition) {} else {}
 |       *        | Multiply                              | x = 6 // x = 2 * 3;                    |
 |       /        | Divide                                | x = 0.5 // x = 1 / 2;                  |
 |       %        | Modulus (remainder)                   | x = 0 // x = 4 % 2;                    |
-|       **       | Exponentiation                        | x = 2 *2* 2 = 8 // x = 2 ** 3;         |
+|       **       | Exponentiation                        | x = 2*2* 2 = 8 // x = 2 ** 3;          |
 |       ++       | Increment                             | Same as x = x + 1 // x++;              |
 |       --       | Decrement                             | Same as x = x - 1 // x--;              |
 | **Assignment** |                                       |                                        |
 |       +=       | Add to                                | Same as x = x + 2 // x += 2;           |
 |       -=       | Subtract from                         | Same as x = x - 2 // x -= 2;           |
-|       *=       | Multiply by                           | Same as x = x *3 // x*= 3;             |
+|       *=       | Multiply by                           | Same as x = x*3 // x*= 3;              |
 |       /=       | Divide by                             | Same as x = x / 3 // x /= 3;           |
 |       %=       | Mod by                                | Same as x = x % 4 // x %= 4;           |
 | **Comparison** |                                       |                                        |
@@ -457,10 +461,10 @@ if (condition) {} else if (condition) {} else {}
 |      ===       | strict equality                       |                                        |
 |  **Logical**   |                                       |                                        |
 |       &&       | And // True if both sides are true    | (1 < 2 && 2 < 3)  // true              |
-|      \|\|      | Or // True if either side is true     | (1 < 2 \|\| 2 < 0) // true             |
+|      \|\|      | Or // True if either side is true     | (1 < 2\|\| 2 < 0) // true              |
 |       !        | Not // True if expression is not true | !(2 == 2)  // false                    |
 
-***
+---
 
 | Truthy values    | Description                                 |
 | ---------------- | ------------------------------------------- |
@@ -585,16 +589,14 @@ displaySum(2, 5, 3);
 
 ### var and scope
 
-var is another way to declare a variable (var x = 6;)\
-scope is the context a variable can be accessed.
+var is another way to declare a variable (var x = 6;)scope is the context a variable can be accessed.
 
 - **local varialble**: declared inside a function, only that function has access.
 - **global variable**: declared outside a function, all functions have access.
-
 - **var** declared inside a fuction has **function scope**: accessable within function.
 - **let** declared inside a fuction has **block scope**: accessable only within braces.
 
-global object: store global variables, functions and properties.\
+global object: store global variables, functions and properties.
 JS in web browser typically assigns to a gloabal window object\
 
 ### Array
@@ -612,6 +614,7 @@ let arrayName = ["element01", "element03", "element03"];
 
 #### Adding and removing elements
 
+
 | Method                                              | Description                                                                                   |
 | --------------------------------------------------- | --------------------------------------------------------------------------------------------- |
 | push(value)                                         | Adds a value to the end of the array                                                          |
@@ -619,7 +622,6 @@ let arrayName = ["element01", "element03", "element03"];
 | unshift(value)                                      | Adds a value to the beginning of the array                                                    |
 | shift()                                             | Removes the first array element and returns the element                                       |
 | splice(startingIndex, numElemToDelete, valuesToAdd) | Adds or removes elements from anywhere in the array and returns the deleted elements (if any) |
-
 
 #### looping through an array
 
@@ -647,6 +649,18 @@ for (let item of groceries) {
 ```
 
 ##### forEach()
+
+```js
+array.forEach(function(currentValue, index, arr), thisValue)
+```
+
+|              |                                                                                |
+| ------------ | ------------------------------------------------------------------------------ |
+| function()   | Required.A function to run for each array element.                             |
+| currentValue | Required. The value of the current element.                                    |
+| index        | Optional. The index of the current element.                                    |
+| arr          | Optional. The array of the current element.                                    |
+| thisValue    | Optional. Default undefined. A value passed to the function as its this value. |
 
 ```js
 let groceries = ["bread", "milk", "peanut butter"];
@@ -678,3 +692,19 @@ s = scores.lastIndexOf(92);     // 5
 s = scores.lastIndexOf(92, 4);  // 1
 s = scores.lastIndexOf(50);     // -1
 ```
+
+#### Sortying an array
+
+```js
+sort()
+sort(function(a, b){
+   retunr a - b;
+})
+```
+
+- sorted as string's Unicode values.
+- comparison funcitons can be passed
+  - Returns a value < 0 if a should appear before b.
+  - Returns a value > 0 if a should appear after b.
+  - Returns 0 if the order of a and b does not matter.
+
