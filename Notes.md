@@ -44,6 +44,7 @@
       - [forEach()](#foreach)
     - [Searching an Array](#searching-an-array)
     - [Sortying an array](#sortying-an-array)
+- [Vocabulary](#vocabulary)
 
 ## Lesson 1
 
@@ -708,3 +709,10 @@ sort(function(a, b){
   - Returns a value > 0 if a should appear after b.
   - Returns 0 if the order of a and b does not matter.
 
+
+
+## Vocabulary
+
+| Term     | Definition                            |
+| -------- | ------------------------------------- |
+| Variable | A variable is a container for a value |
