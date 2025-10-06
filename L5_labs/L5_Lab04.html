@@ -1,45 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lesson 5 Lab 4 Page</title>
+  </head>
 
-    <head>
-        <meta charset="UTF-8">
-        <title>Lesson 5 Lab 4 Page</title>
-    </head>
+  <body>
+    <h1>Lesson 5 Lab 4 Page</h1>
+    <p>This page is for Javascript Lesson 5 Labs.</p>
+    <p>
+      <input type="button" value="Rent Comparison" onclick="rentComparison()" />
+    </p>
+    <p>
+      <input
+        type="button"
+        value="Rent Comparison 2"
+        onclick="rentComparison2(10000)"
+      />
+    </p>
+    <p>
+      <label for="rent">What is the monthly rent?</label>
+      <input type="text" id="rent" name="rent" />
+      <input type="button" value="Enter" onclick="rentComparison3(7500)" />
+    </p>
+    <p id="output1"></p>
+    <p id="output"></p>
 
-    <body>
-        <h1>Lesson 5 Lab 4 Page</h1>
-        <p>This page is for Javascript Lesson 5 Labs.</p>
-        <script>
-            // Do it with your professor:
+    <script>
+      // Do it with your professor:
 
-            // 1. Create a Javascript function called "rentComparison" to compare the university yearly rent ($7500) with an outside monthly rent entered by the user and decide whether is cheaper to live ouside or not. Call the function from an HTML button.
-            
+      // 1. Create a Javascript function called "rentComparison" to compare the university yearly rent ($7500) with an outside monthly rent entered by the user and decide whether is cheaper to live ouside or not. Call the function from an HTML button.
 
-            // 2. Create a Javascript function called "rentComparison2" to compare the university yearly rent (entered as a parameter) with an outside monthly rent entered by the user and decide whether is cheaper to live ouside or not. Call the function from an HTML button.
-            
+      function rentComparison() {
+        let rent = prompt("What is the monthly rent for a 12-month lease?");
+        let lease = rent * 12;
 
-            // 3. Create a Javascript function called "rentComparison3" to compare the university yearly rent (entered as a parameter) with an outside monthly rent entered by the user in an HTML texbox and decide whether is cheaper to live ouside or not. Call the function from an HTML button and write the output in an HTML paragraph.
-            
+        if (isNaN(rent)) {
+          console.log("Input error");
+        } else {
+          console.log("Univeristy housing cost is: $7500");
+          console.log("Off campus lease cost is: $" + lease);
 
-            // Do it by yourself:
+          if (lease > 7500) {
+            console.log("The university housing is the cheapest option.");
+          } else if (lease < 7500) {
+            console.log("The off campus housing is the cheapest option.");
+          } else {
+            console.log("Rent is the same for both options.");
+          }
+        }
+      }
 
-            // 4. Create a Javascript function called "sumOfNumbers" to add up numbers entered by the user until the user enters 0. Call the function from an HTML button.
-            
-            
-            // 5. Create a Javascript function called "sumOfNumbers2" to add up numbers entered by the user until the user enters a number given as a parameter. Call the function from an HTML button and write the sum in an HTML paragraph.
-            
+      // 2. Create a Javascript function called "rentComparison2" to compare the university yearly rent (entered as a parameter) with an outside monthly rent entered by the user and decide whether is cheaper to live ouside or not. Call the function from an HTML button.
 
-            // For extra credit (2 bonus) :
+      function rentComparison2(universityRent) {
+        let rent = prompt("What is the monthly rent for a 12-month lease?");
+        let lease = rent * 12;
 
-            /*
+        if (isNaN(rent)) {
+          console.log("Input error");
+        } else {
+          console.log("Univeristy housing cost is: " + universityRent);
+          console.log("Off campus lease cost is: $" + lease);
+
+          if (lease > universityRent) {
+            console.log("The university housing is the cheapest option.");
+          } else if (lease < universityRent) {
+            console.log("The off campus housing is the cheapest option.");
+          } else {
+            console.log("Rent is the same for both options.");
+          }
+        }
+      }
+
+      // 3. Create a Javascript function called "rentComparison3" to compare the university yearly rent (entered as a parameter) with an outside monthly rent entered by the user in an HTML texbox and decide whether is cheaper to live ouside or not. Call the function from an HTML button and write the output in an HTML paragraph.
+
+      function rentComparison3(universityRent) {
+        let rent = document.getElementById("rent").value;
+        let lease = rent * 12;
+
+        if (isNaN(rent)) {
+          console.log("Input error");
+          let output = document.getElementById("output");
+          output.innerHTML = "Only enter numbers";
+        } else {
+          //console.log("Univeristy housing cost is: " + universityRent);
+          //console.log("Off campus lease cost is: $" + lease);
+          output1.innerHTML = "Univeristy housing cost is: $" + universityRent + "<br> Off campus lease cost is: $" + lease;
+
+          if (lease > universityRent) {
+            //console.log("The university housing is the cheapest option.");
+            //let output = document.getElementById("output"); // I do not understand this line
+            output.innerHTML = "The university housing is the cheapest option.";
+          } else if (lease < universityRent) {
+            //console.log("The off campus housing is the cheapest option.");
+            //let output = document.getElementById("output");
+            output.innerHTML = "The off campus housing is the cheapest option.";
+          } else {
+            //console.log("Rent is the same for both options.");
+            //let output = document.getElementById("output");
+            output.innerHTML = "Rent is the same for both options.";
+          }
+        }
+      }
+
+      // Do it by yourself:
+
+      // 4. Create a Javascript function called "sumOfNumbers" to add up numbers entered by the user until the user enters 0. Call the function from an HTML button.
+
+      // 5. Create a Javascript function called "sumOfNumbers2" to add up numbers entered by the user until the user enters a number given as a parameter. Call the function from an HTML button and write the sum in an HTML paragraph.
+
+      // For extra credit (2 bonus) :
+
+      /*
             Write a Javascript function (use For loop) that computes
                 a. the sum of all even numbers between 1 and 100
                 b. the product of all odd numbers between 1 and 100
             Call the function from a button and output the sum and the product 
             in separate paragraphs
             */
-           
-        </script>
-    </body>
-
+    </script>
+  </body>
 </html>

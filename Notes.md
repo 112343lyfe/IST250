@@ -45,6 +45,7 @@
     - [Searching an Array](#searching-an-array)
     - [Sortying an array](#sortying-an-array)
 - [Vocabulary](#vocabulary)
+- [Question / issues](#question--issues)
 
 ## Lesson 1
 
@@ -716,3 +717,7 @@ sort(function(a, b){
 | Term     | Definition                            |
 | -------- | ------------------------------------- |
 | Variable | A variable is a container for a value |
+
+## Question / issues
+
+- L5 lab 4, document. , when was that lesson. It seems I am missing something. I don't recall any interaction with Java and Html

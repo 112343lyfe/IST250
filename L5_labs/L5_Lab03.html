@@ -1,53 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lesson 5 Lab 3 Page</title>
+  </head>
 
-    <head>
-        <meta charset="UTF-8">
-        <title>Lesson 5 Lab 3 Page</title>
-    </head>
+  <body>
+    <h1>Lesson 5 Lab 3 Page</h1>
+    <p>This page is for Javascript Lesson 5 Labs.</p>
+    <script>
+      // Loops
 
-    <body>
-        <h1>Lesson 5 Lab 3 Page</h1>
-        <p>This page is for Javascript Lesson 5 Labs.</p>
-        <script>
-        // Loops
-
-        /*
+      /*
         1. Write a Java program (use For loop) that computes
             a. the sum of all even numbers between 1 and 100
             b. the product of all odd numbers between 1 and 100
         */
-        let sum=0;
-        let prod=1;
-        for(let x=1; x<=100; x++){
-            if(x%2==0) {
-                //console.log(sum + "+" + x); - was testing
-                sum+=x;
-            }
-            else {
-                //console.log(prod + "*" + x); - was testing
-                prod*=x;
-            }
+      let sum = 0;
+      let prod = 1;
+      for (let x = 1; x <= 100; x++) {
+        if (x % 2 == 0) {
+          //console.log(sum + "+" + x); - was testing
+          sum += x;
+        } else {
+          //console.log(prod + "*" + x); - was testing
+          prod *= x;
         }
-        console.log("The sum of all the even numbers between 1 and 100 is " + sum + ".");
-        console.log("The product of all the odd numbers between 1 and 100 is " + prod +".");
+      }
+      console.log(
+        "The sum of all the even numbers between 1 and 100 is " + sum + "."
+      );
+      console.log(
+        "The product of all the odd numbers between 1 and 100 is " + prod + "."
+      );
 
-        // 2. Write a Java program (use While loop) that computes the sum of all numbers entered by the user until the user enters 0
+      // 2. Write a Java program (use While loop) that computes the sum of all numbers entered by the user until the user enters 0
 
-        let entered=prompt("Enter a number");
-        let total=0
+      let entered = prompt("Enter a number");
+      let total = 0;
 
-        while (entered!=0) {
-            total+=parseFloat(entered);
-            console.log("The total sum so far is " + total);
-            entered=prompt("Enter another number or 0 to exit");
-        }
-        console.log("The final total is " + total)
+      while (entered != 0) {
+        total += parseFloat(entered);
+        console.log("The total sum so far is " + total);
+        entered = prompt("Enter another number or 0 to exit");
+      }
+      console.log("The final total is " + total);
 
-        
-        // For bonus points (2 each):
+      // For bonus points (2 each):
 
-        /*
+      /*
         3. Write a java program to print the digits 0-9 each on a separate line Indicate with an arrow those that are divisible by 3.
             
         Example:
@@ -59,7 +60,7 @@
             Use a while loop.
         */
 
-        /*
+      /*
         4. - Prompt Until a Match is Found -
             Ask the user to enter an integer between 0 and 99
             Initialize boolean flag to false
@@ -68,8 +69,6 @@
             If input is in range, change flag to true
             The loop will stop executing when flag is true
         */
-
-        </script>
-    </body>
-
+    </script>
+  </body>
 </html>
