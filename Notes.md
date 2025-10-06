@@ -2,11 +2,10 @@
 
 - [Lesson 1](#lesson-1)
 - [Lesson 2](#lesson-2)
-- [Lesson 3](#lesson-3)
+- [Lesson 3: HTML?](#lesson-3-html)
   - [Forms](#forms)
-  - [Form widgets](#form-widgets)
+    - [Form widgets](#form-widgets)
   - [Audio and Video](#audio-and-video)
-  - [Script and Style](#script-and-style)
   - [HTML guidelines](#html-guidelines)
   - [Example Form](#example-form)
     - [TODO Create example with all elements](#todo-create-example-with-all-elements)
@@ -52,7 +51,7 @@
 
 ## Lesson 2
 
-## Lesson 3
+## Lesson 3: HTML?
 
 | Container  | Discription                                                                                              |
 | ---------- | -------------------------------------------------------------------------------------------------------- |
@@ -82,7 +81,7 @@
 
 ---
 
-### Form widgets
+#### Form widgets
 
 
 |      Element | attribute      | values         | discription                                                                                                           |
@@ -185,13 +184,6 @@ Combo box: <datalist>
 
 ---
 
-### Script and Style
-
-- `<script>`
-  - type= (if other than Javascript)
-  - src: (unless containted directly in element)
-- `<style>`
-
 ### HTML guidelines
 
 - use closing tags
@@ -201,7 +193,7 @@ Combo box: <datalist>
 - use lowercase for all tags and attributes
 - Start block elements on new lines
 - Indent nested elements consistently
-- separat content from presentation and functionality
+- separate content from presentation and functionality
 - use CSS for layout
 - Validate HTML
 
@@ -234,7 +226,7 @@ selector {
 ```
 
 - inline style
-- embedded stylesheet
+- embedded stylesheet: \<style>\</style>
 - external stylesheet: `<link href="styles.css" rel="stylesheet">`
 
 ---
