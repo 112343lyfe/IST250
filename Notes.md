@@ -44,8 +44,9 @@
       - [forEach()](#foreach)
     - [Searching an Array](#searching-an-array)
     - [Sortying an array](#sortying-an-array)
+  - [JavaScript with HTML](#javascript-with-html)
 - [Vocabulary](#vocabulary)
-- [Question / issues](#question--issues)
+- [Questions](#questions)
 
 ## Lesson 1
 
@@ -710,7 +711,18 @@ sort(function(a, b){
   - Returns a value > 0 if a should appear after b.
   - Returns 0 if the order of a and b does not matter.
 
+### JavaScript with HTML
 
+```js
+// note from lesson 5 video
+var value = document.quesrySelector("#idofelement").value;
+document.querySelector("#idOfReply").innerHTML = "sample" // innerHTML places value inside the element with the #
+
+// compared to media video
+let rent = document.getElementById("rent").value;
+output.innerHTML = "The off campus housing is the cheapest option.";
+
+```
 
 ## Vocabulary
 
@@ -718,6 +730,8 @@ sort(function(a, b){
 | -------- | ------------------------------------- |
 | Variable | A variable is a container for a value |
 
-## Question / issues
 
-- L5 lab 4, document. , when was that lesson. It seems I am missing something. I don't recall any interaction with Java and Html
+## Questions
+
+1. Lesson video said to put .js link in the bottom of body. Prof shows to add it to head.
+2. A self-closing tag is an open tag that also closes by putting a forward slash at the end of the tag. Ex: \<br />. Standard HTML does not require or promote using self-closing tags for void elements. Ex: Use \<br> not \<br />
