@@ -1,6 +1,6 @@
 # IST250 Notes <!-- omit in toc -->
 
-- [Lesson 1](#lesson-1)
+- [Lesson 1: Introduction](#lesson-1-introduction)
 - [Lesson 2](#lesson-2)
 - [Lesson 3: HTML?](#lesson-3-html)
   - [Forms](#forms)
@@ -47,7 +47,14 @@
 - [Vocabulary](#vocabulary)
 - [Questions](#questions)
 
-## Lesson 1
+## Lesson 1: Introduction
+
+A modern webpage is composed of HTML, CSS, and JavaScript.
+
+- **HTML** defines the structure and content of a webpage.
+- **CSS** specifies the layout and visible appearance.
+- **JavaScrip**t describes the dynamic behaviors and actions of a webpage.
+
 
 ## Lesson 2
 
