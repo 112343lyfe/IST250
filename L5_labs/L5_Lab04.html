@@ -13,10 +13,12 @@
     <p>
       <input type="button" value="Rent Comparison" onclick="rentComparison()">
     </p>
+    <hr>
     <h3>Part 2:</h3>
     <p>
       <input type="button" value="Rent Comparison 2" onclick="rentComparison2(10000)">
     </p>
+    <hr>
     <h3>Part 3:</h3>
     <p>
       <label for="rent">What is the monthly rent?</label>
@@ -25,11 +27,14 @@
     </p>
     <p id="output1">&nbsp;</p>
     <p id="output">&nbsp;<br>&nbsp;</p>
+    <hr>
     <h3>Part 4:</h3>
     <p>
-      Keep entering <input type="button" value="numbers" onclick="sumOfNumbers()">, then enter <b>0</b> for the total. <br>
+      Keep entering <input type="button" value="numbers" onclick="sumOfNumbers()">, then enter <b>0</b> for the total.
+      <br>
       Check console for total.
     </p>
+    <hr>
     <h3>Part 5:</h3>
     <p>
       Keep entering <input type="button" value="numbers" onclick="sumOfNumbers2(0)">, then enter <b>0</b> for the total.
@@ -37,10 +42,14 @@
     <p id="numOutput">
       &nbsp;
     </p>
+    <hr>
     <h3>Extra Credit:</h3>
     <p>
-
+      <input type="button" value="Sum & Product" onclick="sumNprod()">
     </p>
+    <p id="sumOutput">&nbsp;</p>
+    <p id="prodOutput">&nbsp;</p>
+
     <script>
       // 1. Create a Javascript function called "rentComparison" to compare the university yearly rent ($7500) with an outside monthly rent entered by the user and decide whether is cheaper to live ouside or not. Call the function from an HTML button.
 
@@ -131,8 +140,8 @@
           console.log("The total sum so far is " + total);
           entered = prompt("Enter another number or 0 to exit");
         }
-      console.log("The final total is " + total);
-    }
+        console.log("The final total is " + total);
+      }
 
 
       // 5. Create a Javascript function called "sumOfNumbers2" to add up numbers entered by the user until the user enters a number given as a parameter. Call the function from an HTML button and write the sum in an HTML paragraph.
@@ -146,10 +155,10 @@
           // console.log("The total sum so far is " + total);
           entered = prompt("Enter another number or 0 to exit");
         }
-      // console.log("The final total is " + total);
-      numOutput.innerHTML= "Sum of entered numbers is " + total + ".";
-    }
-  
+        // console.log("The final total is " + total);
+        numOutput.innerHTML = "Sum of entered numbers is " + total + ".";
+      }
+
 
       // For extra credit (2 bonus) :
 
@@ -159,7 +168,24 @@
         b. the product of all odd numbers between 1 and 100
       Call the function from a button and output the sum and the product in separate paragraphs
       */
-     
+
+      function sumNprod() {
+        let sum = 0;
+        let prod = 1;
+        
+        for (let x = 1; x <= 100; x++) {
+          if (x % 2 == 0) {
+            sum += x;
+          } else {
+            prod *= x;
+          }
+        }
+        // console.log("The sum of all the even numbers between 1 and 100 is " + sum + ".");
+        sumOutput.innerHTML = "The sum of all the even numbers between 1 and 100 is " + sum + ".";
+        // console.log("The product of all the odd numbers between 1 and 100 is " + prod + ".");
+        prodOutput.innerHTML ="The product of all the odd numbers between 1 and 100 is " + prod + ".";
+    }
+
     </script>
   </body>
 
