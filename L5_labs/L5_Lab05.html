@@ -9,8 +9,9 @@
 
     <body>
         <h1>Lesson 5 Lab 5</h1>
-        <p>This page is for Javascript Lesson 5 Labs.</p>
-        <!--Problem 1-->
+        <h2>This page is for Javascript Lesson 5 Labs.</h2>
+        <hr>
+        <h3>Problem 1</h3>
         <p id="label">&nbsp;</p>
         <select name="options" id="options">
             <option value="1">Option 1</option>
@@ -20,16 +21,16 @@
         <br>
         <br>
         <input type="button" value="Reset screen" onclick="resetScreen();">
-        <!--Problem 2-->
+        <hr>
+        <h3>Problem 2</h3>
         <p>Gender reveal</p>
         <div id="genderBox" style="border: solid 4px black;">
             <p id="genderLabel">&nbsp;</p>
         </div>
         <br>
         <input type="button" value="Gender Reveal" onclick="revealGender();">
-        <br>
-        <!--Problem 3-->
-        <br>
+        <hr>
+        <h3>Problem 3</h3>
         <p>Enter the color you want to display</p>
         <input type="text" name="color" id="color">
         <br><br>
@@ -38,10 +39,25 @@
         </div>
         <br>
         <input type="button" value="Display" onclick="showColor();">
+        <hr>
+        <h3>Problem 4 (extra credit)</h3>
+        <label for="continent">Choose a Continent</label>
         <br>
-        <!--Problem 4-->
+        <select name="continent" id="continent">
+            <option value="continent1">Africa</option>
+            <option value="continent2">Asia</option>
+            <option value="continent3">Europe</option>
+        </select>
+        <input type="button" value="Submit" onclick="renderCountries();">
+        <p></p>
+        <label for="country">Select a County</label>
         <br>
-
+        <select name="country" id="country">
+            <option value="country1">&emsp;&emsp;&emsp;</option>
+            <option value="country2"></option>
+            <option value="country3"></option>
+        </select>
+        
     </body>
 
 </html>

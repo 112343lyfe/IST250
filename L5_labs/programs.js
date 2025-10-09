@@ -9,7 +9,7 @@ function resetScreen() {
 // 2. Create a div container (black border) with a paragraph inside in HTML. Create a Javascript function called "revealGender" to display the label "It's a boy" or "It's a girl" randomly. Use different CSS styles for each case. Call the function from an HTML button.
 
 function revealGender() {
-   let random = Math.round(Math.random()); // returns 0 or 1
+    let random = Math.round(Math.random()); // returns 0 or 1
     if (random == 0) {
         genderLabel.innerHTML = "It's a BOY!!";
         genderLabel.style.fontFamily = "Arial";
@@ -32,7 +32,7 @@ function revealGender() {
 
 HINT: Use property value to read the current value of the textbox */
 
-function showColor(){
+function showColor() {
     //let label = document.getElementById("colorLabel");
     //let color = document.getElementById("color");
     //let box = document.getElementById("colorBox");
@@ -43,3 +43,18 @@ function showColor(){
 /* For extra credit (2 bonus) :
 
 4. Create a selection list called "continent" with three options (Africa, Asia, Europe) in HTML. Create an empty paragraph and a selection list called "country" with three options in HTML. Create a Javascript function called "renderCountries" to change the options of the list based on the value of "Continent" (France, Italy, and Spain for Europe; Thailand, Cambodia, and Vietnam for Asia; and Congo, Zymbawe, and South Africa for Africa). Call the function from an HTML button. */
+
+function renderCountries() {
+    let selection = document.getElementById("continent").value;
+    switch (selection) {
+        case "continent1":
+            country.innerHTML = "<option value='country1'>Congo</option><option value='country2'>Zymbawe</option><option value='country3'>South Africa</option>";
+            break;
+        case "continent2":
+            country.innerHTML = "<option value='country1'>Thailand</option><option value='country2'>Cambodia</option><option value='country3'>Vietnam</option>";
+            break;
+        case "continent3":
+            country.innerHTML = "<option value='country1'>France</option><option value='country2'>Italy</option><option value='country3'>Spain</option>";
+            break;
+    }
+}
