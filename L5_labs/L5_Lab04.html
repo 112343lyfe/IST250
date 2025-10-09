@@ -9,20 +9,38 @@
   <body>
     <h1>Lesson 5 Lab 4</h1>
     <p>This page is for Javascript Lesson 5 Labs.</p>
+    <h3>Part 1:</h3>
     <p>
       <input type="button" value="Rent Comparison" onclick="rentComparison()">
     </p>
+    <h3>Part 2:</h3>
     <p>
       <input type="button" value="Rent Comparison 2" onclick="rentComparison2(10000)">
     </p>
+    <h3>Part 3:</h3>
     <p>
       <label for="rent">What is the monthly rent?</label>
       <input type="text" id="rent" name="rent">
       <input type="button" value="Enter" onclick="rentComparison3(7500)">
     </p>
-    <p id="output1"></p>
-    <p id="output"></p>
+    <p id="output1">&nbsp;</p>
+    <p id="output">&nbsp;<br>&nbsp;</p>
+    <h3>Part 4:</h3>
+    <p>
+      Keep entering <input type="button" value="numbers" onclick="sumOfNumbers()">, then enter <b>0</b> for the total. <br>
+      Check console for total.
+    </p>
+    <h3>Part 5:</h3>
+    <p>
+      Keep entering <input type="button" value="numbers" onclick="sumOfNumbers2(0)">, then enter <b>0</b> for the total.
+    </p>
+    <p id="numOutput">
+      &nbsp;
+    </p>
+    <h3>Extra Credit:</h3>
+    <p>
 
+    </p>
     <script>
       // 1. Create a Javascript function called "rentComparison" to compare the university yearly rent ($7500) with an outside monthly rent entered by the user and decide whether is cheaper to live ouside or not. Call the function from an HTML button.
 
@@ -104,17 +122,44 @@
 
       // 4. Create a Javascript function called "sumOfNumbers" to add up numbers entered by the user until the user enters 0. Call the function from an HTML button.
 
+      function sumOfNumbers() {
+        let entered = prompt("Enter a number");
+        let total = 0;
+
+        while (entered != 0) {
+          total += parseFloat(entered);
+          console.log("The total sum so far is " + total);
+          entered = prompt("Enter another number or 0 to exit");
+        }
+      console.log("The final total is " + total);
+    }
+
+
       // 5. Create a Javascript function called "sumOfNumbers2" to add up numbers entered by the user until the user enters a number given as a parameter. Call the function from an HTML button and write the sum in an HTML paragraph.
+
+      function sumOfNumbers2(endNsum) {
+        let entered = prompt("Enter a number");
+        let total = 0;
+
+        while (entered != endNsum) {
+          total += parseFloat(entered);
+          // console.log("The total sum so far is " + total);
+          entered = prompt("Enter another number or 0 to exit");
+        }
+      // console.log("The final total is " + total);
+      numOutput.innerHTML= "Sum of entered numbers is " + total + ".";
+    }
+  
 
       // For extra credit (2 bonus) :
 
       /*
-            Write a Javascript function (use For loop) that computes
-                a. the sum of all even numbers between 1 and 100
-                b. the product of all odd numbers between 1 and 100
-            Call the function from a button and output the sum and the product 
-            in separate paragraphs
-            */
+      Write a Javascript function (use For loop) that computes
+        a. the sum of all even numbers between 1 and 100
+        b. the product of all odd numbers between 1 and 100
+      Call the function from a button and output the sum and the product in separate paragraphs
+      */
+     
     </script>
   </body>
 
