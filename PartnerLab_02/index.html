@@ -36,10 +36,12 @@
             <form class="todoEnter">
                 <!-- <label for="addTask">Add Task</label> -->
                 <input type="text" name="addTask" id="addTask">
-                <input type="button" value="Add Task" onclick="todoList()">
+                <input type="button" value="Add Task" onclick="todoAdd()">
             </form>
 
-            <div id="todoList">
+            <div id="listContainer">
+                <ol id="todoList">
+                </ol>
 
             </div>
         </div>
