@@ -13,7 +13,7 @@
             <h1 id="sayHello">Hello User!</h1>
             <p id="briefMessage">This is an interactive website for Partner Lab 2.</p>
         </div>
-        <form id="uChanges">
+        <form id="uChanges" onsubmit="return false;">
             <label for="uName">Name:</label><br>
             <input type="text" name="name" id="uName"><br><br>
             <label for="uMessage">Message:</label><br>
@@ -33,8 +33,8 @@
         <h2>Todo List</h2>
         <div id="todoContainer">
 
-            <form class="todoEnter">
-                <!-- <label for="addTask">Add Task</label> -->
+            <form class="todoEnter" onsubmit="return false;"> <!-- fixed return clearing array -->
+                <label for="addTask"></label>
                 <input type="text" name="addTask" id="addTask">
                 <input type="button" value="Add Task" onclick="todoAdd()">
             </form>

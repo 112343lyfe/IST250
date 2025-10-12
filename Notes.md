@@ -668,9 +668,9 @@ array.forEach(function(currentValue, index, arr), thisValue)
 let groceries = ["bread", "milk", "peanut butter"];
 
 // Display all elements in groceries array
-groceries.forEach(function(item, index) {
+groceries.forEach(function(item, index)) {
    console.log(index + " - " + item);
-});
+};
 ```
 
 #### Searching an Array

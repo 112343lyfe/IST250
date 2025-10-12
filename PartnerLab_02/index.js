@@ -14,31 +14,13 @@ function makeChanges() {
     // console.log(message);
 }
 
-/* 
-- Add "To Do List" functionality that allows the user to add "To Do" items using an additional text box and button.  Each "To Do" item should be stored as a list item inside of an ordered list. 
-*/
-
-// let itemList = [];
-// need to prevent default action on Enter so it doesn't clear array.
+let itemList = [];
 function todoAdd() {
     let item = document.getElementById("addTask").value;
     addTask.value = "";
-    // itemList.push("<li>" + item + "</li>"); // comma problem
+    itemList.push("<li>" + item + "<input type='checkbox'/>" + "</li>");
+    todoList.innerHTML = itemList.join(""); // join fixed the comma issue
 
-
-   
-
-    todoList.innerHTML = itemList;
-
-    console.log(item);
-    console.log(itemList);
+    // console.log(item);
+    // console.table(itemList);
 }
-
-
-
-// function addListItem() {
-//     const ol = document.querySelector('ol');
-//     const li = document.createElement('li');
-//     li.textContent = 'New Item';
-//     ol.appendChild(li);
-// }
