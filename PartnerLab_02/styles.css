@@ -1,0 +1,77 @@
+* {
+    outline: 1px solid red;
+    outline-offset: -1px;
+}
+
+:root {
+    background-color: black;
+
+}
+
+h1,
+h2 {
+    /* text-align: center; */
+    margin-top: 0;
+}
+
+body {
+    margin: 20px;
+    padding: 2%;
+    border-radius: 15px;
+    background-color: beige;
+    min-width: 260px;
+    /* border: 2px solid black; */
+}
+
+form {
+    text-align: center;
+}
+
+/* div {
+    position: relative;
+    align-items: center;
+    text-align: center;
+    margin: 50 auto;
+} */
+
+.container {
+    /* background-color: beige; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 4%;
+    margin: 2%;
+    border-radius: 15px;
+    border: 4px solid black;
+}
+
+.innerContainer {
+    background-color: beige;
+    padding: 12px;
+    border-radius: 16px;
+    border: 3px solid ;
+    /* outline: 3px solid ; */
+}
+
+#outputContainer {
+    text-align: center;
+}
+
+#todoContainer {
+    background-color: #F9FBFF;
+    padding: 12px 6px;
+}
+
+#listContainer {
+    margin: 6px;
+    background-color: #F9FBFF;
+    background-image: linear-gradient(red 1px, transparent 1px);
+        /* linear-gradient(90deg, black 1px, transparent 1px); */
+    background-size: auto 1.3em;
+    /* outline: solid black 1px; */
+    /* border-style: dashed */
+
+}
+
+/* input, select, textarea { background-color: bisque; } */

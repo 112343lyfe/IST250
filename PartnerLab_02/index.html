@@ -3,49 +3,52 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
     <title>Partner Lab 2</title>
     <link href="styles.css" rel="stylesheet">
 </head>
 
 <body>
-    <div class="container">
+    <div>
         <div id="outputContainer">
             <h1 id="sayHello">Hello User!</h1>
             <p id="briefMessage">This is an interactive website for Partner Lab 2.</p>
         </div>
-        <form id="uChanges" onsubmit="return false;">
-            <label for="uName">Name:</label><br>
-            <input type="text" name="name" id="uName"><br><br>
-            <label for="uMessage">Message:</label><br>
-            <!-- <input type="text" name="uMessage" id="uMessage"> -->
-            <textarea name="uMessage" id="uMessage" rows="2" cols="21"></textarea><br><br>
-            <label for="uBgColor">Background:</label>
-            <select id="uBgColor">
-                <option value="0" selected disabled>Select a Color</option>
-                <option value="#ff6666">Red</option>
-                <option value="#90ee90">Green</option>
-                <option value="#99ccff">Blue</option>
-            </select><br><br>
-            <input type="button" value="Submit" onclick="makeChanges()">
-        </form>
-    </div>
-    <div class="container"> 
-        <h2>Todo List</h2>
-        <div id="todoContainer">
-
-            <form class="todoEnter" onsubmit="return false;"> <!-- fixed return clearing array -->
-                <label for="addTask"></label>
-                <input type="text" name="addTask" id="addTask">
-                <input type="button" value="Add Task" onclick="todoAdd()">
+        <div class="container">
+            <h2>Customize</h2>
+            <form class="innerContainer" onsubmit="return false;">
+                <label for="uName">Name:</label><br>
+                <input type="text" name="name" id="uName"><br><br>
+                <label for="uMessage">Message:</label><br>
+                <!-- <input type="text" name="uMessage" id="uMessage"> -->
+                <textarea name="uMessage" id="uMessage" rows="2" cols="21"></textarea><br><br>
+                <label for="uBgColor">Background:</label>
+                <select id="uBgColor">
+                    <option value="0" selected disabled>Select a Color</option>
+                    <option value="#ff6666">Red</option>
+                    <option value="#90ee90">Green</option>
+                    <option value="#99ccff">Blue</option>
+                </select><br><br>
+                <input type="button" value="Submit" onclick="makeChanges()">
             </form>
-
-            <div id="listContainer">
-                <ol id="todoList">
-                </ol>
-
-            </div>
         </div>
-        <script src="index.js"></script>
+
+        <div class="container">
+            <h2>Todo List</h2>
+            <div id="todoContainer">
+                <form onsubmit="return false;"> <!-- fixed return clearing array -->
+                    <label for="addTask"></label>
+                    <input type="text" name="addTask" id="addTask">
+                    <input type="button" value="Add Task" onclick="todoAdd()">
+                </form>
+
+                <div id="listContainer">
+                    <ol id="todoList">
+                    </ol>
+
+                </div>
+            </div>
+            <script src="index.js"></script>
 </body>
 
 </html>
