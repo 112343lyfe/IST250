@@ -2,8 +2,10 @@
 ____TODO____ 
 - [x] colors base on custom var
 - [x] background change each div
-- [ ] hover over select drop down color
+- [/] hover over select drop down color // not possible without creating custom dropdown with <div>s
+- [ ] center input text and buttons but not labels?
 - [x] finish todo list (change color and add vert line)
+- [x] favicon
 - [x] custom fonts
 - [x] clean up css
 */
@@ -11,6 +13,8 @@ ____TODO____
 :root {
     --bgColor1: #f0e7db;
     --bgColor2: #f7f3ed;
+    --defaultH1: black;
+    background-color: black;
 
     --option1: #FE2020;
     --option1b: #FF7373;
@@ -23,9 +27,6 @@ ____TODO____
     --option3: #99ccff;
     --option3b: #bcd7f3;
     --option3T: #CC0000;
-
-    --defaultH1: black;
-    background-color: black;
 }
 
 body {
@@ -56,11 +57,6 @@ p {
     margin-bottom: 40px;
 }
 
-textarea {
-    width: 17em;
-    height: 4em;
-}
-
 ol {
     outline: 1px dashed black;
     outline-offset: 6px;
@@ -76,7 +72,17 @@ li {
     border-left: 1px solid red;
 }
 
-/* custom */
+option:nth-child(2) {
+    background-color: var(--option1);
+}
+
+option:nth-child(3) {
+    background-color: var(--option2);
+}
+
+option:nth-child(4) {
+    background-color: var(--option3);
+}
 
 .container {
     max-width: 500px;
@@ -98,21 +104,6 @@ li {
     &:hover {
         outline: 4px solid white;
     }
-
-align-items: center;
-align-content: center;
-min-width: 400px;
-/* margin-left: 50%; */
-}
-/* input   {
-    margin-left: 50%;
-    align-items: center;
-    align-self: center;
-    align-content: center;
-    text-align: center;
-} */
-form {
-   
 }
 
 #outputContainer {
@@ -126,5 +117,10 @@ form {
 }
 
 #uName {
-    width: 17em;
+    width: 228px;
+}
+
+#uMessage {
+    width: 228px;
+    height: 4em;
 }

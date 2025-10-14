@@ -1,57 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width">
-    <title>Partner Lab 2</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Indie+Flower&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
-    <link href="styles.css" rel="stylesheet">
-</head>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Partner Lab 2</title>
+        <link rel="icon" type="image/x-icon" href="watermelon.png"> <!-- By RDSRichy -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bangers&family=Indie+Flower&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+            rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+    </head>
 
-<body>
-    <div>
-        <div id="outputContainer">
-            <h1 id="sayHello">Hello User!</h1>
-            <p id="briefMessage">This is an interactive website for Partner Lab 2.</p>
-        </div>
-        <div class="container">
-            <h2>Customize</h2>
-            <form class="innerContainer" onsubmit="return false;">
-                <label for="uName">Name:</label><br>
-                <input type="text" name="name" id="uName"><br><br>
-                <label for="uMessage">Message:</label><br>
-                <!-- <input type="text" name="uMessage" id="uMessage"> -->
-                <textarea name="uMessage" id="uMessage"></textarea><br><br>
-                <label for="uBgColor">Background:</label>
-                <select id="uBgColor">
-                    <option value="0" selected disabled>Select a Color</option>
-                    <option value="1" style="background-color: var(--option1);">Red</option>
-                    <option value="2" style="background-color: var(--option2);">Green</option>
-                    <option value="3" style="background-color: var(--option3);">Blue</option>
-                </select><br><br>
-                <input type="button" value="Submit" onclick="makeChanges()">
-            </form>
-
-            <h2>Todo List</h2>
-            <div class="innerContainer">
-                <form onsubmit="return false;"> <!-- fixed return clearing array -->
-
-                    <input type="text" name="addTask" id="addTask">
-                    <input type="button" value="Add Task" onclick="todoAdd()">
+    <body>
+        <div>
+            <div id="outputContainer">
+                <h1 id="sayHello">Hello User!</h1>
+                <p id="briefMessage">This is an interactive website for Partner Lab 2.</p>
+            </div>
+            <div class="container">
+                <h2>Customize</h2>
+                <form class="innerContainer" onsubmit="return false;">
+                    <label for="uName">Name:</label><br>
+                    <input type="text" name="name" id="uName"><br><br>
+                    <label for="uMessage">Message:</label><br>
+                    <textarea name="uMessage" id="uMessage"></textarea><br><br>
+                    <label for="uBgColor">Background:</label>
+                    <select id="uBgColor">
+                        <option value="0" selected disabled>Select a Color</option>
+                        <option value="1">Red</option>
+                        <option value="2">Green</option>
+                        <option value="3">Blue</option>
+                    </select><br><br>
+                    <input type="button" value="Submit" onclick="makeChanges()">
                 </form>
 
-                <div id="listContainer">
-                    <ol id="todoList">
-                        <li></li>
-                <li>&nbsp;&nbsp;Add your tasks</li>
-                <li></li>
-                    </ol>
+                <h2>Todo List</h2>
+                <div class="innerContainer">
+                    <form onsubmit="return false;"> <!-- fixed return clearing array -->
+
+                        <input type="text" name="addTask" id="addTask">
+                        <input type="button" value="Add Task" onclick="todoAdd()">
+                    </form>
+
+                    <div id="listContainer">
+                        <ol id="todoList">
+                            <li></li>
+                            <li>&nbsp;&nbsp;Add your tasks</li>
+                            <li></li>
+                        </ol>
+                    </div>
                 </div>
-            </div>
-            <script src="index.js"></script>
-</body>
+                <script src="script.js"></script>
+    </body>
 
 </html>

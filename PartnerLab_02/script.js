@@ -32,6 +32,7 @@ function makeChanges() {
         top: 0,
         behavior: "smooth",
     });
+
     // console.log(colorNumber);
 }
 
@@ -39,8 +40,22 @@ let itemList = [];
 function todoAdd() {
     let item = document.getElementById("addTask").value;
     addTask.value = "";
-    itemList.push("<li>" + "&nbsp;&nbsp;" + item + "&nbsp;&nbsp;" + "<input type='checkbox'/>" + "</li>");
-    todoList.innerHTML = itemList.join(""); // join fixed the comma issue
+    switch (itemList.length) { // switch to keep the 3 li presentation on page load.
+        case 0:
+            console.log("0")
+            itemList = ["<li>" + "&nbsp;&nbsp;" + item + "&nbsp;&nbsp;" + "<input type='checkbox'/>" + "</li>", "<li></li>", "<li></li>"];
+            break;
+        case 3:
+            itemList.splice(1, 2, "<li>" + "&nbsp;&nbsp;" + item + "&nbsp;&nbsp;" + "<input type='checkbox'/>" + "</li>", "<li></li>", '');
+            break;
+        case 4:
+            itemList.splice(2, 1, "<li>" + "&nbsp;&nbsp;" + item + "&nbsp;&nbsp;" + "<input type='checkbox'/>" + "</li>", '');
+            break;
+        default:
+            itemList.splice(-2, 0, "<li>" + "&nbsp;&nbsp;" + item + "&nbsp;&nbsp;" + "<input type='checkbox'/>" + "</li>");
+    }
+    todoList.innerHTML = itemList.join(""); // join to remove commas
+    console.log(itemList.length);
 
     // console.log(item);
     // console.table(itemList);
