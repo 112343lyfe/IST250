@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width">
     <title>Partner Lab 2</title>
     <link rel="icon" type="image/x-icon" href="watermelon.png"> <!-- By RDSRichy -->
@@ -40,8 +40,8 @@
             <h2>Todo List</h2>
             <div class="innerContainer">
                 <form onsubmit="return false;"> <!-- fixed return clearing array -->
-
-                    <input type="text" name="addTask" id="addTask">
+                    <!-- <label for="addTask">Add Task</label><br> -->
+                    <input type="text" name="addTask" id="addTask" aria-label="Add Task">
                     <input type="button" value="Add Task" onclick="todoAdd()">
                 </form>
 
