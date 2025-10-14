@@ -41,21 +41,21 @@ function todoAdd() {
     let item = document.getElementById("addTask").value;
     addTask.value = "";
     switch (itemList.length) { // switch to keep the 3 li presentation on page load.
-        case 0:
+        case 0: // adds 3
             console.log("0")
             itemList = ["<li>" + "&nbsp;&nbsp;" + item + "&nbsp;&nbsp;" + "<input type='checkbox'/>" + "</li>", "<li></li>", "<li></li>"];
             break;
-        case 3:
+        case 3: // -1 blank li + item + empty string = 4
             itemList.splice(1, 2, "<li>" + "&nbsp;&nbsp;" + item + "&nbsp;&nbsp;" + "<input type='checkbox'/>" + "</li>", "<li></li>", '');
             break;
-        case 4:
+        case 4: // -1 blank li + item + empty string = 5
             itemList.splice(2, 1, "<li>" + "&nbsp;&nbsp;" + item + "&nbsp;&nbsp;" + "<input type='checkbox'/>" + "</li>", '');
             break;
-        default:
+        default: // array will always have 2 empty strings at end
             itemList.splice(-2, 0, "<li>" + "&nbsp;&nbsp;" + item + "&nbsp;&nbsp;" + "<input type='checkbox'/>" + "</li>");
     }
     todoList.innerHTML = itemList.join(""); // join to remove commas
-    console.log(itemList.length);
+    // console.log(itemList.length);
 
     // console.log(item);
     // console.table(itemList);
