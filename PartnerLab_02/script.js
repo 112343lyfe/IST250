@@ -32,7 +32,6 @@ function makeChanges() {
         top: 0,
         behavior: "smooth",
     });
-
     // console.log(colorNumber);
 }
 
@@ -56,7 +55,6 @@ function todoAdd() {
     }
     todoList.innerHTML = itemList.join(""); // join to remove commas
     // console.log(itemList.length);
-
     // console.log(item);
     // console.table(itemList);
 }
