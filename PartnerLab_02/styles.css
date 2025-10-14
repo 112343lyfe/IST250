@@ -98,6 +98,16 @@ li {
     &:hover {
         outline: 4px solid white;
     }
+
+align-items: center;
+align-content: center;
+min-width: 400px;
+}
+input   {
+    align-items: center;
+    align-self: center;
+    align-content: center;
+    text-align: center;
 }
 
 #outputContainer {
