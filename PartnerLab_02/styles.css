@@ -102,12 +102,17 @@ li {
 align-items: center;
 align-content: center;
 min-width: 400px;
+/* margin-left: 50%; */
 }
-input   {
+/* input   {
+    margin-left: 50%;
     align-items: center;
     align-self: center;
     align-content: center;
     text-align: center;
+} */
+form {
+   
 }
 
 #outputContainer {
