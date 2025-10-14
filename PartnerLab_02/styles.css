@@ -1,73 +1,91 @@
 /*
 ____TODO____ 
-- [ ] colors base on custom var
-- [ ] background change each div
-- [ ] clean up select drop down. Hover is a mess
-- [ ] finish todo list (change color and add vert line)
-- [ ] custom fonts
-- [ ] clean up css
-
+- [x] colors base on custom var
+- [x] background change each div
+- [ ] hover over select drop down color
+- [x] finish todo list (change color and add vert line)
+- [x] custom fonts
+- [x] clean up css
 */
-
-
-/* * {
-    outline: 1px solid red;
-    outline-offset: -1px;
-} */
 
 :root {
     --bgColor1: #f0e7db;
     --bgColor2: #f7f3ed;
 
-    --option1: #ff6666;
-    --option1b: #f99e9e;
+    --option1: #FE2020;
+    --option1b: #FF7373;
+    --option1T: #003399;
 
     --option2: #90ee90;
     --option2b: #d3e5d3;
+    --option2T: #6600cc;
 
     --option3: #99ccff;
     --option3b: #bcd7f3;
+    --option3T: #CC0000;
 
+    --defaultH1: black;
     background-color: black;
 }
 
-h1,
-h2 {
-    /* text-align: center; */
-    /* margin-top: 0; */
-}
-
 body {
+
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
     margin: 20px;
     padding: 2% 4%;
     border-radius: 15px;
     background-color: var(--bgColor1);
-    min-width: 260px;
-    /* border: 2px solid black; */
+    min-width: fit-content;
 }
 
-/* form {
-    text-align: center;
-} */
+h1 {
+    font-family: "Bangers", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 100px;
+    color: var(--defaultH1);
+    margin: 5px;
+}
 
-/* div {
-    position: relative;
-    align-items: center;
-    text-align: center;
-    margin: 50 auto;
-} */
+p {
+    font-size: large;
+    margin-top: 5px;
+    margin-bottom: 40px;
+}
+
+textarea {
+    width: 17em;
+    height: 4em;
+}
+
+ol {
+    outline: 1px dashed black;
+    outline-offset: 6px;
+    border-radius: 2px;
+}
+
+li {
+    font-family: "Indie Flower", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: larger;
+    border-bottom: 1px solid blue;
+    border-left: 1px solid red;
+}
+
+/* custom */
 
 .container {
     max-width: 500px;
     background-color: var(--bgColor2);
     display: flex;
     flex-direction: column;
-    /* justify-content: space-evenly; */
     align-items: center;
     padding: 4%;
     margin: auto;
     border-radius: 16px;
-    /* border: 1px dashed black; */
 }
 
 .innerContainer {
@@ -75,6 +93,7 @@ body {
     padding: 12px;
     border-radius: 10px;
     background-color: var(--bgColor1);
+
     &:hover {
         outline: 4px solid white;
     }
@@ -84,52 +103,12 @@ body {
     text-align: center;
 }
 
-/* #todoContainer {
-    background-color: var(--bgColor1);
-    padding: 12px 6px;
-} */
-
 #listContainer {
     margin: 6px;
     background-color: #F9FBFF;
     border-radius: 6px;
 }
 
-ol {
-    outline: 1px dashed black;
-    outline-offset: 6px;
-    border-radius: 2px;
-}
-li {
-    border-bottom: 1px solid blue;
-    border-left: 1px solid red;
-}
-
 #uName {
     width: 17em;
 }
-textarea {
-    width: 17em;
-    height: 4em;
-}
-
-/* input, select, textarea { background-color: pink; } */
-/* select { background-color: pink; } */
-
-
-/* select option:nth-of-type(2) {
-    background-color: red;
-}
-select option:nth-of-type(3) {
-    background-color: green;
-}
-select option:nth-of-type(4) {
-    background-color: blue;
-} */
-
-/* select option {
-    background-color: #b8e1ba;
-    color: black; 
-} */
-
-/* option:checked { background-color: purple;}  */

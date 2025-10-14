@@ -14,18 +14,24 @@ function makeChanges() {
             case "1":
                 r.style.setProperty('--bgColor1', 'var(--option1)');
                 r.style.setProperty('--bgColor2', 'var(--option1b)');
+                r.style.setProperty('--defaultH1', 'var(--option1T)');
                 break;
             case "2":
                 r.style.setProperty('--bgColor1', 'var(--option2)');
                 r.style.setProperty('--bgColor2', 'var(--option2b)');
+                r.style.setProperty('--defaultH1', 'var(--option2T)');
                 break;
             case "3":
                 r.style.setProperty('--bgColor1', 'var(--option3)');
                 r.style.setProperty('--bgColor2', 'var(--option3b)');
+                r.style.setProperty('--defaultH1', 'var(--option3T)');
                 break;
         }
     }
-
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+    });
     // console.log(colorNumber);
 }
 
