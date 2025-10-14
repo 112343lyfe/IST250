@@ -14,7 +14,7 @@ ____TODO____
 
     --option1: #FE2020;
     --option1b: #FF7373;
-    --option1T: #003399;
+    --option1T: #d0e0ff;
 
     --option2: #90ee90;
     --option2b: #d3e5d3;
@@ -51,6 +51,7 @@ h1 {
 
 p {
     font-size: large;
+    font-weight: 500;
     margin-top: 5px;
     margin-bottom: 40px;
 }
