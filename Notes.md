@@ -723,6 +723,13 @@ output.innerHTML = "The off campus housing is the cheapest option.";
 
 ```
 
+
+
+
+
+
+---
+
 ## Vocabulary
 
 | Term     | Definition                            |
