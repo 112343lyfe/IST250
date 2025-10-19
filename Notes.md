@@ -43,7 +43,10 @@
       - [forEach()](#foreach)
     - [Searching an Array](#searching-an-array)
     - [Sortying an array](#sortying-an-array)
-  - [JavaScript with HTML](#javascript-with-html)
+- [Lesson 6: Arranging Content and Data](#lesson-6-arranging-content-and-data)
+  - [Flexbox](#flexbox)
+    - [flex container properties](#flex-container-properties)
+    - [flex-item properties](#flex-item-properties)
 - [Vocabulary](#vocabulary)
 - [Questions](#questions)
 
@@ -54,7 +57,6 @@ A modern webpage is composed of HTML, CSS, and JavaScript.
 - **HTML** defines the structure and content of a webpage.
 - **CSS** specifies the layout and visible appearance.
 - **JavaScrip**t describes the dynamic behaviors and actions of a webpage.
-
 
 ## Lesson 2
 
@@ -89,7 +91,6 @@ A modern webpage is composed of HTML, CSS, and JavaScript.
 ---
 
 #### Form widgets
-
 
 |      Element | attribute      | values         | discription                                                                                                           |
 | -----------: | :------------- | :------------- | :-------------------------------------------------------------------------------------------------------------------- |
@@ -260,7 +261,6 @@ selector {
   - whole word [~=]
   - bigins with [^=]
 
-
 | Pseudo-element | Explanation                                        | CSS example                        |
 | -------------- | -------------------------------------------------- | ---------------------------------- |
 | ::after        | Add content after the matched element.             | li::after { content: "<" }         |
@@ -404,7 +404,6 @@ interpreter (JavaScript engines), JIT compliations.
 
 ### Common JavaScript data types
 
-
 | Data type | Description                                                    | Example                                                             |
 | --------- | -------------------------------------------------------------- | ------------------------------------------------------------------- |
 | string    | Group of characters delimited with 'single' or "double" quotes | let name = "Naya"; let quote = 'He asked, "Shall we play a game?"'; |
@@ -433,7 +432,6 @@ if (condition) {} else{}
 if (condition) {} else if (condition) {} else {}
 
 ### Operators
-
 
 |   Arithmetic   | Name / Description                    | Example                                |
 | :------------: | ------------------------------------- | -------------------------------------- |
@@ -616,7 +614,6 @@ let arrayName = ["element01", "element03", "element03"];
 
 #### Adding and removing elements
 
-
 | Method                                              | Description                                                                                   |
 | --------------------------------------------------- | --------------------------------------------------------------------------------------------- |
 | push(value)                                         | Adds a value to the end of the array                                                          |
@@ -710,8 +707,6 @@ sort(function(a, b){
   - Returns a value > 0 if a should appear after b.
   - Returns 0 if the order of a and b does not matter.
 
-### JavaScript with HTML
-
 ```js
 // note from lesson 5 video
 var value = document.quesrySelector("#idofelement").value;
@@ -720,22 +715,36 @@ document.querySelector("#idOfReply").innerHTML = "sample" // innerHTML places va
 // compared to media video
 let rent = document.getElementById("rent").value;
 output.innerHTML = "The off campus housing is the cheapest option.";
-
 ```
 
+## Lesson 6: Arranging Content and Data
+
+### Flexbox
+
+flex container > flex item
+
+#### flex container properties
+
+- flex-direction: row, row-reverse, column, colummn-reverse
+- gap:
+- justifity-content: flex-start, flex-end, center, space-between, space-around, space-evenly
+- flex-wrap: nowrap, wrap, wrap-reverse
+
+#### flex-item properties
+
+- flex-basis: auto, %, length
+- flex-grow: proportion space assigned to item (default 0)
+- flex-shrink: proportion for items min size (default 1), 0 item should not change when container shrinks
+- flex shorthand
+  - flex: flex-grow flex-shrink flex-basis; (eg flex: 0 1 auto;)
 
 
-
-
-
----
 
 ## Vocabulary
 
 | Term     | Definition                            |
 | -------- | ------------------------------------- |
 | Variable | A variable is a container for a value |
-
 
 ## Questions
 
