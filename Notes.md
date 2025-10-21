@@ -47,6 +47,7 @@
   - [Flexbox](#flexbox)
     - [flex container properties](#flex-container-properties)
     - [flex-item properties](#flex-item-properties)
+  - [Positioning elements](#positioning-elements)
 - [Vocabulary](#vocabulary)
 - [Questions](#questions)
 
@@ -738,7 +739,20 @@ flex container > flex item
 - flex shorthand
   - flex: flex-grow flex-shrink flex-basis; (eg flex: 0 1 auto;)
 
+### Positioning elements
 
+|        |             |
+|--------|-------------|
+| static | Static positioning is the default positioning.|
+| relative | Relative positioning positions the element relative to the element's default position |
+| fixed  | Fixed positioning positions the element relative to the viewport in a fixed location |
+| absolute | Absolute positioning positions the element relative to the nearest positioned ancestor |
+
+relative > top:, left:
+
+
+---
+---
 
 ## Vocabulary
 
