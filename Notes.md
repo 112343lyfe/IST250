@@ -764,3 +764,4 @@ relative > top:, left:
 
 1. Lesson video said to put .js link in the bottom of body. Prof shows to add it to head.
 2. A self-closing tag is an open tag that also closes by putting a forward slash at the end of the tag. Ex: \<br />. Standard HTML does not require or promote using self-closing tags for void elements. Ex: Use \<br> not \<br />
+3. Just testing 
