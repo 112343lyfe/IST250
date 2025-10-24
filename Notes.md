@@ -48,6 +48,7 @@
     - [flex container properties](#flex-container-properties)
     - [flex-item properties](#flex-item-properties)
   - [Positioning elements](#positioning-elements)
+  - [Special effects](#special-effects)
 
 ## Lesson 1: Introduction
 
@@ -744,60 +745,55 @@ flex container > flex item
 | static | Static positioning is the default positioning.|
 | relative | Relative positioning positions the element relative to the element's default position |
 | fixed  | Fixed positioning positions the element relative to the viewport in a fixed location |
-| absolute | Absolute positioning positions the element relative to the nearest positioned ancestor |
+| absolute | Absolute positioning positions the element relative to the nearest positioned ancestor — The position is based on the nearest positioned ancestor element that uses fixed, absolute, or relative positioning. If no positioned ancestor element exists, the element is positioned relative to the document body. — scrolls with the document unless an ancestor element is using fixed positioning.|
 
-relative > top:, left:
+- left:
+- top:
+- z-index: higher z-index values are placed on top of elements with lower z-index
 
-/////////////////////////////////////////////////////////////////////
-    The position is based on the nearest positioned ancestor element that uses fixed, absolute, or relative positioning. If no positioned ancestor element exists, the element is positioned relative to the document body.
-    An absolute-positioned element scrolls with the document unless an ancestor element is using fixed positioning.
+### Special effects
 
+**text-shadow**: offset-x offset-y blure-radius color;
 
-left:
-top:
-z-index: higher z-index values are placed on top of elements with lower z-index
+**box-shadow**: (inset) offset-x offset-y blure-radius spread-radius color;
 
-///////////////////////////////////
+**border-radius**: x x x x;
 
-Special effects
+- border-top-left-radius
+- border-top-right-radius
+- border-bottom-left-radius
+- border-bottom-right-radius
 
-text-shadow:
-offset-x offset-y blure-radius color;
+**border-image**: (border-width needs to be non-zero and a border-style)
 
-box-shadow:
-(inset, optional) offset-x offset-y blure-radius spread-radius color;
+- border-image-source - Image URL
+- border-image-slice - Image section size
+- border-image-repeat - "repeat" to repeat the image section, "round" to repeat the image section but resize the image if needed to fit, or "stretch" to stretch an image section
 
-border-radius: x x x x;
-or
-border-top-left-radius
-border-top-right-radius
-border-bottom-left-radius
-border-bottom-right-radius
+CSS3 support, vendor prefix for nonstandard css for specific browsers:
 
-border-image: 
-border-image-source - Image URL
-border-image-slice - Image section size
-border-image-repeat - "repeat" to repeat the image section, "round" to repeat the image section but resize the image if needed to fit, or "stretch" to stretch an image section
-
-border-width needs to be non-zero and a border-style
-
-   -webkit- for Chrome, Safari, and newer versions of Opera
-    -moz- for Firefox
-    -ms- for Internet Explorer
-    -o- for older versions of Opera
+- -webkit- for Chrome, Safari, and newer versions of Opera
+- -moz- for Firefox
+- -ms- for Internet Explorer
+- -o- for older versions of Opera
 
 The following CSS specifies a border-image property for WebKit and Opera browsers:
-
-#borderimg { 
-   -webkit-border-image: url(border.png) 30 round; /* Safari 3.1-5 */
-   -o-border-image: url(border.png) 30 round; /* Opera 11-12.1 */
+```css
+/* border-image property for WebKit and Opera browsers: */
+# borderimg {
+   -webkit-border-image: url(border.png) 30 round; /*Safari 3.1-5 */
+   -o-border-image: url(border.png) 30 round; /* Opera 11-12.1*/
    border-image: url(border.png) 30 round;
 }
+```
 
-linear-gradient((optional direction or angle), color1, color2)
-repeating-linear-gradient(red, yellow 10%)
+**linear-gradient**((optional direction or angle), color1, color2);\
+**repeating-linear-gradient**(red, yellow 10%);\
+**radial-gradient**( [optional:circle] color1,color2,...) or (color1 %, color2 %);\
+position radial-gradient: (at centerX cernterY, color1 color2);\
+**Reach**
 
-
-
-
-
+- closest-side
+- farthest-side
+- closest-corner
+- farthest-corner
