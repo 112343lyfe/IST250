@@ -48,8 +48,6 @@
     - [flex container properties](#flex-container-properties)
     - [flex-item properties](#flex-item-properties)
   - [Positioning elements](#positioning-elements)
-- [Vocabulary](#vocabulary)
-- [Questions](#questions)
 
 ## Lesson 1: Introduction
 
@@ -750,18 +748,56 @@ flex container > flex item
 
 relative > top:, left:
 
+/////////////////////////////////////////////////////////////////////
+    The position is based on the nearest positioned ancestor element that uses fixed, absolute, or relative positioning. If no positioned ancestor element exists, the element is positioned relative to the document body.
+    An absolute-positioned element scrolls with the document unless an ancestor element is using fixed positioning.
 
----
----
 
-## Vocabulary
+left:
+top:
+z-index: higher z-index values are placed on top of elements with lower z-index
 
-| Term     | Definition                            |
-| -------- | ------------------------------------- |
-| Variable | A variable is a container for a value |
+///////////////////////////////////
 
-## Questions
+Special effects
 
-1. Lesson video said to put .js link in the bottom of body. Prof shows to add it to head.
-2. A self-closing tag is an open tag that also closes by putting a forward slash at the end of the tag. Ex: \<br />. Standard HTML does not require or promote using self-closing tags for void elements. Ex: Use \<br> not \<br />
-3. Just testing 
+text-shadow:
+offset-x offset-y blure-radius color;
+
+box-shadow:
+(inset, optional) offset-x offset-y blure-radius spread-radius color;
+
+border-radius: x x x x;
+or
+border-top-left-radius
+border-top-right-radius
+border-bottom-left-radius
+border-bottom-right-radius
+
+border-image: 
+border-image-source - Image URL
+border-image-slice - Image section size
+border-image-repeat - "repeat" to repeat the image section, "round" to repeat the image section but resize the image if needed to fit, or "stretch" to stretch an image section
+
+border-width needs to be non-zero and a border-style
+
+   -webkit- for Chrome, Safari, and newer versions of Opera
+    -moz- for Firefox
+    -ms- for Internet Explorer
+    -o- for older versions of Opera
+
+The following CSS specifies a border-image property for WebKit and Opera browsers:
+
+#borderimg { 
+   -webkit-border-image: url(border.png) 30 round; /* Safari 3.1-5 */
+   -o-border-image: url(border.png) 30 round; /* Opera 11-12.1 */
+   border-image: url(border.png) 30 round;
+}
+
+linear-gradient((optional direction or angle), color1, color2)
+repeating-linear-gradient(red, yellow 10%)
+
+
+
+
+
