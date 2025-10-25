@@ -1,0 +1,37 @@
+/* 
+_____ TODO______
+- [ ]    
+*/
+
+/* ____SHOW BLOCKS___ */
+* {
+    outline: 1px solid red;
+    outline-offset: -1px;
+}
+
+:root {
+    --primaryBackgroundColor: pink;
+
+    background-color: black;
+    /* color: white; */
+}
+
+body {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    /* margin: 20px; */
+    /* padding: 2% 4%; */
+    border-radius: 15px;
+    background-color: var(--primaryBackgroundColor);
+    /* min-width: fit-content; */
+}
+
+h1 {
+    font-family: "Bangers", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    /* font-size: 100px; */
+    /* color: var(--defaultH1); */
+    /* margin: 5px; */
+}
