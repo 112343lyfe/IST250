@@ -49,6 +49,9 @@
     - [flex-item properties](#flex-item-properties)
   - [Positioning elements](#positioning-elements)
   - [Special effects](#special-effects)
+  - [Styling forms](#styling-forms)
+    - [Improving text input fields](#improving-text-input-fields)
+    - [Styling radio buttons and checkboxes](#styling-radio-buttons-and-checkboxes)
 
 ## Lesson 1: Introduction
 
@@ -797,3 +800,162 @@ position radial-gradient: (at centerX cernterY, color1 color2);\
 - farthest-side
 - closest-corner
 - farthest-corner
+
+### Styling forms
+
+```css
+/* Add a label selector that makes all labels have the same width and margin. Since a label is an inline element, the label's width cannot be changed without making a label an inline-block. Also, right-align the label text to improve the reader's ability to mentally link the label to the input field.  */
+label {
+   width: 50px;
+   display: inline-block;
+   text-align: right;
+   margin-right: 8px;
+}
+/* Add a selector that gives the text input, email input, and drop-down menu the same consistent width with some padding to increase the size of the inputs. Also, change the border color and radius to give the inputs a softer look. */
+input[type=text], input[type=email], select {
+   box-sizing: border-box; /*solution to prevent padding & borders making the element bigger */
+   width: 250px;
+   padding: 10px;
+   border: 1px solid #aaa;
+   border-radius: 4px;
+}
+/* Render the webpage and observe the inputs are equal size and are spaced out.
+Add styling to the submit button to create a blue button that looks less like a traditional browser button. Also, change the default mouse cursor to a pointer icon to give the user a visual cue that the button is pressable. */
+input[type=submit] {
+   width: 200px;
+   background-color: #09f;
+   color: white;
+   padding: 15px;
+   margin: 10px 0;
+   border: none;
+   border-radius: 4px;
+   cursor: pointer;
+}
+/* Render the webpage and observe the Register button is blue and much larger. Moving the mouse over the button changes the pointer icon.
+To give the user another visual cue that the button is clickable, darken the button color when the mouse hovers over the button. */
+input[type=submit]:hover {
+   background-color: #07d;
+}
+/* Render the webpage and verify the Register button's color gets darker when the mouse hovers on the button.  */
+```
+Form field labels should be placed uniformly in the same location on a website's web forms. The best places for labels are immediately above or to the left of an input field.
+
+#### Improving text input fields
+
+```css
+/* Add an :invalid selector at the end of the CSS stylesheet that sets an invalid input's border to red to indicate an error: */
+
+input:invalid {
+   border: 2px solid red;
+}
+
+/* Add a :focus selector that applies styles to an input that has the focus, and change the background color to light blue: */
+
+input[type=text]:focus, input[type=email]:focus {
+   background-color: lightblue;  
+}
+
+/* Add a search icon to the search input by adding a background-image that is positioned with background-position. Set background-repeat:no-repeat so the background image only displays once: */
+
+input[type=search] {
+   float: right;
+   background-image: url("https://resources.zybooks.com/WebProgramming/searchiconv1.png");  
+   background-position: 5px 5px; 
+   background-repeat: no-repeat;
+   padding-left: 40px;
+}
+
+```
+
+#### Styling radio buttons and checkboxes
+
+appearance: none; to hide the default widget then create custom one\
+::before pseudo-element selector and content property are used to insert content before the label's content
+
+```css
+body {
+   font-family: Arial;  
+}
+
+input[type=radio] + label {
+   cursor: pointer;
+   font-size: 1.3em;
+}
+
+input[type=radio] { 
+   appearance: none;
+   margin: 0;
+}
+
+input[type=radio] + label::before {
+   content: "\00a0";   /* Non-breaking space */
+   border-radius: 10px;
+   display: inline-block; 
+   width: 16px;
+   height: 16px;  
+   text-align: center;
+   line-height: 1em;
+   font-size: 0.8em; 
+   margin-right: 10px;
+   border: 0.125em solid white;   /* Push focus shadow away */
+   background-color: #aaa;
+}
+
+input[type=radio]:checked + label::before {
+   content: "\2022";
+   color: #fff;
+   background: green;
+}
+
+input[type=radio]:focus + label::before {
+   box-shadow: 0 0 0 1px gray;
+}
+
+fieldset {
+   border-radius: 10px;
+   margin-bottom: 15px;
+}
+/* Add a rule that adds a pointer cursor to the checkboxes' labels: */
+
+input[type=checkbox] + label {
+   cursor: pointer;
+   font-size: 1.3em;
+}
+
+/* Add a rule that hides the checkboxes: */
+
+input[type=checkbox] {
+   appearance: none;
+   margin: 0;
+}
+
+/* Add a rule that adds a gray square in front of the checkbox labels: */
+
+input[type=checkbox] + label::before {
+   content: "\00a0";   /* Non-breaking space */
+   display: inline-block; 
+   width: 16px;
+   height: 16px;
+   text-align: center;
+   line-height: 1em;
+   font-size: 0.8em; 
+   margin-right: 10px;
+   border: 0.125em solid white;   /* Push focus shadow away */
+   background-color: #aaa;
+}
+
+/* Add a rule to display a white checkmark with green background when a checkbox is checked: */
+
+input[type=checkbox]:checked + label::before {
+   content: "\2713";  /* Checkmark */
+   color: white;
+   background: green;      
+}
+
+/* Add a rule to display a gray border around the checkbox that has the focus: */
+
+input[type=checkbox]:focus + label::before {
+   box-shadow: 0 0 0 1px gray;
+}
+
+```
