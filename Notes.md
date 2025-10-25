@@ -52,6 +52,9 @@
   - [Styling forms](#styling-forms)
     - [Improving text input fields](#improving-text-input-fields)
     - [Styling radio buttons and checkboxes](#styling-radio-buttons-and-checkboxes)
+  - [Sass](#sass)
+  - [Advertisement example](#advertisement-example)
+    - [Grid templete example](#grid-templete-example)
 
 ## Lesson 1: Introduction
 
@@ -959,3 +962,54 @@ input[type=checkbox]:focus + label::before {
 }
 
 ```
+
+### Sass
+
+CSS preprocessor \
+others: Less and Stylus \
+seems worthless
+
+### Advertisement example
+
+animation-*
+
+```css
+#advertisement {
+   animation-name: lowerAd;
+   animation-duration: 1s;
+   animation-delay: 2s;
+   animation-fill-mode: forwards;      
+   position: fixed;
+   right: 30px;
+   top: -80px;
+   width: 100px;
+   background: linear-gradient(lightgreen, white);
+   box-shadow: 5px 5px;
+   padding: 10px;
+   border-radius: 4px; 
+   transition: all 200ms ease-in-out; 
+}
+
+#advertisement:hover {
+   transform: scale(1.2, 1.2);
+}
+```
+
+#### Grid templete example
+
+```css
+.review {
+   display: grid;
+   grid-template-columns: 130px auto;
+   grid-template-areas: 
+      "name details"
+      "date details"
+      "rating details";
+   border-radius: 5px;
+   background: white;
+   padding: 8px 8px;
+   margin: 10px 0;   
+   font-size: smaller;
+}
+```
+
