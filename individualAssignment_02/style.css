@@ -1,49 +1,71 @@
-/* ____SHOW BLOCKS___ */
+/* add font-size clamp */
+
 * {
     outline: 1px solid red;
     outline-offset: -1px;
 }
 
 :root {
-    --primaryBackgroundColor: #f0e7db;
-
+    --primaryColor: #f0e7db;
+    --secondaryColor: rgb(229, 77, 77);
     background-color: black;
-
-    /* color: white; */
-}
-
-html {
-    /* height: 100%; */
 }
 
 body {
     font-family: "Ubuntu", sans-serif;
     font-weight: 400;
     font-style: normal;
+    font-size: medium;
     margin: 20px;
-    padding: 2% 4%;
-    border-radius: 15px;
-    background-color: var(--primaryBackgroundColor);
-    /* min-width: fit-content; */
+    padding: 0% 0%;
+    border-radius: 16px;
+    background-color: var(--primaryColor);
+}
 
-    /* background image tests */
-    /*background-image: url("wood.jpg");
-    height: 100%;
-    background-position: left;
+header {
+    /* position: relative; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image: url("turntable_vinyl.jpg");
+    min-height: 45vh;
+    background-position: center;
     background-repeat: no-repeat;
-    background-size: cover; */
+    background-size: cover;
+    border-radius: 16px 16px 0px 0px;
 
+    & p {
+        color: var(--primaryColor);
+        display: inline-block;
+        width: fit-content;
+        margin: .25em 0em;
+        padding: .25em 4em;
+        align-self: center;
+        text-align: center;
+        font-size: 2.5vw;
+        font-weight: 800;
+        background-color:var(--secondaryColor);
+        border-radius: 10px;
+        border: 2px solid black;
+        flex-shrink: 1;
+        box-shadow: 4px 6px 4px black;
+    }
+
+    h1 {
+        /* flex: 1 1 auto; */
+        font-family: "Bangers", system-ui;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 6vw;
+        text-align: center;
+        color: var(--secondaryColor);
+        text-shadow: 4px 6px 4px black, -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
+        margin: 0px;
+        flex-shrink: 1;
+    }
 }
 
-h1 {
-    font-family: "Bangers", system-ui;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 40px;
-    /* color: var(--defaultH1); */
-    /* margin: 5px; */
 
-}
 
 .featuredContainer {
     display: flex;
@@ -57,7 +79,7 @@ h1 {
     transition: transform .5s;
 
     &:hover {
-        background-color: red;
+        background-color: var(--secondaryColor);
         transform: scale(1.5) translate(0px, 12px) rotate(720deg);
     }
 }
