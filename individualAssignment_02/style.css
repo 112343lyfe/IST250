@@ -197,3 +197,36 @@ a {
     text-decoration: none;
     color: var(--secondaryColor);
 }
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th {
+    padding: 6px;
+    background-color: var(--secondaryColor);
+    /* text-align: left; */
+
+    &:first-of-type {
+        border-radius: 8px 0px 0px 0px;
+    }
+
+    &:last-of-type {
+        border-radius: 0px 8px 0px 0px;
+    }
+}
+
+tr {
+    background-color: var(--primaryColor);
+}
+
+td {
+    padding: 2px;
+    border: 1px solid var(--primaryColor);
+    border-bottom: 4px solid var(--containerBg);
+}
+
+td:nth-of-type(3), td:nth-of-type(5) {
+    text-align: center;
+}
