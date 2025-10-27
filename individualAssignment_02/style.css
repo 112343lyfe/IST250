@@ -1,7 +1,6 @@
 /* 
 add font-size clamp
 why is the extra height on he bottom .featuredItem?????
-
 */
 
 /* * {
@@ -11,7 +10,7 @@ why is the extra height on he bottom .featuredItem?????
 
 :root {
     --primaryColor: #f7f3ed;
-    --secondaryColor: rgb(229, 77, 77);
+    --secondaryColor: #34a9e3;
     --containerBg: #f0e7db;
     background-color: black;
 }
@@ -54,19 +53,17 @@ header {
         flex-shrink: 1;
         box-shadow: 4px 6px 4px black;
     }
-
-    h1 {
-        /* flex: 1 1 auto; */
-        font-family: "Bangers", system-ui;
-        font-weight: 400;
-        font-style: normal;
-        font-size: 6vw;
-        text-align: center;
-        color: var(--secondaryColor);
-        text-shadow: 4px 6px 4px black, -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
-        margin: 0px;
-        flex-shrink: 1;
-    }
+}
+h1 {
+    font-family: "Bangers", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 6vw;
+    text-align: center;
+    color: var(--secondaryColor);
+    text-shadow: 4px 6px 4px black, -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
+    margin: 0px;
+    flex-shrink: 1;
 }
 
 nav>ul {
@@ -78,7 +75,6 @@ nav>ul {
     margin: 0;
     padding: 0;
     font-weight: 600;
-
     &>li a {
         display: block;
         color: black;
@@ -86,7 +82,6 @@ nav>ul {
         border-radius: 8px;
         border: 2px solid black;
         margin: 4px;
-
         &:hover {
             color: var(--primaryColor);
             background-color: #111111;
@@ -95,6 +90,7 @@ nav>ul {
 }
 
 h2 {
+
     text-align: center;
     text-shadow: 1px 1px 1px var(--secondaryColor);
 }
@@ -119,30 +115,24 @@ h2 {
     height: 250px;
     /* WHY IS MY BOX TALL WITHOUT THIS??? */
     transition: transform .5s;
-
-
     & img {
         border-radius: 50%;
         border: 1px solid black;
         padding: 5px;
         width: 250px;
     }
-
     &:hover {
         transform: scale(1.2) translate(0px, 50px) rotate(720deg);
         z-index: 1;
-
         & .featuredDetails {
             visibility: visible;
         }
-
         & img {
             border-radius: 3px;
             border: 4px outset gray;
             padding: 0px;
         }
     }
-
 }
 
 .featuredDetails {
@@ -159,25 +149,27 @@ h2 {
     font-weight: 400;
     padding: 6px;
     visibility: hidden;
-
     & p {
         margin: 3px;
     }
 }
 
 footer {
-    margin-top: 40px;
+    margin-top: 26px;
+    padding: 12px;
     /* display: flex;
     flex-direction: column;
     justify-content: flex-end; */
     /* align-items: center; */
     text-align: center;
+    background-color: var(--secondaryColor);
     background-image: url(images/DTRave-Glass-Jar.svg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
     height: 275px;
-
+    border-radius: 0px 0px 16px 16px;
+    border-top: black;
 }
 
 address {
@@ -186,16 +178,16 @@ address {
     top: 100px;
     padding: 4px;
     background-color: rgb(255, 255, 255);
-    background-color: rgb(255, 255, 255, .6);
+    background-color: rgb(255, 255, 255, .8);
     border-radius: 12px;
-    border: 3px solid black;
+    border: 3px dotted black;
     font-style: normal;
-
 }
 
 a {
     text-decoration: none;
-    color: var(--secondaryColor);
+    /* color: var(--secondaryColor); */
+    font-weight: 600;
 }
 
 table {
@@ -206,12 +198,9 @@ table {
 th {
     padding: 6px;
     background-color: var(--secondaryColor);
-    /* text-align: left; */
-
     &:first-of-type {
         border-radius: 8px 0px 0px 0px;
     }
-
     &:last-of-type {
         border-radius: 0px 8px 0px 0px;
     }
@@ -223,10 +212,46 @@ tr {
 
 td {
     padding: 2px;
-    border: 1px solid var(--primaryColor);
-    border-bottom: 4px solid var(--containerBg);
+    /* border: 1px solid var(--primaryColor); */
+    /* border-bottom: 4px solid var(--containerBg); */
+    border-bottom: 1px solid var(--secondaryColor);
 }
 
-td:nth-of-type(3), td:nth-of-type(5) {
+td:nth-of-type(3),
+td:nth-of-type(5) {
     text-align: center;
+}
+
+.container {
+    margin: 16px;
+    &::after {
+        content: "";
+        clear: both;
+        display: table;
+    }
+}
+
+#floatRequirement {
+    float: left;
+    width: 200px;
+}
+
+#absoluteRequirement {
+    position: absolute;
+    top: 46%;
+    right: 5%;
+    transform: rotate(35deg);
+    font-family: "Bangers", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    color: white;
+    background-color: red;
+    outline: 2px solid red;
+    padding: 4px;
+}
+
+#relativeRequirement {
+    position: relative;
+    top: 30px;
 }
