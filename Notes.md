@@ -55,6 +55,8 @@
   - [Sass](#sass)
   - [Advertisement example](#advertisement-example)
     - [Grid templete example](#grid-templete-example)
+- [Useful](#useful)
+  - [solution for img float issue](#solution-for-img-float-issue)
 
 ## Lesson 1: Introduction
 
@@ -1013,3 +1015,14 @@ animation-*
 }
 ```
 
+## Useful
+
+### solution for img float issue
+
+```css
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+```
