@@ -12,7 +12,7 @@ why is the extra height on he bottom .featuredItem?????
 :root {
     --primaryColor: #f7f3ed;
     --secondaryColor: rgb(229, 77, 77);
-    --containerBg: #f0e7db; 
+    --containerBg: #f0e7db;
     background-color: black;
 }
 
@@ -83,10 +83,8 @@ nav>ul {
         display: block;
         color: black;
         padding: 4px 16px;
-        text-decoration: none;
         border-radius: 8px;
         border: 2px solid black;
-        /* background-color: var(--secondaryColor); */
         margin: 4px;
 
         &:hover {
@@ -118,9 +116,10 @@ h2 {
     position: relative;
     margin: 4px;
     margin-bottom: 20px;
-    height: 250px; /* WHY IS MY BOX TALL WITHOUT THIS??? */
+    height: 250px;
+    /* WHY IS MY BOX TALL WITHOUT THIS??? */
     transition: transform .5s;
-    
+
 
     & img {
         border-radius: 50%;
@@ -167,10 +166,34 @@ h2 {
 }
 
 footer {
-    margin-top: 30px;
-    display: flex;
+    margin-top: 40px;
+    /* display: flex;
     flex-direction: column;
-    /* justify-content: center; */
-    align-items: center;
+    justify-content: flex-end; */
+    /* align-items: center; */
     text-align: center;
+    background-image: url(images/DTRave-Glass-Jar.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    height: 275px;
+
+}
+
+address {
+    display: inline-block;
+    position: relative;
+    top: 100px;
+    padding: 4px;
+    background-color: rgb(255, 255, 255);
+    background-color: rgb(255, 255, 255, .6);
+    border-radius: 12px;
+    border: 3px solid black;
+    font-style: normal;
+
+}
+
+a {
+    text-decoration: none;
+    color: var(--secondaryColor);
 }
