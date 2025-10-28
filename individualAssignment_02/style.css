@@ -113,19 +113,17 @@ h2 {
 
 .featuredItem {
     position: relative;
-    flex: 0 1 auto;
     margin: 4px;
     margin-bottom: 20px;
-    /*height: 250px;*/
+    height: 250px;
     /* WHY IS MY BOX TALL WITHOUT THIS??? */
     transition: transform .5s;
 
     & img {
-        flex: 0 1 auto
         border-radius: 50%;
         border: 1px solid black;
         padding: 5px;
-        /*width: 250px;*/
+        width: 250px;
     }
 
     &:hover {
@@ -145,7 +143,6 @@ h2 {
 }
 
 .featuredDetails {
-    /*flex: 1 1 auto;*/
     position: relative;
     border-radius: 1px;
     box-shadow: 2px 3px 2px black;
@@ -202,7 +199,6 @@ a {
 }
 
 table {
-    flex: 1 1 auto;
     border-collapse: collapse;
     width: 100%;
 }
