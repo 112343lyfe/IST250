@@ -113,6 +113,7 @@ h2 {
 
 .featuredItem {
     position: relative;
+    flex: 1 1 auto;
     margin: 4px;
     margin-bottom: 20px;
     height: 250px;
@@ -199,6 +200,7 @@ a {
 }
 
 table {
+    flex: 1 1 auto;
     border-collapse: collapse;
     width: 100%;
 }
