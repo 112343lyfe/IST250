@@ -55,6 +55,10 @@
   - [Sass](#sass)
   - [Advertisement example](#advertisement-example)
     - [Grid templete example](#grid-templete-example)
+- [Lesson 7: Responsive and Mobile-First Web Design](#lesson-7-responsive-and-mobile-first-web-design)
+  - [zybooks 9](#zybooks-9)
+    - [Mobile development tools](#mobile-development-tools)
+    - [Viewport](#viewport)
 
 ## Lesson 1: Introduction
 
