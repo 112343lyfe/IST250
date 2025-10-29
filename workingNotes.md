@@ -11,5 +11,18 @@ box-sizing: border-box;
   display: table;
 }
 
+.centers element {
+margin-left: auto;
+margin-right: auto;
+}
+
+different ways to hide {
+  width: 0px;
+  display: none;
+  /* or */
+  visibility: hidden;
+}
+
+
 
 ```
