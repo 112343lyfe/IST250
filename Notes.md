@@ -1059,3 +1059,68 @@ vmin - whever is smaller, vmax - whichever is larger
 
 overflow: auto;
 
+#### Media queries
+
+Graceful degradation - design for desktop first
+Progressive enhancement - mobile first
+
+media type - a device category ex.all, print and screen
+media feature characteristic, ex. aspect-ratio, height, orientation
+
+inside \<link> or @media inside \<style>
+
+breakpoints
+
+#### Responsive images
+
+Scalable Vector Graphics (SVG) image 
+
+
+```html
+<!-- <svg> can define img -->
+<!-- Resize the browser width to see the images grow or shrink -->
+<img src="fox.svg" alt="Fox" style="width:10vw">
+
+<!-- Circle with checkmark inside -->
+<svg viewBox="15 15 70 70" style="width:10vw">
+   <circle cx="50" cy="50" r="30" stroke="orange" stroke-width="4" fill="lightblue" />
+   <path d="M60 36l-15 15-7-7-5 5 12 12 20-20z" fill="green"></path>
+</svg>
+```
+```css
+/* srcset attribute - defines which image should be display for each DPR */
+<img src="dog400.jpg"
+   /* size attribute */
+     sizes="(min-width: 600px) 25vw, 
+            (min-width: 400px) 50vw, 
+            100vw"
+     srcset="dog200.jpg 200w, 
+             dog400.jpg 400w,
+             dog800.jpg 800w">
+```
+
+##### picture element
+
+art direction
+use different imgs that have appropriate composition for the screen size.
+
+```html
+<picture>
+  <source media="(min-width: 600px)" 
+     srcset="dog-wide.jpg,
+             dog-wide@1.5x.jpg 1.5x,  
+             dog-wide@2x.jpg 2x">
+  <source media="(min-width: 400px)" 
+     srcset="dog.jpg,
+             dog@1.5x.jpg 1.5x
+             dog@2x.jpg 2x">
+  <img src="dog-narrow.jpg" 
+     srcset="dog-narrow@1.5x.jpg 1.5x,
+             dog-narrow@2x.jpg 2x"
+     alt="Dog">
+</picture>
+```
+
+#### Example: Responsive band webpage
+
+
