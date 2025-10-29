@@ -784,6 +784,7 @@ CSS3 support, vendor prefix for nonstandard css for specific browsers:
 - -o- for older versions of Opera
 
 The following CSS specifies a border-image property for WebKit and Opera browsers:
+
 ```css
 /* border-image property for WebKit and Opera browsers: */
 # borderimg {
@@ -841,6 +842,7 @@ input[type=submit]:hover {
 }
 /* Render the webpage and verify the Register button's color gets darker when the mouse hovers on the button.  */
 ```
+
 Form field labels should be placed uniformly in the same location on a website's web forms. The best places for labels are immediately above or to the left of an input field.
 
 #### Improving text input fields
@@ -1012,4 +1014,44 @@ animation-*
    font-size: smaller;
 }
 ```
+
+## Lesson 7: Responsive and Mobile-First Web Design
+
+### zybooks 9
+
+Separate website
+
+Dynamic serving
+
+Responsive web design
+
+User-Agent request header
+Table 9.1.1 exmple user agent strings for mobile browsers
+
+Responsive web design (RWD)
+
+1. Elements are laid out on fluid, proportion-based grids that use relative units like percentages instead of absolute units like pixels.
+2. Images are sized with relative units to adapt to various screen sizes.
+3. CSS media queries apply different CSS styles depending on the browser's width.
+
+#### Mobile development tools
+
+Device pixel ratio (DPR)
+logical pixel, device-independent pixel (DIP)
+
+#### Viewport
+
+Common viewport meta element properties:
+
+- width - The viewport width, which is typically set to device-width, the device's screen width.
+- initial-scale - The initial zoom level, which is typically set to 1 so the webpage is initially zoomed in at 100%.
+- user-scalable - A boolean value that, when set to no, prevents the user from zooming in and out.
+
+```css
+<meta name="viewport" content="user-scalable=yes, width=device-width, initial-scale=1">
+```
+units - vw vh, 
+vmin - whever is smaller, vmax - whichever is larger
+
+overflow: auto;
 
