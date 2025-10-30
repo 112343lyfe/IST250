@@ -59,6 +59,10 @@
   - [zybooks 9](#zybooks-9)
     - [Mobile development tools](#mobile-development-tools)
     - [Viewport](#viewport)
+    - [Media queries](#media-queries)
+    - [Responsive images](#responsive-images)
+      - [picture element](#picture-element)
+    - [Example: Responsive band webpage](#example-responsive-band-webpage)
 
 ## Lesson 1: Introduction
 
@@ -1070,6 +1074,13 @@ media feature characteristic, ex. aspect-ratio, height, orientation
 inside \<link> or @media inside \<style>
 
 breakpoints
+
+```css
+@media not|only mediatype and (mediafeature and|or|not mediafeature) {
+  CSS-Code;
+}
+
+```
 
 #### Responsive images
 
