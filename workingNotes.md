@@ -1,22 +1,22 @@
 # My Working Notes
 
 ```css
- /*solution to prevent padding & borders making the element bigger */
+.preventPaddingNbordersMakingElementBigger {
 box-sizing: border-box;
+}
 
-/* solution for img float not staying within container */
-.clearfix::after {
+.floatedImgNotStayingWithinContainer::after {
   content: "";
   clear: both;
   display: table;
 }
 
-.centers element {
+.centerElement {
 margin-left: auto;
 margin-right: auto;
 }
 
-different ways to hide {
+.differentWaysToHide {
   width: 0px;
   display: none;
   /* or */
@@ -54,11 +54,12 @@ different ways to hide {
 
 ```css
 .gridContainer {
-  display: grid; /* inline-grid */
+  display: grid; /* or inline-grid */
   grid-template-rows:; /* list of heights | repeat(5, 20px, 1fr); | auto-fill, auto-fit */
   grid-template-columns:; /* list of width */
   grid-template-areas:;
   grid: /* "area name" row size ... / column sizes */ ;
+}
 
 .positioning {
   grid-row-start:; /* or shorthand grid-row: startline/endline; */
