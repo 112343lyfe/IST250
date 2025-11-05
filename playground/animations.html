@@ -2,14 +2,20 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="user-scalable=yes, width=device-width, initial-scale=1">
     <title>Animations and Keyframes</title>
 
     <style>
-        #animation {
+        * {
+            outline: 1px solid red;
+            outline-offset: -1px;
+        }
+
+        div {
             width: 100px;
             height: 100px;
+        }
+
+        #animation {
             background-color: orange;
             animation-name: changeColors;
             animation-duration: 1s;
@@ -17,10 +23,17 @@
         }
 
         @keyframes changeColors {
-            from /* or 0% */ {
+            from
+
+            /* or 0% */
+                {
                 background-color: blue;
             }
-            to /* or 100% */ {
+
+            to
+
+            /* or 100% */
+                {
                 background-color: green;
             }
         }
@@ -67,7 +80,7 @@
             }
         }
 
-/*
+        /*
 
 Timing, iteration and direction
 
@@ -78,36 +91,118 @@ animation: name duration timingFunction delay interationCount direction
 */
 
 
-#transition {
-  width: 100px;
-  height: 100px;
-  background-color: purple;
-  transition: width 1s, height 1s;
-  /* transition-timing-function: same as animation; */
-  /* transition-delay:; */
+        #transition {
+            width: 100px;
+            height: 100px;
+            background-color: purple;
+            transition: width 1s, height 1s;
+            /* transition-timing-function: same as animation; */
+            /* transition-delay:; */
 
-  &:hover {
-  width: 120px;
-  height: 120px;
-}
-}
+            &:hover {
+                width: 120px;
+                height: 120px;
+            }
+        }
 
-/* transform */
-#example1 {
-  background-color: red;
-  transform: translate(30px, -10px);
-}
-#example2 {
-  background-color: yellow;
-    transform: scale(1.2, 0.5)
-}
-#example3 {
-  background-color: green;
-transform: rotate(45deg);
-}
+        /* transform */
+        #example1 {
+            background-color: red;
+            transform: translate(30px, -10px);
+        }
+
+        #example2 {
+            background-color: yellow;
+            transform: scale(1.2, 0.5)
+        }
+
+        #example3 {
+            background-color: green;
+            transform: rotate(45deg);
+        }
 
 
-</style>
+        #practice {
+            width: auto;
+            height: auto;
+        }
+        
+        #welcome {
+            width: auto;
+            height: auto;
+            margin: 20px;
+            font: 20pt arial;
+            text-align: center;
+            animation-name: scrollText;
+            animation-duration: 1s;
+            animation-timing-function: linear;
+        }
+
+        @keyframes scrollText {
+            0% {
+                transform: translate(-300px, 0px);
+            }
+
+            50% {
+                transform: translate(60px, 0px);
+            }
+
+            100% {
+                transform: translate(0px, 0px);
+            }
+        }
+
+        .button {
+            margin: auto;
+            text-align: center;
+            vertical-align: middle;
+            width: 300px;
+            height: 60px;
+            line-height: 60px;
+            font: bold 28pt/150% arial;
+            border: solid 2px red;
+            box-shadow: 2px 2px 3px;
+            border-radius: 10px;
+            background: radial-gradient(white, #bbb);
+            transition: all 100ms ease-in-out;
+
+            animation-name: wiggle;
+            animation-duration: 200ms;
+            animation-delay: 1s;
+            animation-iteration-count: 2;
+            animation-timing-function: linear;
+            animation-direction: reverse;
+        }
+
+        @keyframes wiggle {
+            0% {
+                transform: rotate(0);
+            }
+
+            25% {
+                transform: rotate(3deg);
+            }
+
+            75% {
+                transform: rotate(-4deg);
+            }
+
+            100% {
+                transform: rotate(0);
+            }
+        }
+
+        .button:hover {
+            transform: scale(1.05, 1.05);
+            color: red;
+            cursor: pointer;
+        }
+
+        .button:active {
+            background: radial-gradient(#ddd, #999);
+            transform: scale(95%);
+        }
+    </style>
 </head>
 
 <body>
@@ -116,11 +211,17 @@ transform: rotate(45deg);
 
     <div id="smiley">&#9786;</div>
 
-<div id="transition"></div>
+    <div id="transition"></div>
 
-<div id="example1"></div>
-<div id="example2"></div>
-<div id="example3"></div>
+
+    <div id="example1"></div>
+    <div id="example2"></div>
+    <div id="example3"></div>
+
+
+
+    <div id="welcome">Enter the exciting world of fantasy sports!</div>
+    <div class="button">Play Now!</div>
 
 
 
