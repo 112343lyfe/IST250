@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="user-scalable=yes, width=device-width, initial-scale=1">
+    <title>Animations and Keyframes</title>
+
+    <style>
+        #animation {
+            width: 100px;
+            height: 100px;
+            background-color: orange;
+            animation-name: changeColors;
+            animation-duration: 1s;
+            animation-delay: 2s;
+        }
+
+        @keyframes changeColors {
+            from /* or 0% */ {
+                background-color: blue;
+            }
+            to /* or 100% */ {
+                background-color: green;
+            }
+        }
+
+        #smiley {
+            color: red;
+            font-size: 50pt;
+            position: absolute;
+            left: 0px;
+            top: 0px;
+            animation-name: move;
+            animation-duration: 3s;
+        }
+
+        @keyframes move {
+            0% {
+                color: red;
+                left: 0px;
+                top: 0px;
+            }
+
+            25% {
+                color: yellow;
+                left: 200px;
+                top: 100px;
+            }
+
+            50% {
+                color: blue;
+                left: 200px;
+                top: 0px;
+            }
+
+            75% {
+                color: green;
+                left: 0px;
+                top: 100px;
+            }
+
+            100% {
+                color: red;
+                left: 0px;
+                top: 0px;
+            }
+        }
+
+/*
+
+Timing, iteration and direction
+
+animation-timing-function: ease/linear/ease-in or out/ease-in-out/cubic-bezier(n1,n2,n3,n4);
+animation-interation-count: n/infinite;
+animation-direction: normal/reverse/alternate/alternate-reverse;
+animation: name duration timingFunction delay interationCount direction
+*/
+
+
+#transition {
+  width: 100px;
+  height: 100px;
+  background-color: purple;
+  transition: width 1s, height 1s;
+  /* transition-timing-function: same as animation; */
+  /* transition-delay:; */
+
+  &:hover {
+  width: 120px;
+  height: 120px;
+}
+}
+
+/* transform */
+#example1 {
+  background-color: red;
+  transform: translate(30px, -10px);
+}
+#example2 {
+  background-color: yellow;
+    transform: scale(1.2, 0.5)
+}
+#example3 {
+  background-color: green;
+transform: rotate(45deg);
+}
+
+
+</style>
+</head>
+
+<body>
+
+    <div id="animation"></div>
+
+    <div id="smiley">&#9786;</div>
+
+<div id="transition"></div>
+
+<div id="example1"></div>
+<div id="example2"></div>
+<div id="example3"></div>
+
+
+
+</body>
+
+</html>
