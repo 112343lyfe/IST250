@@ -1,13 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Lesson 8 Lab 1</title>
-</head>
-<body>
-    
-</body>
+    <style>
+      * {
+        outline: 1px solid red;
+        outline-offset: -1px;
+      }
+      :root {
+        background-color: black;
+      }
+      body {
+        outline: 8px solid black;
+        border-radius: 16px;
+      }
+
+      #grid {
+        display: grid;
+        background-color: white;
+
+        text-align: center;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 1fr 2fr 1fr;
+        grid-template-areas:
+          "header header header header"
+          "aside main main main"
+          "aside footer footer footer";
+        gap: 6px;
+      }
+
+      header {
+        grid-area: header;
+        background-color: lightblue;
+      }
+      #aside {
+        grid-area: aside;
+      }
+      main {
+        grid-area: main;
+        display: flex;
+        & div {
+        }
+      }
+      footer {
+        grid-area: footer;
+        background-color: lightblue;
+        align-content: center;
+      }
+      ul {
+        list-style-type: none;
+        margin: auto;
+        padding: 0px;
+        & li a {
+          display: block;
+          color: black;
+          text-decoration: none;
+          &:hover {
+            background-color: lightblue;
+          }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="grid">
+      <header>
+        <h1>Robert Girard's Portfolio</h1>
+      </header>
+      <div id="aside">
+        <ul>
+          <li><a href="">link to project1</a></li>
+          <li><a href="">link to project2</a></li>
+        </ul>
+      </div>
+      <main class="flexContainer">
+        <div>
+          <img src="" alt="project 1" />
+          <p>This project something something</p>
+        </div>
+        <div>
+          <img src="" alt="project 2" />
+          <p>This project something something else</p>
+        </div>
+      </main>
+      <footer>
+        <p>&#x1F582; rcg5061@psu.edu</p>
+      </footer>
+    </div>
+  </body>
 </html>
 
 <!-- 
