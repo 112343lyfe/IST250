@@ -1,68 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lesson 8 Lab 1</title>
-    <style>
-      * {
-        outline: 1px solid red;
-        outline-offset: -1px;
-      }
-      :root {
-        background-color: black;
-      }
-      body {
-        outline: 8px solid black;
-        border-radius: 16px;
-      }
+        <meta charset="UTF-8">
+        <meta name="viewport" content="user-scalable=yes, width=device-width, initial-scale=1">
+        <title>Lesson 8 lab 1</title>
+        <link rel="stylesheet" href="lesson08lab01.css">
+        <!-- <link rel="icon" href="favicon.ico" type="image/x-icon"> -->
 
-      #grid {
-        display: grid;
-        background-color: white;
-
-        text-align: center;
-        grid-template-columns: repeat(4, 1fr);
-        grid-template-rows: 1fr 2fr 1fr;
-        grid-template-areas:
-          "header header header header"
-          "aside main main main"
-          "aside footer footer footer";
-        gap: 6px;
-      }
-
-      header {
-        grid-area: header;
-        background-color: lightblue;
-      }
-      #aside {
-        grid-area: aside;
-      }
-      main {
-        grid-area: main;
-        display: flex;
-        & div {
-        }
-      }
-      footer {
-        grid-area: footer;
-        background-color: lightblue;
-        align-content: center;
-      }
-      ul {
-        list-style-type: none;
-        margin: auto;
-        padding: 0px;
-        & li a {
-          display: block;
-          color: black;
-          text-decoration: none;
-          &:hover {
-            background-color: lightblue;
-          }
-        }
-      }
-    </style>
   </head>
   <body>
     <div id="grid">
@@ -70,19 +14,20 @@
         <h1>Robert Girard's Portfolio</h1>
       </header>
       <div id="aside">
+        <!-- <h3>Projects</h3> -->
         <ul>
-          <li><a href="">link to project1</a></li>
-          <li><a href="">link to project2</a></li>
+          <li><a href="partnerLab01/index.html" target="_blank">Partner Lab 1</a></li>
+          <li><a href="individualAssignment02/index.html" target="_blank">Individual Assignment 2</a></li>
         </ul>
       </div>
-      <main class="flexContainer">
+      <main>
         <div>
-          <img src="" alt="project 1" />
-          <p>This project something something</p>
+          <img src="cyclingRoutesSH.png" alt="project 1" />
+          <p>For partner lab 1, I created a website for documenting my cycling adventures.</p>
         </div>
-        <div>
-          <img src="" alt="project 2" />
-          <p>This project something something else</p>
+        <div class="flexItem">
+          <img src="recordStoreSH.png" alt="project 2" />
+          <p>Individual Assignment 2 required us to make a record store website.</p>
         </div>
       </main>
       <footer>
@@ -91,12 +36,3 @@
     </div>
   </body>
 </html>
-
-<!-- 
-
-Display a simple menu aside with links to two of your previous projects. Use the main area to display a small screenshot of each project with a one line description below (use flex). Display your name in the header (lightblue background) with "portfolio". Display your contact info in the footer (lightblue background) . Submit your page compressed in a zip file.
-
-Bonus points (up to 3):
-Display the four sections as a one column layout (header, aside, main, footer) when the page is rendered in a mobile phone. 
-
--->
