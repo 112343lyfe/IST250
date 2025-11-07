@@ -197,7 +197,31 @@ animation: name duration timingFunction delay interationCount direction
         background: radial-gradient(#ddd, #999);
         transform: scale(95%);
       }
+
+.grid {
+  width: 100vw;
+  height: 400px;
+  display: grid;
+  grid-template-columns: 5vh 5vh 5vh 5vh 5vh;
+  grid-template-rows: 5vh 5vh 5vh 5vh 5vh;
+}
+.item {
+  width: 100px;
+  height: 100px;
+  grid-area: 1 / 1 / 2 / 3; /* Initial position */
+  transition: grid-area 1s ease; /* Transition effect */
+}
+
+.item:hover {
+  grid-area: 3 / 4 / 3 / 4; /* New position on hover */
+}
+
+
+
     </style>
+
+
+
   </head>
 
   <body>
@@ -213,5 +237,9 @@ animation: name duration timingFunction delay interationCount direction
 
     <div id="welcome">Enter the exciting world of fantasy sports!</div>
     <div class="button">Play Now!</div>
+
+<div class="grid">
+  <div class="item"></div>
+</div>
   </body>
 </html>

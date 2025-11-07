@@ -5,10 +5,11 @@
 
 #mainGrid {
   background: rgb(39, 39, 39);
+  
   color: white;
   text-align: center;
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   grid-template-rows: 1fr 2fr 2fr 1fr;
   grid-template-areas:
     "header header header"
@@ -16,14 +17,39 @@
     "sidebar content2 content3"
     "footer footer footer";
   gap: 10px;
+  transition-duration: 5ms;
+  transition-property: grid-template-columns;
+  height: 50vh;
+  width: 80%;
+  margin: auto;
+  /* &:hover * {
+    grid-area: 2 / 2;
+    transform: rotate(720deg) scale(0.6);
+    background-image: initial;
+        background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+  &:hover {
+    background-image: url("mayor.jpg");
+  }
+    */
+
+  & > * {
+    align-content: center;
+  } 
 }
 
-/* testing */
-/* #mainGrid>* {
-  background-image: url("https://cdn.pixabay.com/photo/2017/01/08/21/11/wood-1963988__340.jpg");
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+/* #mainGrid:hover {
+  grid-template-columns: initial;
+  grid-template-rows: initial;
+  grid-template-areas: initial;
+  & > * {
+    grid-area: 1/1;
+    width: 100px;
+    height: 100px;
+    margin: auto;
+  }
 } */
 
 header {
