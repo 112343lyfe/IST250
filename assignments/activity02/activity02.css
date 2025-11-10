@@ -8,6 +8,7 @@
     --gradiant1: linear-gradient(to bottom right, #6E54D9, #3C88EE, #3AD8DC);
     --gradiant2: linear-gradient(135deg, #6E54D9, #917EE3);
     --thePurple: #6E54D9;
+    --theTeal: #38CFC8;
   }
 
   body {
@@ -20,12 +21,17 @@
     text-shadow: 3px 3px 5px black;
   }
 
-  #mainGrid {
+  p {
+    color: black;
+    font-size: .85em;
+    font-weight: 600;
+  }
 
+  #mainGrid {
     color: white;
     text-align: center;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: minmax(min-content, 20%) 1fr 1fr;
     grid-template-rows: 1fr 2fr 2fr 1fr;
     grid-template-areas:
       "header header header"
@@ -34,9 +40,9 @@
       "footer footer footer";
     gap: 16px;
     padding: 16px;
-    height: 50vh;
-    width: 80%;
+    width: 80vw;
     margin: auto;
+
     &>* {
       align-content: center;
       border: 6px solid black;
@@ -45,28 +51,11 @@
     }
   }
 
-  /* #mainGrid:hover {
-  grid-template-columns: initial;
-  grid-template-rows: initial;
-  grid-template-areas: initial;
-  & > * {
-    grid-area: 1/1;
-    width: 100px;
-    height: 100px;
-    margin: auto;
-  }
-} */
-
   header {
     grid-area: header;
     background-image: var(--gradiant2);
-    animation-name: rightIn;
-    animation-duration: 1s;
-    animation-timing-function: linear;
+    animation: rightIn 2s linear, hueChange 6s linear 2;
   }
-
-
-
 
   #sidebar {
     display: flex;
@@ -74,7 +63,7 @@
     overflow-x: hidden;
     overflow-y: auto;
     grid-area: sidebar;
-    background-color: #38CFC8;
+    background-color: var(--theTeal);
     animation-name: leftIn2;
     animation-duration: 1.25s;
     animation-timing-function: ease-in-out;
@@ -87,9 +76,11 @@
     }
 
     & h3 {
-      margin: 4px;
+      margin: 0px;
+      padding: 4px;
       color: black;
-      text-shadow: 1px 1px 1px white;
+      text-shadow: 1px 1px 3px var(--theTeal);
+      background-image: var(--gradiant2);
     }
 
     & li a {
@@ -100,42 +91,28 @@
       border-top: 1px solid black;
       padding: 8px;
       transition: all 100ms ease-in-out;
-      /*  */
-
-      /* border-radius: 10px; */
-      /* padding: 8px 16px; */
-
-
     }
 
     & li a:hover {
-      /* color: white; */
       font-weight: 800;
       background-image: var(--gradiant1);
       border-radius: 4px;
       border: 1px solid black;
       box-shadow: 4px 4px 6px black;
       transform: scale(110%);
-
-
-      /* color: red; */
       cursor: pointer;
     }
   }
-
-
-
-
-
 
   #content1 {
     grid-area: content1;
     background-image: var(--gradiant1);
     filter: hue-rotate(90deg) blur(1);
-
     animation-name: rightIn;
     animation-duration: 1.5s;
     animation-timing-function: ease-in-out;
+    padding: 0px 12px;
+    text-align: justify;
   }
 
   #content2 {
@@ -144,7 +121,6 @@
     animation-name: rightIn2;
     animation-duration: 2s;
     animation-timing-function: ease-out;
-
   }
 
   #content3 {
@@ -155,16 +131,54 @@
     animation-timing-function: linear;
   }
 
+  .sidewaysText {
+    position: absolute;
+    top: 2px;
+    left: -28px;
+    transform: rotate(-38deg);
+    font-size: 1.7em;
+    text-shadow: 6px 8px 8px black;
+    z-index: 2;
+  }
+
+  .flexBox {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-end;
+    padding: 6px;
+    gap: 6px;
+
+    & img {
+      width: 80%;
+      min-width: 150px;
+      filter: grayscale() drop-shadow(8px 8px 3px var(--thePurple));
+
+    }
+  }
+
   footer {
     grid-area: footer;
     background-image: var(--gradiant2);
-
-
     animation-name: leftIn;
     animation-duration: 2s;
     animation-timing-function: linear;
   }
 
+  @keyframes hueChange {
+    0% {
+      filter: hue-rotate();
+    }
+
+    50% {
+      filter: hue-rotate(5rad);
+    }
+
+    100% {
+      filter: hue-rotate();
+    }
+  }
 
 
 
@@ -224,27 +238,3 @@
       transform: translate(0px, 0px);
     }
   }
-
-
-
-  /* .linkTransform {
-    margin: auto;
-    text-align: center;
-    vertical-align: middle;
-    width: 300px;
-    height: 60px;
-    line-height: 60px;
-    font: bold 28pt/150% arial;
-    border: solid 2px red;
-    box-shadow: 2px 2px 3px;
-    border-radius: 10px;
-    background: radial-gradient(white, #bbb);
-
-
-
-    &:active {
-      background: radial-gradient(#ddd, #999);
-      transform: scale(95%);
-    }
-
-  } */
