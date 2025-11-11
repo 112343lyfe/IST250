@@ -28,9 +28,49 @@ nesting grid width of columns of nested match columns of parents. row height exa
 } 
 */
 
+/*
+zybook notes
 
+.gridContainer {
+  display: grid; or inline-grid 
+  grid-template-rows:; list of heights | repeat(5, 20px, 1fr); | auto-fill, auto-fit
+  grid-template-columns:; list of width 
+  grid-template-areas:;
+  grid:;  "area name" row size ... / column sizes 
+}
 
+.positioning {
+  grid-row-start:;  or shorthand grid-row: startline/endline; 
+  grid-row-end:;
+  grid-column-start:; 
+  grid-column-end:;
+   or 
+  grid-area:;
+  order:; property can be used as well as z-index if items are stacked 
+}
 
+.implicitBehavior {
+  grid-auto-rows:; provide sizes for auto generated tracks
+  grid-auto-columns:;
+}
+
+.DirectionSpacing {
+  grid-auto-flow:;
+  grid-row-gap:;
+  grid-column-gap:;
+  grid-gap:; row/colum:
+
+justify-self:;
+align-self:;
+justify-items:;
+align-items:;
+justify-content:;
+align-content:;
+}
+
+*/
+
+/* ---------------- HTML --------------- */
 #gridContainer1 {
   height: 300px;
   display: grid;
@@ -59,7 +99,7 @@ nesting grid width of columns of nested match columns of parents. row height exa
     
 */
 
-#gridContainer2  {
+#gridContainer2 {
   background: black;
   font-size: 2em;
   text-align: center;

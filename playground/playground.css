@@ -3,22 +3,42 @@
   outline-offset: -1px;
 }
 
+h1 {
+  text-align: center;
+}
+
 body {
-    margin-left: auto;
-    margin-right: auto;
+  margin-left: auto;
+  margin-right: auto;
 }
 
-.box {
-    margin: 20px;
-    padding: 20px;
-    /* width: 100vw; */
-    /* height: 400px; */
-}
-
-.flexbox {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.playgroundBox {
   margin: 20px;
   padding: 20px;
+  /* width: 100vw; */
+  /* height: 400px; */
 }
+
+/*  
+.preventPaddingNbordersMakingElementBigger {
+box-sizing: border-box;
+}
+
+.floatedImgNotStayingWithinContainer::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.centerElement {
+margin-left: auto;
+margin-right: auto;
+}
+
+.differentWaysToHide {
+  width: 0px;
+  display: none;
+or
+  visibility: hidden;
+}
+*/
