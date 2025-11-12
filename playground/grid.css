@@ -100,6 +100,7 @@ align-content:;
 */
 
 #gridContainer2 {
+  margin-top: 20px;
   background: black;
   font-size: 2em;
   text-align: center;
