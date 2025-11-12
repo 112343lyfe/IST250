@@ -4,4 +4,4 @@ As we learned in class, there are various ways of creating a Bootstrap web page.
 
 For this practice activity, you will browse through the starter Examples at the link above, and modify the example to display content of your choice.
 
-Note: While this is intended to be a relatively quick Practice Activity, please be sure to fully customize the starter example.  For example, if you extend the "Blog" starter Example, there should not be any page elements in your submitted assignment that say "Blog title here" or  similar place holders.
+Note: While this is intended to be a relatively quick Practice Activity, please be sure to fully customize the starter example.  For example, if you extend the "Blog" starter Example, there should not be any page elements in your submitted assignment that say "Blog title here" or similar place holders.
