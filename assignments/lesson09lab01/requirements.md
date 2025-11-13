@@ -10,8 +10,7 @@ The College of IST has created a webpage to promote its new B.S. in [Artificial 
 - [ ] One footer with links to Privacy , Non-Discrimination , Equal Opportunity, Accessibility, and Copyright (The Pennsylvania State University © 2025)
 
 
-## Changed... 
-
+## Changed
 
 - [ ] Top navigation bar with links to Request Information, Schedule a Visit, Make a Gift, and search (use a link to Google search).
 - [ ] Three AI related images in the carousel component (1200 x 400 recommended size). Links should take you to each of the featured sections in the page.
