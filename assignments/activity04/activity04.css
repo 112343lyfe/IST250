@@ -1,15 +1,16 @@
 /* 
-js? data-height-onload="80" data-height-loaded="true" data-fixed-height-onload="80" 
-width="769" height="100" alt="ePortfolio"
-						id="logo" data-height-percentage="54" data-actual-width="0" data-actual-height="0"
-
+???javascript for the wordpress header name resize on scroll???
+data-height-onload="80" data-height-loaded="true" data-fixed-height-onload="80" 
+data-height-percentage="54" 
+data-actual-width="0" 
+data-actual-height="0"
 */
-
 :root {
 	--theBlue: #2ea3f2;
 	--theBg: #f7f5ed;
 	--the2ndBg: #faf9f4;
 }
+
 
 * {
 	box-sizing: border-box;
@@ -21,56 +22,62 @@ body {
 	background-color: var(--theBg);
 }
 
-a {
-	text-decoration: none;
-	color: inherit;
-}
-
 address {
-	position: fixed;
-	top: 0;
-	z-index: 100;
-	width: 100%;
-	padding: 3px 100px;
-	height: 30px;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+    padding: 3px 100px;
+    height: 30px;
 
-	font-style: normal;
-	font-size: .8rem;
-	color: white;
-	background-color: var(--theBlue);
-	white-space: nowrap;
+    font-style: normal;
+    font-size: .8rem;
+    color: white;
+    background-color: var(--theBlue);
+    white-space: nowrap;
+
+    & a {
+        text-decoration: none;
+        color: inherit;
+    }
 }
 
 #nameNnav {
-	display: flex;
-	position: fixed;
-	top: 30px;
-	z-index: 100;
-	font-size: .9rem;
-	height: 54px;
-	width: 100%;
-	padding: 6px 100px;
-	justify-content: space-between;
-	align-items: center;
-	background-color: #fff;
+    display: flex;
+    position: fixed;
+    top: 30px;
+    z-index: 100;
+    font-size: .9rem;
+    font-weight: 600;
+    height: 54px;
+    width: 100%;
+    padding: 6px 100px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+
+    & ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+    }
+
+    & ul li a {
+        display: block;
+        color: #4b4c4d;
+        padding: 14px 16px;
+        text-decoration: none;
+    }
+
+    & ul li a:hover {
+        color: #abb8c3;
+    }
 }
 
-ul {
-	list-style-type: none;
-	margin: 0;
-	padding: 0;
-	display: flex;
-}
-
-ul li a {
-	display: block;
-	color: #2a2b2c;
-	padding: 14px 16px;
+a {
 	text-decoration: none;
-}
-
-ul li a:hover {
-	color: #abb8c3;
+	color: inherit;
 }
 
 main {
@@ -81,7 +88,6 @@ main {
 }
 
 h1 {
-
 	text-align: center;
 	background: var(--the2ndBg);
 	padding: 20px;
@@ -89,7 +95,6 @@ h1 {
 	width: 100%;
 	/* box-shadow: -8px 12px 8px rgb(120, 120, 120); */
 }
-
 
 #gridContainer {
 	/* height: 300px; */
