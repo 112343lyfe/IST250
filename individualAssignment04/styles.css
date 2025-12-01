@@ -1,0 +1,52 @@
+:root {
+    --bgColor1: #cdcdcd;
+    --bgColor2: #f7f3ed;
+    background-color: black;
+}
+
+body {
+    margin: 20px auto;
+    /* change height after content added*/
+    /* height: 90vh; */
+    /* padding: 2% 4%; */
+    border-radius: 15px;
+    background-color: var(--bgColor1);
+    width: 40vw;
+    /* min-width: fit-content; */
+    min-width: 400px;
+}
+
+header {
+    grid-area: header;
+}
+
+nav {
+    grid-area: nav;
+}
+
+footer {
+    grid-area: footer;
+    writing-mode: vertical-rl;
+    /* text-orientation: sideways; */
+    /* float: right; */
+}
+
+#homeGrid {
+    display: grid;
+    grid-template-columns: 1fr 30px;
+    grid-template-rows: 30vh auto;
+    grid-template-areas: 
+    "header footer"
+    "nav footer";
+}
+
+/* .container {
+    max-width: 500px;
+    background-color: var(--bgColor2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4%;
+    margin: auto;
+    border-radius: 16px;
+} */
