@@ -1,19 +1,33 @@
 :root {
-    --bgColor1: #cdcdcd;
+    --bgColor1: black;
     --bgColor2: #f7f3ed;
-    background-color: black;
+    background-color: whitesmoke;
+    color: beige;
 }
 
 body {
     margin: 20px auto;
     /* change height after content added*/
-    /* height: 90vh; */
-    /* padding: 2% 4%; */
-    border-radius: 15px;
+    min-height: 600px;
+    /* padding: 2% 0% 2% 4%; */
+    border-radius: 12px;
     background-color: var(--bgColor1);
     width: 40vw;
     /* min-width: fit-content; */
     min-width: 400px;
+    /* overflow: hidden; */
+}
+
+#homeGrid {
+    display: grid;
+    grid-template-columns: 1fr 30px;
+    grid-template-rows: 1fr 2fr;
+    grid-template-areas: 
+    "header footer"
+    "nav footer";
+    border-radius: inherit;
+    overflow: hidden;
+    justify-content: end;
 }
 
 header {
@@ -22,23 +36,20 @@ header {
 
 nav {
     grid-area: nav;
+    padding: 0px 10vw;
 }
 
 footer {
     grid-area: footer;
+    /* border-radius: ; */
+    height: 90vh;
     writing-mode: vertical-rl;
+    background: rgb(35, 150, 54);
     /* text-orientation: sideways; */
     /* float: right; */
 }
 
-#homeGrid {
-    display: grid;
-    grid-template-columns: 1fr 30px;
-    grid-template-rows: 30vh auto;
-    grid-template-areas: 
-    "header footer"
-    "nav footer";
-}
+
 
 /* .container {
     max-width: 500px;
@@ -50,3 +61,32 @@ footer {
     margin: auto;
     border-radius: 16px;
 } */
+
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 130px;
+  background-color: #f1f1f1;
+  position: fixed;
+  /* height: auto; */
+  overflow: auto;
+}
+
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+li a.active {
+  background-color: #04AA6D;
+  color: white;
+}
+
+li a:hover:not(.active) {
+  background-color: #555555;
+  color: white;
+}
