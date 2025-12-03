@@ -1,119 +1,68 @@
 :root {
-    --bgColor1: black;
-    --bgColor2: #f7f3ed;
-    --barColor: rgb(85, 0, 24);
-    --groundBlue: #1a1845;
-    --mainIcons: #ff8000;
-    background-color: black;
-    color: #ffdcc5;
+  --bgColor1: black;
+  --bgColor2: #f7f3ed;
+  --barColor: rgb(85, 0, 24);
+  --groundBlue: #1a1845;
+  --mainIcons: #ff8000;
+  background-color: black;
+  color: #ffdcc5;
 }
 
 body {
-    margin: 20px auto;
-    /* change height after content added*/
-    /* min-height: 600px; */
-    /* padding: 2% 0% 2% 4%; */
-    border-radius: 12px;
-    border: 2px double white;
-    background-color: var(--bgColor1);
-    width: 40vw;
-    /* min-width: fit-content; */
-    min-width: 400px;
-    /* overflow: hidden; */
+  margin: 20px auto;
+  border-radius: 18px;
+  /* border: 6px double white; */
+  outline: 6px double white;
+  background-color: var(--bgColor1);
+  width: 40vw;
+  min-width: 450px;
 }
 
 #homeGrid {
-    display: grid;
-    grid-template-columns: 1fr 33px;
-    grid-template-rows: 2fr 3fr;
-    grid-template-areas: 
+  display: grid;
+  grid-template-columns: 1fr 33px;
+  grid-template-rows: 2fr 3fr;
+  grid-template-areas:
     "header footer"
     "nav footer";
-    border-radius: inherit;
-    overflow: hidden;
-    justify-content: end;
-    min-height: 94vh;
+  border-radius: inherit;
+  overflow: hidden;
+  justify-content: end;
+  min-height: 94vh;
 }
 
 header {
-    grid-area: header;
-    /* background: var(--barColor); */
-    background-image: url(images/background02.png);
-    background-size:cover;
-    background-position: center;
-    background-repeat: no-repeat;
+  grid-area: header;
+  background-image: url(images/background02.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 h1 {
+  margin: 20px;
   text-align: center;
   color: var(--groundBlue);
-  text-shadow: -2px 2px 1px rgb(255, 255, 255);
+  text-shadow: -2px 2px 1px white;
 }
 
 nav {
-    grid-area: nav;
-    padding-left: 10vw;
-      /* background-color: #cccccc; */
+  grid-area: nav;
+  padding-left: 10vw;
   background-image: linear-gradient(var(--groundBlue), black);
 }
 
-footer {
-    grid-area: footer;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    flex-wrap: nowrap;
-    justify-content:space-between;
-    /* align-content: center; */
-    
-    /* border-radius: ; */
-    height: 100%;
-    writing-mode: vertical-rl;
-    background: var(--barColor);
-    /* padding: 8px 4px; */
-     & i {
-      margin-bottom: 5px;
-      margin-right: 5px;
-  font-size:1.4rem;
-  /* color: #ffe299; */
-  text-shadow: -1px 1px 1px black;
-}
-}
-
-.feet {
-  padding: 12px 0px;
-}
-
-
-
-/* .container {
-    max-width: 500px;
-    background-color: var(--bgColor2);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 4%;
-    margin: auto;
-    border-radius: 16px;
-} */
-
-
 ul {
-  /* display: block; */
   list-style-type: none;
   margin: 0;
   padding: 0;
-  /* width: 100%; */
-  /* background-color: #f1f1f1; */
-  /* position: fixed; */
-  /* height: auto; */
-  /* overflow: auto; */
   font-size: 2rem;
- & i {
-  font-size:2.5rem;
-  color: var(--mainIcons);
-  text-shadow: -1px 1px 1px black;
-}
+
+  & i {
+    font-size: 2.5rem;
+    color: var(--mainIcons);
+    text-shadow: -1px 1px 1px black;
+  }
 }
 
 li a {
@@ -125,12 +74,33 @@ li a {
 
 li a.active {
   background-color: var(--barColor);
-  /* color: white; */
 }
 
 li a:hover:not(.active) {
   background-color: #555555;
-  /* color: white; */
 }
 
 
+footer {
+  grid-area: footer;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  height: 100%;
+  writing-mode: vertical-rl;
+  background: var(--barColor);
+
+  & i {
+    margin-bottom: 5px;
+    margin-right: 5px;
+    font-size: 1.4rem;
+    /* color: #ffe299; */
+    text-shadow: -1px 1px 1px black;
+  }
+}
+
+.feet {
+  padding: 12px 0px;
+}
