@@ -9,10 +9,10 @@ Minimum Requirements:
 - [ ] Your website should render correctly without any syntactical or usage errors, and it should have generally good appearance, function properly, and convey information in an effective manner. I will be using the Chrome browser to evaluate it.
 - [ ] Your website should include at least five web pages. You should have at least five html files, but they may share common CSS and/or JavaScript files.
 - [ ] Your website should make effective use of the following HTML elements:
-  - [ ] Paragraphs
-  - [ ] Divs or spans
-  - [ ] Lists (ordered or unordered)
-  - [ ] At least one image
+  - [x] Paragraphs
+  - [x] Divs or spans
+  - [x] Lists (ordered or unordered)
+  - [x] At least one image
   - [ ] At least one table
   - [ ] An HTML footer with fixed positioning on each page
   - [ ] A contact form that displays a message when submitted
