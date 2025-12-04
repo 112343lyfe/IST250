@@ -8,6 +8,22 @@
   color: #ffdcc5;
 }
 
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  /* Removes the underline */
+  color: inherit;
+  /* Inherits the color from the parent element */
+}
+
+.subpageContainer {
+  grid-area: container;
+  display: flex;
+}
+
 body {
   margin: 20px auto;
   border-radius: 18px;
@@ -34,10 +50,10 @@ body {
 .subpageGrid {
   display: grid;
   grid-template-columns: 1fr 33px;
-  grid-template-rows: 1fr 1fr;
+  grid-template-rows: auto 100%;
   grid-template-areas:
     "nav footer"
-    "nav footer";
+    "container footer";
   border-radius: inherit;
   overflow: hidden;
   justify-content: end;
@@ -81,17 +97,23 @@ nav {
 
     & li {
       display: inline-block;
-      border-radius: 50%;
+      /* border-radius: 50%; */
     }
   }
 
   & li a.active {
-    border-radius: 0% 0% 25% 25%;
+    /* border-radius: 0% 0% 25% 25%; */
+    background-color: #555555;
   }
 
   & li a:hover:not(.active) {
+    /* border-radius: 0% 0% 25% 25%; */
+    background-color: inherit;
 
-    border-radius: 0% 0% 25% 25%;
+    & i {
+      color: var(--barColor);
+
+    }
   }
 
   & .home {
@@ -121,12 +143,20 @@ li a {
 }
 
 li a.active {
-  background-color: var(--barColor);
+
+  /* background-color: var(--barColor); */
+  & i {
+    color: var(--barColor);
+  }
 
 }
 
 li a:hover:not(.active) {
   background-color: #555555;
+
+  & i {
+    color: var(--barColor);
+  }
 
 }
 
@@ -153,4 +183,51 @@ footer {
 
 .feet {
   padding: 12px 0px;
+}
+
+
+
+/* gallery testing */
+
+div.gallery {
+  border: 1px solid #ccc;
+}
+
+div.gallery:hover {
+  border: 1px solid #777;
+}
+
+div.gallery img {
+  width: 100%;
+  height: auto;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+.responsive {
+  padding: 0 6px;
+  float: left;
+  width: 24.99999%;
+}
+
+@media only screen and (max-width: 700px) {
+  .responsive {
+    width: 49.99999%;
+    margin: 6px 0;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .responsive {
+    width: 100%;
+  }
+}
+
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
 }
