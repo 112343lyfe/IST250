@@ -31,6 +31,19 @@ body {
   min-height: 94vh;
 }
 
+.subpageGrid {
+  display: grid;
+  grid-template-columns: 1fr 33px;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas:
+    "nav footer"
+    "nav footer";
+  border-radius: inherit;
+  overflow: hidden;
+  justify-content: end;
+  min-height: 94vh;
+}
+
 header {
   grid-area: header;
   background-image: url(images/background02.png);
@@ -50,6 +63,41 @@ nav {
   grid-area: nav;
   padding-left: 10vw;
   background-image: linear-gradient(var(--groundBlue), black);
+}
+
+.home {
+  width: 0px;
+  display: none;
+}
+
+.subpageNav {
+  grid-area: nav;
+  /* padding-left: 10vw; */
+  background-image: linear-gradient(var(--groundBlue), black);
+
+  & ul {
+    font-size: 0;
+    line-height: 0;
+
+    & li {
+      display: inline-block;
+      border-radius: 50%;
+    }
+  }
+
+  & li a.active {
+    border-radius: 0% 0% 25% 25%;
+  }
+
+  & li a:hover:not(.active) {
+
+    border-radius: 0% 0% 25% 25%;
+  }
+
+  & .home {
+    width: auto;
+    display: inline-block;
+  }
 }
 
 ul {
@@ -74,10 +122,12 @@ li a {
 
 li a.active {
   background-color: var(--barColor);
+
 }
 
 li a:hover:not(.active) {
   background-color: #555555;
+
 }
 
 
