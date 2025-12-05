@@ -2,6 +2,7 @@
   --fontColor: #ffdcc5;
   --barColor: rgb(85, 0, 24);
   --groundBlue: #1a1845;
+  --otherBlue: #262454;
   --mainIcons: #ff8000;
   background-color: black;
   color: #ffdcc5;
@@ -9,13 +10,43 @@
 
 * {
   box-sizing: border-box;
+  font-family: "Dosis", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.lilita-one-regular {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.caveat-rcg {
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  /* weight value from 200 to 800 */
+  font-weight: ;
+  font-style: normal;
+}
+
+.dosis-rcg {
+  font-family: "Dosis", sans-serif;
+  font-optical-sizing: auto;
+  /* weight value from 200 to 800 */
+  font-weight: 500;
+  font-style: normal;
 }
 
 h1 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2.6rem;
   margin: 20px;
   text-align: center;
-  color: var(--groundBlue);
-  text-shadow: -2px 2px 1px white;
+  color: var(--otherBlue);
+  text-shadow: -1px 1px 1px var(--fontColor), -2px 2px 6px var(--groundBlue);
 }
 
 a {
@@ -115,6 +146,7 @@ footer {
   writing-mode: vertical-rl;
   background: var(--barColor);
   z-index: 1000;
+  font-size: 1.4rem;
 
   & i {
     align-content: center;
@@ -140,7 +172,7 @@ footer {
 
 .nPage {
   padding-left: inherit;
-  background: var(--groundBlue);
+  background: var(--otherBlue);
   text-align: center;
 
   & ul {
@@ -155,7 +187,7 @@ footer {
 
 .cPage {
   grid-area: container;
-  background-image: linear-gradient(var(--groundBlue), black);
+  background-image: linear-gradient(var(--otherBlue), black);
   display: flex;
 }
 
@@ -163,7 +195,7 @@ footer {
 
 /* gallery testing */
 
-div.gallery {
+/* div.gallery {
   border: 1px solid #ccc;
 }
 
@@ -204,4 +236,4 @@ div.desc {
   content: "";
   display: table;
   clear: both;
-}
+} */
