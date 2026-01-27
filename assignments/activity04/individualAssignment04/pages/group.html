@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="user-scalable=yes, width=device-width, initial-scale=1">
+    <title>Assignment 4 | Contact</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="../images/person-biking-solid.svg" type="image/x-icon">
+    <script src="https://kit.fontawesome.com/83f06af507.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Dosis:wght@200..800&family=Lilita+One&display=swap"
+        rel="stylesheet">
+    <!-- ref to how to create bs wrapper: https://formden.com/blog/isolate-bootstrap -->
+    <link href="../bs/bootstrap-iso.css" rel="stylesheet" />
+    <link href="../bs/bs-root.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <div class="theGrid pages">
+
+        <nav>
+            <ul>
+                <li><a href="../index.html"><i class="fa-solid fa-house"></i>&nbsp; Home</a></li>
+                <li><a href="../pages/local_routes.html"><i class="fas fa-map-marked-alt"></i>&nbsp; Local Routes</a>
+                </li>
+                <li><a href="../pages/adventures.html"><i class="fas fa-campground"></i>&nbsp
+                        Adventures</a></li>
+                <li><a href="../pages/photos.html"><i class="fas fa-camera-retro"></i>&nbsp Photos</a></li>
+                <li><a class="current" href="../pages/group.html"><i class='fas fa-biking'></i>&nbsp Group Rides</a>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="pageContent">
+            <div class="shadowContainer">
+                <h1 class="caveat-rcg">Sign up - let's make it a <u>Group Ride!</u></h1>
+                <h2>...or just say hi</h2>
+
+                <div class="bootstrap-iso">
+                    <form style="padding-top: 30px;" action="" method="post">
+                        <div class="mb-3">
+                            <select id="selectChoice" class="form-select form-control-lg" oninput="formChoice()">
+                                <option value="0" selected disabled>Select</option>
+                                <option value="1">Just say hello</option>
+                                <option value="2">Sign up for a group ride</option>
+                            </select>
+                        </div>
+                        <div class="mb-3" id="emailDiv" style="display: none;">
+                            <label for="contactEmail" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="contactEmail">
+                        </div>
+                        <div id="messageDiv" class="mb-3" style="display: none; ">
+                            <label for="messageArea" class="form-label">Your message</label>
+                            <textarea class="form-control" id="messageArea" rows="3"></textarea>
+                        </div>
+                        <div id="rideDiv" class="mb-3" style="display: none;">
+                            <select class="form-select form-control-lg">
+                                <option value="r0" selected disabled>Choose a scheduled ride</option>
+                                <option value="r1">Ride# 1</option>
+                                <option value="r2">Ride# 2</option>
+                                <option value="r3">Ride# 3</option>
+                            </select>
+                            <table class="table table-sm table-hover" style="margin-top: 20px;">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Ride #</th>
+                                        <th scope="col">Date</th>
+                                        <th scope="col">Time</th>
+                                        <th scope="col">Route</th>
+                                        <th scope="col">Start Location</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="table-group-divider" style="border-top-color:  #ff8000;">
+                                    <tr>
+                                        <th scope="row">1</th>
+                                        <td>Dec 26</td>
+                                        <td>10:00 am</td>
+                                        <td><a href="../pages/local_routes.html">SRT-ECG-Penny-Wiss-Forbidden</a></td>
+                                        <td>East Falls River Landing</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">2</th>
+                                        <td>Jan 02</td>
+                                        <td>10:00 am</td>
+                                        <td><a href="../pages/local_routes.html">Valley Forge 100K</a></td>
+                                        <td>TBD</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">3</th>
+                                        <td>Jan 16</td>
+                                        <td>11:30 am</td>
+                                        <td><a href="../pages/local_routes.html">SRT-ECG-Penny-Wiss-Forbidden</a></td>
+                                        <td>East Falls River Landing</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <button id="buttonDiv" type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#staticBackdrop" value="Submit" style="display: none;">Submit
+                        </button>
+
+                        <!-- modal or this: 
+                        onclick="confirm('Thank you for reaching out')"; -->
+                        <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false"
+                            tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                    </div>
+                                    <div class="modal-body" style="text-align: center;">
+                                        Thank you for reaching out!
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary"
+                                            data-bs-dismiss="modal">Close</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div>
+                <a href="https://bsky.app/profile/robertgirard.com" target="_blank"><i
+                        class="fa-brands fa-square-bluesky"></i></a>
+                <a href="../pages/fb.html" target="_blank"> <i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.strava.com/athletes/47587708" target="_blank"> <i
+                        class="fa-brands fa-strava"></i></a>
+            </div>
+            <div><a href="mailto:hello@robertgirard.com" target="_blank">hello@RobertGirard.com</a></div>
+        </footer>
+
+    </div>
+    <script src="../script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
